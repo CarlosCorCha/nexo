@@ -65,3 +65,17 @@ Veintiuna tareas: diecinueve completadas dentro del subconjunto previsto, una pr
 La previsión de dieciséis horas corresponde al conjunto de trabajo de la iteración. Carlos confirmó dos horas de planificación y una de pruebas. No se dispone de un registro completo del tiempo de implementación asistida; estos ámbitos no permiten calcular una desviación de trece horas ni un porcentaje de ahorro. No se añaden horas humanas sin confirmar.
 
 La planificación inicial se ajustó al plazo del aula manteniendo el inicio real del 25 de noviembre. Los seis días de la primera iteración son una excepción documentada respecto de los siete a veintiún días del backlog; la segunda conserva el periodo aprobado del 1 al 13 de diciembre.
+
+## Revisión documental para la entrega del 29/11/2026
+
+Los criterios y resultados del corte técnico del 28/11 se conservan arriba como registro histórico de I01.1.
+Carlos confirma ahora **12 horas personales acumuladas**, que incluyen las tres horas ya comunicadas; las nueve restantes no tienen un desglose por tarea registrado.
+Las dieciséis horas siguen siendo estimaciones del conjunto de tareas; no se calcula una desviación frente al registro personal de distinto ámbito.
+La segunda iteración queda planificada del **1 al 10/12**, antes del plazo del aula del 13/12, para permitir la tercera del 11 al 17 y respetar el parón del 18/12 al 6/1.
+Se mantienen los siete elementos, diecinueve tareas y catorce horas estimadas de la segunda planificación.
+El 29/11 se repiten las doce comprobaciones del mismo ZIP I01.1: todas correctas.
+El informe incorpora la declaración breve del apoyo de Codex en implementación, interfaz, pruebas y documentación.
+El vídeo definitivo está aprobado por Carlos y publicado: [descargar y reproducir el MP4 de 3 min 43 s](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4).
+El acceso se ha comprobado sin sesión y la descarga conserva la huella del vídeo aprobado.
+Las dos tareas de preparación del informe y de revisión con vídeo se completan el 29/11: el subconjunto suma ahora veintiuna tareas completadas.
+Esta actualización no cambia los criterios ni los resultados históricos del 28/11, no cierra la gestión transversal y no acredita un envío al aula.

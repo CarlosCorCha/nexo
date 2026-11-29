@@ -16,7 +16,7 @@
     "HU03"
   ],
   "filter": "label:iteracion-01",
-  "status": "En curso; preparación del cierre",
+  "status": "Cierre documental preparado; envío al aula pendiente",
   "estados": {
     "GE01": "Hecho",
     "GE02": "En curso",
@@ -28,9 +28,9 @@
     "HU03": "En curso"
   },
   "revisión": "https://github.com/CarlosCorCha/nexo/pull/41",
-  "accesoPúblicoComprobado": "2026-11-27",
-  "notes": "Corte real del 28/11. Tres elementos completos, cinco parciales. Vídeo y revisión final aplazados; cierre previsto el 30/11. Segunda iteración planificada para el 1–13/12, sin iniciar.",
-  "fechaCorte": "2026-11-28",
+  "accesoPúblicoComprobado": "2026-11-29",
+  "notes": "Corte del 29/11 sobre I01.1. Tres elementos completos y cinco parciales. Doce horas personales acumuladas; vídeo aprobado y publicado. Segunda iteración 1–10/12, sin iniciar.",
+  "fechaCorte": "2026-11-29",
   "next_view": "https://github.com/users/CarlosCorCha/projects/1/views/4",
   "next_filter": "label:iteracion-02",
   "calendario": [
@@ -42,14 +42,16 @@
     {
       "iteracion": 2,
       "inicio": "2026-12-01",
-      "fin": "2026-12-13"
+      "fin": "2026-12-10"
     },
     {
       "iteracion": 3,
-      "inicio": "2026-12-14",
-      "fin": "2026-12-23",
-      "estado": "Periodo provisional sin selección de trabajo"
+      "inicio": "2026-12-11",
+      "fin": "2026-12-17",
+      "estado": "Previsión; selección pendiente de detallar"
     }
   ],
-  "versionIncremento": "I01.1"
+  "versionIncremento": "I01.1",
+  "video_url": "https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4",
+  "next_view_name": "I02 · Planificada · 1–10 diciembre"
 }

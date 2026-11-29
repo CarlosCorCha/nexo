@@ -1,0 +1,56 @@
+{
+  "fechaUtc": "2026-11-29T11:43:19.5908250+00:00",
+  "paquete": "Nexo-I01.1-win-x64.zip",
+  "comprobaciones": [
+    {
+      "comprobacion": "El ZIP extraído arranca con su propio runtime y crea SQLite",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Solo escucha en 127.0.0.1",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Una página protegida exige autenticación",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Acceso de Carlos en el ejecutable publicado",
+      "correcta": true
+    },
+    {
+      "comprobacion": "El perfil propio se consulta tras acceder",
+      "correcta": true
+    },
+    {
+      "comprobacion": "El ejecutable rechaza administración para el empleado",
+      "correcta": true
+    },
+    {
+      "comprobacion": "CSS y marca se sirven desde la carpeta publicada",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Una segunda instancia sobre los mismos datos falla de forma controlada",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Puerto ocupado: error comprensible sin cerrar el proceso existente",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Una ubicación de datos no válida presenta un error de arranque",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Reinicio: se conservan la sesión y la información del perfil",
+      "correcta": true
+    },
+    {
+      "comprobacion": "El último acceso guardado permanece sin un nuevo login",
+      "correcta": true
+    }
+  ],
+  "sha256_paquete": "e6a88a3ac21e983d9225499f15a8c799d5deef2024481f85f6cefe89e5f3ccbc",
+  "nota": "Copia para consulta pública del resultado real, con la ruta local sustituida por el nombre del paquete. El registro original se conserva."
+}

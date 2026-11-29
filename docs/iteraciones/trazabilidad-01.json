@@ -403,5 +403,36 @@
       "fecha_corte": "2026-11-28"
     }
   ],
-  "regla": "Completar una tarea técnica de esta selección no cierra el elemento transversal del backlog."
+  "regla": "Completar una tarea técnica de esta selección no cierra el elemento transversal del backlog.",
+  "revision_entrega_29": {
+    "fecha": "2026-11-29",
+    "dedicacion_personal_acumulada": 12,
+    "criterios_y_resultados_28_conservados": true,
+    "estimaciones_horas_conservadas": 16,
+    "video_url": "https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4",
+    "comprobacion_paquete": "artifacts/prueba-paquete-70c91c590a1f452389c36ecb9d6e3344/resultado.json",
+    "proxima_iteracion": {
+      "inicio": "2026-12-01",
+      "fin": "2026-12-10",
+      "plazo_aula": "2026-12-13"
+    },
+    "video_duracion_segundos": 222.52,
+    "video_aprobado_carlos": true,
+    "tareas_actualizadas": [
+      {
+        "id": "GE02-T02",
+        "estado": "Completada",
+        "fecha": "2026-11-29",
+        "evidencia": "docs/iteraciones/cierre-01.md"
+      },
+      {
+        "id": "GE02-T03",
+        "estado": "Completada",
+        "fecha": "2026-11-29",
+        "evidencia": "https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4"
+      }
+    ],
+    "tareas_completadas_subconjunto": 21,
+    "envio_al_aula_realizado": false
+  }
 }

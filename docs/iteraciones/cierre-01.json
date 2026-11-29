@@ -1,10 +1,10 @@
 {
-  "version": "0.2",
-  "fecha_preparacion": "2026-11-28",
-  "fecha_corte": "2026-11-28",
+  "version": "1.0",
+  "fecha_preparacion": "2026-11-29",
+  "fecha_corte": "2026-11-29",
   "inicio": "2026-11-25",
   "cierre_previsto": "2026-11-30",
-  "estado": "Revisión técnica consolidada; pendientes finales aplazados por Carlos",
+  "estado": "Informe y planificación siguiente preparados para presentar; vídeo aprobado y accesible",
   "terminados": [
     "GE01",
     "ET01",
@@ -21,9 +21,9 @@
   "ph_totales": 121,
   "porcentaje_avance": 4.958677685950414,
   "horas_estimadas": 16,
-  "dedicacion_humana_confirmada": 3,
-  "video": "Vídeo definitivo aplazado para incorporar el comentario de Carlos; duración máxima de cinco minutos.",
-  "video_url": null,
+  "dedicacion_humana_confirmada": 12,
+  "video": "3 min 43 s. Aprobado por Carlos el 29/11/2026; publicado y comprobado sin iniciar sesión.",
+  "video_url": "https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4",
   "validaciones": [
     {
       "id": "V01",
@@ -77,16 +77,22 @@
     "En la siguiente iteración se fijarán desde el inicio escenarios, resultados esperados y evidencias por historia. Los elementos parciales conservarán sus criterios pendientes."
   ],
   "pendientes_entrega": [
-    "Vídeo definitivo comentado y enlace accesible",
-    "Revisión final de la declaración de IA y acceso a los prompts",
-    "Comprobación final antes del envío por Carlos"
+    "Adjuntar el PDF y pegar los enlaces en la actividad correspondiente del aula"
   ],
   "alcance_restante": "Modelo completo y diccionario; datos de oficina y escenarios; permisos sobre solicitudes, catálogos e informes; cinco CRUD del circuito, plano, automatismos, informes, indicadores y demás requisitos aprobados.",
-  "publicacion_evidencias": "Los medios nuevos permanecen locales. El vídeo definitivo y la revisión de IA se completarán al final.",
+  "publicacion_evidencias": "Vídeo aprobado publicado el 29/11 y acceso sin sesión comprobado. No se ha enviado al aula. Los registros históricos se conservan.",
   "dedicacion_detalle": {
-    "planificacion": 2,
-    "pruebas": 1,
-    "fuente": "Confirmación de Carlos el 27/11/2026"
+    "total_acumulado": 12,
+    "planificacion_ya_confirmada": 2,
+    "pruebas_ya_confirmadas": 1,
+    "resto_sin_desglose_por_tarea": 9,
+    "fuente": "Confirmación de Carlos en la conversación del 29/11/2026: 12 horas en total. Incluye las tres horas confirmadas anteriormente; no son doce adicionales."
   },
-  "version_incremento": "I01.1"
+  "version_incremento": "I01.1",
+  "revision_calendario": "28/11: planificación segunda reprogramada al 1–10/12, antes del plazo del aula del 13/12; no cambian selección, tareas, horas ni estado real del incremento.",
+  "fecha_evidencia_tecnica": "2026-11-28",
+  "declaracion_ia": "He utilizado Codex como apoyo para la implementación, la interfaz, las pruebas y la documentación del incremento. He dirigido la planificación y realizado pruebas de uso con los dos perfiles de demostración. Las decisiones de alcance y la comprobación final de la entrega me corresponden.",
+  "comprobacion_paquete_29": "artifacts/prueba-paquete-70c91c590a1f452389c36ecb9d6e3344/resultado.json",
+  "video_duracion_segundos": 222.52,
+  "video_aprobado_carlos": true
 }

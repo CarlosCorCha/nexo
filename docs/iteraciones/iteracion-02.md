@@ -1,6 +1,6 @@
 # Iteración 2 · Modelo, datos y primeros catálogos
 
-Planificación 0.1 del 27/11/2026. Periodo: 1–13 de diciembre de 2026.
+Planificación 0.2 revisada el 29/11/2026. Periodo previsto: 1–10 de diciembre de 2026. Plazo del aula: 13/12/2026 a las 23:59 CET.
 Estado: planificada, pendiente de inicio. No se declaran tareas realizadas en el futuro.
 Vista de seguimiento: https://github.com/users/CarlosCorCha/projects/1/views/4
 
@@ -11,13 +11,14 @@ Primero se completa el modelo y se preparan datos reproducibles; después se apl
 Referencia de esfuerzo: 14 horas estimadas; no equivalen a horas reales ni se obtienen convirtiendo puntos de historia.
 
 Las etiquetas de iteración conservan el histórico de selección aunque un elemento parcial continúe en la siguiente.
+Los estados mostrados en la vista son globales: los elementos en curso proceden de la primera iteración y no acreditan trabajo ya ejecutado en la segunda.
 
 ## Planificación y revisión de iteraciones
 
 Gestionar iteraciones individuales de siete a veintiún días y adaptar el backlog con las evidencias de cada incremento.
 
 Prioridad: 99. Estimación original: 3 PH.
-| Tarea | Trabajo previsto | Horas |
+| Tarea | Trabajo previsto | Horas estimadas |
 |---|---|---:|
 | I02-GE02-T01 | Confirmar objetivo, tareas, capacidad y seguimiento | 0.5 |
 | I02-GE02-T02 | Revisar el incremento y preparar informe, vídeo y planificación siguiente | 1.5 |
@@ -30,7 +31,7 @@ El tablero, las fechas, el informe y el vídeo describen los mismos resultados y
 Modelar el producto completo y preparar la persistencia del prototipo conservando la integridad de sus relaciones.
 
 Prioridad: 97. Estimación original: 5 PH.
-| Tarea | Trabajo previsto | Horas |
+| Tarea | Trabajo previsto | Horas estimadas |
 |---|---|---:|
 | I02-ET02-T01 | Modelar entidades, relaciones y cobertura de los veinticinco CRUD | 1.5 |
 | I02-ET02-T02 | Completar diccionario y justificación de normalización | 1.5 |
@@ -44,7 +45,7 @@ La matriz cubre los veinticinco mantenimientos; el diccionario y las claves just
 Preparar datos reproducibles de una organización, sede, planta, cuatro zonas y dieciséis puestos para evaluar sin información empresarial real.
 
 Prioridad: 96. Estimación original: 3 PH.
-| Tarea | Trabajo previsto | Horas |
+| Tarea | Trabajo previsto | Horas estimadas |
 |---|---|---:|
 | I02-ET05-T01 | Preparar organización, personas, equipos y espacios ficticios | 0.75 |
 | I02-ET05-T02 | Crear escenarios relativos de reserva, espera y vencimiento y su restablecimiento | 0.75 |
@@ -58,7 +59,7 @@ Los datos incluyen una sede, una planta, cuatro zonas, dieciséis puestos y los 
 Como evaluador, quiero arrancar Nexo en mi equipo y conservar sus datos para revisar el circuito sin preparar un entorno de desarrollo.
 
 Prioridad: 95. Estimación original: 2 PH.
-| Tarea | Trabajo previsto | Horas |
+| Tarea | Trabajo previsto | Horas estimadas |
 |---|---|---:|
 | I02-HU01-T01 | Comprobar conservación de cambios de organización y empleados tras reiniciar | 0.25 |
 | I02-HU01-T02 | Revisar el paquete y sus recursos locales tras incorporar los catálogos | 0.25 |
@@ -71,7 +72,7 @@ Los cambios de los nuevos catálogos permanecen al reiniciar el paquete. El crit
 Como empleado, quiero gestionar mis solicitudes y consultar mi equipo, mientras la administración queda reservada al perfil autorizado.
 
 Prioridad: 93. Estimación original: 3 PH.
-| Tarea | Trabajo previsto | Horas |
+| Tarea | Trabajo previsto | Horas estimadas |
 |---|---|---:|
 | I02-HU03-T01 | Contrastar perfiles, tareas y relaciones parametrizables con el modelo completo | 0.5 |
 | I02-HU03-T02 | Aplicar permisos en servidor a los nuevos mantenimientos | 0.5 |
@@ -85,7 +86,7 @@ Carlos no consulta ni modifica los catálogos mediante URL o petición directa; 
 Como administrador, quiero mantener los datos de la organización para identificarlos en la aplicación y sus informes.
 
 Prioridad: 92. Estimación original: 2 PH.
-| Tarea | Trabajo previsto | Horas |
+| Tarea | Trabajo previsto | Horas estimadas |
 |---|---|---:|
 | I02-HU04-T01 | Construir alta, lista, detalle, modificación y baja lógica | 0.75 |
 | I02-HU04-T02 | Validar organización activa y bloqueo de bajas con relaciones | 0.75 |
@@ -99,7 +100,7 @@ Las cuatro operaciones cumplen los criterios aprobados; solo existe una organiza
 Como administrador, quiero crear, consultar, modificar y dar de baja empleados para mantener el catálogo de personas de la oficina.
 
 Prioridad: 91. Estimación original: 3 PH.
-| Tarea | Trabajo previsto | Horas |
+| Tarea | Trabajo previsto | Horas estimadas |
 |---|---|---:|
 | I02-HU05-T01 | Construir alta, lista, detalle, modificación y baja lógica | 0.75 |
 | I02-HU05-T02 | Validar obligatorios, duplicados y relaciones activas | 0.75 |
@@ -112,4 +113,9 @@ Las operaciones persisten, se rechazan duplicados y bajas con solicitudes activa
 
 Comparar resultados con los criterios originales; revisar permisos, errores, duplicados, relaciones activas y persistencia.
 Conservar los remanentes de las historias transversales sin marcarlas como completas.
-Preparar el informe de avance y la planificación tercera en un mismo PDF y un vídeo de hasta cinco minutos para el 13/12.
+Preparar el informe de avance y la planificación tercera en un mismo PDF y un vídeo de hasta cinco minutos para el cierre interno del 10/12, antes del plazo del aula del 13/12.
+
+## Ajuste prospectivo del calendario
+
+Se adelanta el cierre previsto del 13 al 10 de diciembre para disponer de una tercera iteración de siete días, del 11 al 17, y respetar el parón del 18/12 al 6/1. No cambia la selección, las tareas ni las catorce horas estimadas.
+[Hoja de ruta global](../planificacion/hoja-de-ruta.md).

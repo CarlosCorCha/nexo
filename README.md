@@ -67,4 +67,13 @@ Los paquetes anteriores y el ZIP de reproducción del manual son evidencias hist
 - [Guía de creación y decisiones de implementación](docs/manual/creacion-paso-a-paso.md).
 
 Las capturas nuevas se incluyen en el manual Word y PDF; se mantienen locales mientras su publicación externa no esté autorizada.
-La entrega conserva como pendientes finales el vídeo comentado y la revisión de la declaración de IA.
+## Preparación del cierre del 29 de noviembre
+
+El [vídeo de avance de 3 min 43 s](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4) está aprobado por Carlos y publicado con acceso sin sesión.
+La [Planificación 1](docs/iteraciones/iteracion-01.md) mantiene ocho elementos, veintiuna tareas y dieciséis horas estimadas.
+El [Informe 1 y la Planificación 2](docs/iteraciones/cierre-01.md) registran doce horas personales acumuladas, tres elementos completos y cinco parciales.
+La segunda iteración está planificada del **1 al 10/12**, con siete elementos, diecinueve tareas y catorce horas estimadas; el plazo del aula es el 13/12.
+El [registro público de la repetición del ZIP](docs/manual/verificacion-20261129.json) conserva sus doce comprobaciones correctas.
+La declaración breve de uso de herramientas está incorporada al informe. El envío al aula sigue pendiente.
+Las notas y resultados del 27 y 28/11 se conservan como registros históricos.
+

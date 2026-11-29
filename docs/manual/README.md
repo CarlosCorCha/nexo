@@ -216,3 +216,11 @@ El manifiesto vigente identifica sus capturas por nombre y SHA-256; los medios p
 El informe tiene ahora corte del 28/11 e identifica el mismo ZIP I01.1 que las pruebas nuevas.
 El vídeo definitivo comentado y la revisión de la declaración de IA se completarán al final, por indicación de Carlos.
 Los apartados anteriores se conservan como registros fechados de las revisiones previas.
+
+## Actualización del cierre del 29 de noviembre
+
+Las notas anteriores conservan su fecha. El [informe vigente](../iteraciones/cierre-01.md) actualiza la dedicación personal acumulada a doce horas y conserva las dieciséis horas estimadas.
+El [vídeo aprobado de 3 min 43 s](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4) está publicado y su descarga sin sesión coincide por SHA-256 con el original.
+La segunda iteración se planifica del 1 al 10/12; el plazo del aula es el 13/12.
+[Repetición de las doce comprobaciones del mismo ZIP I01.1](verificacion-20261129.json), todas correctas el 29/11.
+La declaración breve de herramientas está incorporada al informe; el envío al aula sigue pendiente.

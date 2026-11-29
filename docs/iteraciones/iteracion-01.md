@@ -1,6 +1,6 @@
 # Planificación 1 de Nexo
 
-Versión documental 1.1 para presentación el 28/11/2026. Plan inicial elaborado el 25/11/2026.
+Versión documental 1.2 preparada para presentación el 29/11/2026. Plan inicial elaborado el 25/11/2026.
 Periodo de trabajo: 25–30 de noviembre de 2026.
 
 Esta entrega formaliza la planificación elaborada el 25/11/2026 para la primera iteración de Nexo. Conservo su objetivo, selección de elementos y estimaciones. El periodo termina el 30/11; los resultados y la planificación siguiente se presentarán en la actividad de cierre correspondiente.
@@ -150,7 +150,7 @@ El modelo completo de oficina, la persistencia de reservas, el plano y los permi
 
 ## Entrega del cierre
 
-El 30/11 presentaré el informe de la primera iteración y la planificación de la segunda en un único PDF, dentro de su propia actividad. Ese cierre incluirá los resultados, incidencias, dedicación registrada, revisión y retrospectiva, además del enlace accesible a un vídeo de hasta cinco minutos.
+El informe de la primera iteración y la planificación de la segunda se presentan en un único PDF antes del plazo del 30/11, dentro de su propia actividad. Ese cierre incluirá los resultados, incidencias, dedicación registrada, revisión y retrospectiva, además del enlace accesible a un vídeo de hasta cinco minutos.
 
 Esta planificación contiene el trabajo previsto. El estado de ejecución se conserva en el tablero y en los registros fechados; no se presenta como parte del informe de cierre.
 
@@ -158,3 +158,7 @@ Esta planificación contiene el trabajo previsto. El estado de ejecución se con
 [Código del incremento de referencia](https://github.com/CarlosCorCha/nexo/tree/d3cd4f3576354fd0f5496f30299214242a5e278e)
 
 Referencia académica: Sobre la planificación y cierre de las iteraciones, disponible en Materiales de la práctica.
+
+## Uso de herramientas
+
+He utilizado Codex como apoyo para estructurar y revisar esta planificación y su documentación. He dirigido la selección y las prioridades; las horas indicadas siguen siendo estimaciones del trabajo previsto.
