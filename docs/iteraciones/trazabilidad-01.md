@@ -79,3 +79,11 @@ El vídeo definitivo está aprobado por Carlos y publicado: [descargar y reprodu
 El acceso se ha comprobado sin sesión y la descarga conserva la huella del vídeo aprobado.
 Las dos tareas de preparación del informe y de revisión con vídeo se completan el 29/11: el subconjunto suma ahora veintiuna tareas completadas.
 Esta actualización no cambia los criterios ni los resultados históricos del 28/11, no cierra la gestión transversal y no acredita un envío al aula.
+
+## Revisión previa al cierre previsto del 30/11
+
+Se añade una revisión adicional ejecutada el **29/11/2026**, con doce comprobaciones del mismo ZIP y recorrido en navegador correctos.
+La cobertura y el texto de los criterios del corte técnico del 28/11 permanecen intactos.
+La solicitud de excepción para el periodo previsto de seis días figura en el informe; no consta autorización del profesor.
+[Registro de la revisión previa](../manual/revision-previa-cierre-20261130.json).
+El cierre previsto del 30/11 y el envío al aula no se presentan como realizados.

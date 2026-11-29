@@ -1,5 +1,5 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "fecha": "2026-11-25",
   "inicio": "2026-11-25",
   "fin": "2026-11-30",
@@ -190,15 +190,16 @@
     }
   ],
   "revision_documental": {
-    "version": "1.2",
+    "version": "1.3",
     "fecha_preparacion": "2026-11-29",
     "actividad": "Planificación #1",
     "fecha_plan_inicial": "2026-11-25",
     "fecha_cierre_prevista": "2026-11-30",
     "envio_al_aula_realizado": false,
-    "motivo": "Revisión para presentación: fechas de preparación actuales, horas identificadas como estimaciones y declaración breve de apoyo de herramientas; selección y valores conservados."
+    "motivo": "Incorporar la solicitud de aceptación excepcional del periodo inicial de seis días, con fechas y estimaciones conservadas."
   },
   "ajuste_historico_25_11": "Se adelanta el cierre del 8 de diciembre al 30 de noviembre para respetar el plazo del aula. El inicio permanece en el 25 de noviembre, fecha real del arranque. Esta primera iteración tiene excepcionalmente seis días naturales; las siguientes recuperarán la duración ordinaria de siete a veintiún días. No existe autorización de prórroga.",
   "version_plan_inicial": "0.1",
-  "naturaleza_horas": "Estimación de esfuerzo previsto por tarea. No son horas personales realizadas ni una conversión de puntos de historia."
+  "naturaleza_horas": "Estimación de esfuerzo previsto por tarea. No son horas personales realizadas ni una conversión de puntos de historia.",
+  "nota_duracion": "La primera iteración técnica está prevista del 25 al 30 de noviembre de 2026, seis días naturales, para ajustar el arranque al plazo de entrega. Solicito la aceptación excepcional de esta duración, inferior al intervalo requerido de siete a veintiún días. La segunda iteración se mantiene del 1 al 10 de diciembre."
 }

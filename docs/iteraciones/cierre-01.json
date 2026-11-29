@@ -1,10 +1,10 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "fecha_preparacion": "2026-11-29",
   "fecha_corte": "2026-11-29",
   "inicio": "2026-11-25",
   "cierre_previsto": "2026-11-30",
-  "estado": "Informe y planificación siguiente preparados para presentar; vídeo aprobado y accesible",
+  "estado": "Revisión previa al cierre previsto del 30/11; ejecutada el 29/11, sin envío al aula",
   "terminados": [
     "GE01",
     "ET01",
@@ -77,10 +77,10 @@
     "En la siguiente iteración se fijarán desde el inicio escenarios, resultados esperados y evidencias por historia. Los elementos parciales conservarán sus criterios pendientes."
   ],
   "pendientes_entrega": [
-    "Adjuntar el PDF y pegar los enlaces en la actividad correspondiente del aula"
+    "Presentar ambas actividades en el aula; cierre previsto 30/11"
   ],
   "alcance_restante": "Modelo completo y diccionario; datos de oficina y escenarios; permisos sobre solicitudes, catálogos e informes; cinco CRUD del circuito, plano, automatismos, informes, indicadores y demás requisitos aprobados.",
-  "publicacion_evidencias": "Vídeo aprobado publicado el 29/11 y acceso sin sesión comprobado. No se ha enviado al aula. Los registros históricos se conservan.",
+  "publicacion_evidencias": "Vídeo aprobado y público; revisión adicional ejecutada el 29/11 antes del cierre previsto del 30/11. Envío al aula pendiente.",
   "dedicacion_detalle": {
     "total_acumulado": 12,
     "planificacion_ya_confirmada": 2,
@@ -94,5 +94,13 @@
   "declaracion_ia": "He utilizado Codex como apoyo para la implementación, la interfaz, las pruebas y la documentación del incremento. He dirigido la planificación y realizado pruebas de uso con los dos perfiles de demostración. Las decisiones de alcance y la comprobación final de la entrega me corresponden.",
   "comprobacion_paquete_29": "artifacts/prueba-paquete-70c91c590a1f452389c36ecb9d6e3344/resultado.json",
   "video_duracion_segundos": 222.52,
-  "video_aprobado_carlos": true
+  "video_aprobado_carlos": true,
+  "nota_duracion": "La primera iteración técnica está prevista del 25 al 30 de noviembre de 2026, seis días naturales, para ajustar el arranque al plazo de entrega. Solicito la aceptación excepcional de esta duración, inferior al intervalo requerido de siete a veintiún días. La segunda iteración se mantiene del 1 al 10 de diciembre.",
+  "revision_previa_cierre": {
+    "fecha_real": "2026-11-29",
+    "hora_real": "2026-11-29T17:13:29.214101+01:00",
+    "cierre_previsto": "2026-11-30",
+    "evidencia_publica": "docs/manual/revision-previa-cierre-20261130.json",
+    "estado": "Comprobaciones previas correctas"
+  }
 }

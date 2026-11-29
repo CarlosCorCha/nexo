@@ -434,5 +434,12 @@
     ],
     "tareas_completadas_subconjunto": 21,
     "envio_al_aula_realizado": false
+  },
+  "revision_previa_cierre_30": {
+    "fecha_real": "2026-11-29",
+    "hora_real": "2026-11-29T17:13:29.214101+01:00",
+    "cierre_previsto": "2026-11-30",
+    "evidencia_publica": "docs/manual/revision-previa-cierre-20261130.json",
+    "estado": "Comprobaciones previas correctas"
   }
 }
