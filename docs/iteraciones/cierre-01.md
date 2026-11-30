@@ -28,13 +28,13 @@ Se completan 21 de 21 tareas del subconjunto; tres elementos completos y cinco p
 | Elemento y evidencia | Previsto | Obtenido | Remanente |
 |---|---|---|---|
 | [GE01](https://github.com/users/CarlosCorCha/projects/1/views/3) | Repositorio y tablero | Fuentes versionadas y vista pública | Sin remanente |
-| [GE02](https://github.com/CarlosCorCha/nexo/blob/main/docs/entregas/cierre-20261130.md) | Gestionar la iteración | Plan, informe, retrospectiva y vídeo | Envío y gestión de próximas iteraciones |
+| [GE02](https://github.com/CarlosCorCha/nexo/blob/main/docs/entregas/final-20261130.md#calendario-vigente) | Gestionar la iteración | Plan, informe, retrospectiva y vídeo | Envío y gestión de próximas iteraciones |
 | [ET01](https://github.com/CarlosCorCha/nexo/blob/main/docs/iteraciones/trazabilidad-01.md#criterios-y-resultados) | Arquitectura y contratos | Diseño revisado del circuito | Sin remanente de diseño |
 | [ET02](https://github.com/CarlosCorCha/nexo/blob/main/docs/iteraciones/trazabilidad-01.md#criterios-y-resultados) | Base técnica SQLite | Migración inicial reproducible | Modelo completo y diccionario |
-| [ET05](https://github.com/CarlosCorCha/nexo/blob/main/docs/manual/verificacion-cierre-20261130.json) | Dos cuentas de demostración | Carlos y Ana, sin duplicados al reiniciar | Oficina y escenarios de reservas |
-| [HU01](https://github.com/CarlosCorCha/nexo/blob/main/docs/manual/verificacion-cierre-20261130.json) | Arranque y persistencia inicial | ZIP propio y datos conservados | Plano, reservas y prueba sin Internet |
+| [ET05](https://github.com/CarlosCorCha/nexo/blob/main/soporte/evidencias/I01.1/verificacion-cierre-20261130.json) | Dos cuentas de demostración | Carlos y Ana, sin duplicados al reiniciar | Oficina y escenarios de reservas |
+| [HU01](https://github.com/CarlosCorCha/nexo/blob/main/soporte/evidencias/I01.1/verificacion-cierre-20261130.json) | Arranque y persistencia inicial | ZIP propio y datos conservados | Plano, reservas y prueba sin Internet |
 | [HU02](https://github.com/CarlosCorCha/nexo/blob/main/docs/iteraciones/trazabilidad-01.md#criterios-y-resultados) | Inicio y cierre de sesión | Ambos perfiles verificados | Sin remanente |
-| [HU03](https://github.com/CarlosCorCha/nexo/blob/main/docs/manual/verificacion-cierre-20261130.json) | Permisos del incremento | Administración rechazada a Carlos | Catálogos, solicitudes e informes |
+| [HU03](https://github.com/CarlosCorCha/nexo/blob/main/soporte/evidencias/I01.1/verificacion-cierre-20261130.json) | Permisos del incremento | Administración rechazada a Carlos | Catálogos, solicitudes e informes |
 
 ## Esfuerzo y calendario
 
@@ -42,13 +42,13 @@ Se registran 12 horas personales acumuladas, confirmadas el 29/11: 2 de planific
 
 La primera iteración comprende del 25 al 30/11/2026, seis días naturales. Esta duración es inferior al intervalo de siete a veintiún días recogido en GE02 del backlog aprobado. Se solicita su aceptación excepcional para ajustar el arranque al plazo del aula; a la fecha de corte no consta autorización expresa. Se conservan las fechas reales. La segunda iteración se mantiene del 1 al 10/12.
 
-[Línea base y registro de revisiones](registro-planificacion.md).
+[Línea base y registro de revisiones](iteracion-01.md#registro-de-revisiones).
 
 ## Evidencias de la versión
 
 El 28/11 se registraron 17 pruebas de integración y 12 comprobaciones del ZIP I01.1 correctas; los registros del 29 y 30/11 conservan sus fechas. La repetición independiente del 30/11 vuelve a superar las 17 pruebas públicas y las 12 comprobaciones del mismo ZIP. No se atribuyen al paquete métricas de suites locales posteriores.
 
-[Resultados históricos de I01.1](../manual/verificacion-I01.1.json) · [Cierre del 30/11](../manual/verificacion-cierre-20261130.json) · [Manifiesto](../entregas/I01.1.json) · [Verificación final documental](../entregas/revision-final-20261130.json).
+[Resultados históricos de I01.1](../../soporte/evidencias/I01.1/verificacion-I01.1.json) · [Cierre del 30/11](../../soporte/evidencias/I01.1/verificacion-cierre-20261130.json) · [Manifiesto](../../soporte/evidencias/I01.1/manifiesto.json) · [Verificación final documental](../../soporte/evidencias/entrega-20261130/revision-final.json).
 
 ## Problemas, impacto y retrospectiva
 
@@ -70,7 +70,7 @@ Registraré prospectivamente el tiempo personal por tarea y los impedimentos. Re
 
 Segunda iteración del 1 al 10/12, antes del plazo del aula del 13/12. Siete elementos y 19 tareas; 32 horas estimadas revisadas frente a las 14 h de la línea base anterior, con fundamento por tarea, contraste inicial de capacidad, riesgos y nueve casos de aceptación. A09 comprueba la baja de organización con relaciones activas. Se prevén organización y empleados, dos de los cinco CRUD aprobados. La tercera conserva el 11–17/12 y el parón el 18/12–6/1.
 
-[Planificación detallada](iteracion-02.md) · [Reestimación y línea base](reestimacion-02.md).
+[Planificación detallada](iteracion-02.md) · [Reestimación y línea base](iteracion-02.md#reestimacion-del-esfuerzo).
 
 ## Uso de herramientas
 
@@ -93,4 +93,4 @@ Los registros técnicos del 27, 28, 29 y 30/11 mantienen sus fechas; el manifies
 ## Control documental y de evidencias
 
 Vinculo los criterios a sus evidencias y distingo los resultados ejecutados de las comprobaciones previstas. Registro el uso de IA y conservo una fuente canónica de la reestimación.
-[Protocolo de verificación](../verificacion.md) · [Histórico](../historico/revisiones-25-30-noviembre.md).
+[Protocolo de verificación](../pruebas.md) · [Histórico](../../soporte/evidencias/I01.1/historico/revisiones-25-30-noviembre.md).

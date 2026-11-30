@@ -99,14 +99,14 @@
     "fecha_real": "2026-11-29",
     "hora_real": "2026-11-29T17:13:29.214101+01:00",
     "cierre_previsto": "2026-11-30",
-    "evidencia_publica": "docs/manual/revision-previa-cierre-20261130.json",
+    "evidencia_publica": "soporte/evidencias/I01.1/historico/revision-previa-cierre-20261130.json",
     "estado": "Comprobaciones previas correctas"
   },
   "fecha_cierre_real": "2026-11-30",
   "revision_cierre": {
     "fecha_real": "2026-11-30",
     "hora_real": "2026-11-30T18:07:18.822804+01:00",
-    "evidencia_publica": "docs/manual/verificacion-cierre-20261130.json",
+    "evidencia_publica": "soporte/evidencias/I01.1/verificacion-cierre-20261130.json",
     "estado": "Comprobaciones de cierre correctas"
   },
   "validaciones_cierre": [
@@ -152,7 +152,7 @@
       "previsto": "Gestionar la iteración",
       "obtenido": "Plan, informe, retrospectiva y vídeo",
       "remanente": "Envío y gestión de próximas iteraciones",
-      "evidencia": "https://github.com/CarlosCorCha/nexo/blob/main/docs/entregas/cierre-20261130.md"
+      "evidencia": "https://github.com/CarlosCorCha/nexo/blob/main/docs/entregas/final-20261130.md#calendario-vigente"
     },
     {
       "id": "ET01",
@@ -173,14 +173,14 @@
       "previsto": "Dos cuentas de demostración",
       "obtenido": "Carlos y Ana, sin duplicados al reiniciar",
       "remanente": "Oficina y escenarios de reservas",
-      "evidencia": "https://github.com/CarlosCorCha/nexo/blob/main/docs/manual/verificacion-cierre-20261130.json"
+      "evidencia": "https://github.com/CarlosCorCha/nexo/blob/main/soporte/evidencias/I01.1/verificacion-cierre-20261130.json"
     },
     {
       "id": "HU01",
       "previsto": "Arranque y persistencia inicial",
       "obtenido": "ZIP propio y datos conservados",
       "remanente": "Plano, reservas y prueba sin Internet",
-      "evidencia": "https://github.com/CarlosCorCha/nexo/blob/main/docs/manual/verificacion-cierre-20261130.json"
+      "evidencia": "https://github.com/CarlosCorCha/nexo/blob/main/soporte/evidencias/I01.1/verificacion-cierre-20261130.json"
     },
     {
       "id": "HU02",
@@ -194,7 +194,7 @@
       "previsto": "Permisos del incremento",
       "obtenido": "Administración rechazada a Carlos",
       "remanente": "Catálogos, solicitudes e informes",
-      "evidencia": "https://github.com/CarlosCorCha/nexo/blob/main/docs/manual/verificacion-cierre-20261130.json"
+      "evidencia": "https://github.com/CarlosCorCha/nexo/blob/main/soporte/evidencias/I01.1/verificacion-cierre-20261130.json"
     }
   ],
   "mejoras_siguiente_iteracion": [
@@ -230,6 +230,6 @@
   ],
   "reestimacion_siguiente_iteracion": {
     "ruta": "reestimacion-02.json",
-    "sha256": "efbaa9ea48e26ee07ef7d825dd4ed3dcd2f39a75d34cbae6efc1f4bd5eb6eca7"
+    "sha256": "e7d50f5ecc7b46a7916c7c96640eeb7b98411cbf06fcd64a1478498f8c1371d9"
   }
 }

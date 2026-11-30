@@ -75,8 +75,8 @@
       "documento": "CARLOS DANIEL CORDERO CHAPARRO - PLANIFICACIÓN 1 DE NEXO",
       "version": "1.9",
       "paginas": 7,
-      "sha256_word": "30c7b30fe2c1c456e78512c3956b64c0da061b52bf3bae836145ab3c1530fb28",
-      "sha256_pdf": "8f3661b791c211c7c314e4ae03feede541dda92372d60ed5683789c91ccc6eed",
+      "sha256_word": "12c65f31a3e862ec91acb440aa039cac8b096a9c1dc0abb98533d01939ffdb1d",
+      "sha256_pdf": "943bc63a46c365c0645e7b710f748fa9d65bb2d05cda4c1027c899247dbe345f",
       "destinos_indice": [
         3,
         3,
@@ -95,8 +95,8 @@
       "documento": "CARLOS DANIEL CORDERO CHAPARRO - INFORME 1 Y PLANIFICACIÓN 2 DE NEXO",
       "version": "1.7",
       "paginas": 11,
-      "sha256_word": "b6ac48384ed63d07bbc87b90400c666c738de099bc69c62a39922fdc7f27b328",
-      "sha256_pdf": "0e9f91771a463d882f29a857406e1bfaeb021acee12d91f24efd47177964ea24",
+      "sha256_word": "5b90fbc4bc8598362615e5710dbc18d7b33807c3c080f7bb9a338eeb40476f1c",
+      "sha256_pdf": "c1e424ca010bce0e9db56e2e37e61dd09fada1de225b898df72f78cc71f712bb",
       "destinos_indice": [
         3,
         3,
@@ -124,16 +124,24 @@
   "revision_visual": "Las 18 páginas renderizadas revisadas sin defectos visibles",
   "indices_y_plantilla_verificados": true,
   "reestimacion": {
-    "ruta": "../iteraciones/reestimacion-02.json",
-    "sha256": "efbaa9ea48e26ee07ef7d825dd4ed3dcd2f39a75d34cbae6efc1f4bd5eb6eca7"
+    "ruta": "../../planificacion/reestimacion-02.json",
+    "sha256": "e7d50f5ecc7b46a7916c7c96640eeb7b98411cbf06fcd64a1478498f8c1371d9"
   },
   "casos_aceptacion_previstos": 9,
-  "verificacion_automatizacion": "docs/manual/verificacion-contrato-20261130.json",
+  "verificacion_automatizacion": "soporte/evidencias/automatizacion/verificacion-contrato-20261130.json",
   "edicion_final_video": {
     "fecha": "2026-11-30",
     "segundos": 220.88,
     "sha256": "05ab259e905f5b7f4bb9ab5cce5560c28a6575cfafc4b3a3a521695380d42a74",
     "url": "https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1-actualizado.mp4",
     "voz_sintetica": false
+  },
+  "reorganizacion_documental": {
+    "fecha": "2026-11-30",
+    "contenido_y_maquetacion_conservados": true,
+    "rutas_actualizadas": true,
+    "criterios_horas_y_versiones_conservados": true,
+    "pdf_planificacion_sincronizado_con_word_editable": true,
+    "maquetacion_de_la_fuente_word_conservada": true
   }
 }

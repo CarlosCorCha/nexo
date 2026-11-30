@@ -1,0 +1,45 @@
+{
+  "fecha_revision": "2026-11-30T23:13:00.942279+01:00",
+  "finalidad": "Reorganización documental y actualización de enlaces, conservando el trabajo existente.",
+  "base_publica_ensayada": "856960abc8c34a95d59b3315c43996e7c24ae3b9",
+  "codigo_publicado_conservado": true,
+  "compilacion": {
+    "errores": 0,
+    "advertencias": 0
+  },
+  "integracion": {
+    "correctas": 17,
+    "fallidas": 0
+  },
+  "comprobaciones_paquete": 12,
+  "comprobaciones_contrato_informe": 12,
+  "paquete_temporal_sha256": "ef3a40af6a17ea37ac6c98032bfa1f059f990a168a2649ed573b6635bafd3172",
+  "paquete_temporal_sustituye_I01_1": false,
+  "documentos": [
+    {
+      "documento": "CARLOS DANIEL CORDERO CHAPARRO - PLANIFICACIÓN 1 DE NEXO",
+      "paginas": 7,
+      "texto_y_maquetacion_conservados": true,
+      "word_render_identico_al_pdf": true,
+      "sha256_word": "12c65f31a3e862ec91acb440aa039cac8b096a9c1dc0abb98533d01939ffdb1d",
+      "sha256_pdf": "943bc63a46c365c0645e7b710f748fa9d65bb2d05cda4c1027c899247dbe345f"
+    },
+    {
+      "documento": "CARLOS DANIEL CORDERO CHAPARRO - INFORME 1 Y PLANIFICACIÓN 2 DE NEXO",
+      "paginas": 11,
+      "texto_y_maquetacion_conservados": true,
+      "word_render_identico_al_pdf": true,
+      "sha256_word": "5b90fbc4bc8598362615e5710dbc18d7b33807c3c080f7bb9a338eeb40476f1c",
+      "sha256_pdf": "c1e424ca010bce0e9db56e2e37e61dd09fada1de225b898df72f78cc71f712bb"
+    }
+  ],
+  "paginas_word_verificadas": 18,
+  "pdf_planificacion_sincronizado_con_su_word": true,
+  "fuente_canonica_reestimacion": {
+    "archivo": "../planificacion/reestimacion-02.json",
+    "sha256": "e7d50f5ecc7b46a7916c7c96640eeb7b98411cbf06fcd64a1478498f8c1371d9"
+  },
+  "calendario_estimaciones_y_criterios_conservados": true,
+  "publicacion_ampliacion_local_de_codigo": false,
+  "envio_al_campus_realizado": false
+}

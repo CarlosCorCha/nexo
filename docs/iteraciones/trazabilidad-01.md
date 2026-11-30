@@ -5,7 +5,7 @@
 6 de 121 PH: 4,96 %; 5,0 % redondeado. Se cuentan únicamente elementos completos. Es avance por puntos del backlog, no porcentaje de código, tiempo invertido ni cobertura funcional total.
 Se mantienen GE01, ET01 y HU02 terminados y los otros cinco elementos parciales. Presento las 21 tareas del subconjunto completadas en la entrega del 30/11; las tablas posteriores conservan sus cortes históricos.
 Se registran 12 horas personales acumuladas, confirmadas el 29/11: 2 de planificación, 1 de pruebas y 9 sin desglose por tarea. Se conserva la previsión de 16 horas. La falta de un registro completo y homogéneo impide evaluar con rigor el error de estimación o atribuir una mejora de productividad a la asistencia. No se reconstruyen horas por tarea.
-[Informe vigente](cierre-01.md) · [Registro de revisiones](registro-planificacion.md).
+[Informe vigente](cierre-01.md) · [Registro de revisiones](iteracion-01.md#registro-de-revisiones).
 
 Versión I01.1. Corte real: 28/11/2026. Periodo previsto: 25–30/11/2026.
 
@@ -37,7 +37,7 @@ La revisión de código y documentos constituye evidencia de diseño; las prueba
 | HU03-CA02 | Al cambiar en una petición el identificador de una solicitud ajena, el servidor rechaza la modificación; ocultar el botón no es la única protección. | Pendiente | Profile_ignores_another_account_identifier solo comprueba el perfil | La prueba de identificadores de solicitudes ajenas se ejecutará al implementar solicitudes. |
 | HU03-CA03 | Un empleado no accede a catálogos ni informes globales mediante una URL directa; la respuesta no expone datos restringidos. | Parcial | Employee_direct_admin_url_is_denied_without_restricted_data; ZIP: acceso restringido | Administración denegada a Carlos. Catálogos e informes globales pendientes. |
 
-[Resultados de I01.1](../manual/verificacion-I01.1.json) · [Arquitectura](../arquitectura.md) · [Versión y huellas](../entregas/I01.1.json)
+[Resultados de I01.1](../../soporte/evidencias/I01.1/verificacion-I01.1.json) · [Arquitectura](../arquitectura.md) · [Versión y huellas](../../soporte/evidencias/I01.1/manifiesto.json)
 
 ## Resultado histórico del desglose al 28/11
 
@@ -92,7 +92,7 @@ Esta actualización no cambia los criterios ni los resultados históricos del 28
 Se añade una revisión adicional ejecutada el **29/11/2026**, con doce comprobaciones del mismo ZIP y recorrido en navegador correctos.
 La cobertura y el texto de los criterios del corte técnico del 28/11 permanecen intactos.
 La solicitud de excepción para el periodo previsto de seis días figura en el informe; no consta autorización del profesor.
-[Registro de la revisión previa](../manual/revision-previa-cierre-20261130.json).
+[Registro de la revisión previa](../../soporte/evidencias/I01.1/historico/revision-previa-cierre-20261130.json).
 El cierre previsto del 30/11 y el envío al aula no se presentan como realizados.
 
 ## Cierre documental del 30/11/2026
@@ -101,4 +101,4 @@ El informe vigente tiene fecha de corte 30/11. Se han repetido doce comprobacion
 Las tablas anteriores conservan el corte técnico del 28/11 y las actualizaciones fechadas del 29/11. Las veintiuna tareas del subconjunto están completadas desde el 29/11; el cierre documental se formaliza el 30/11.
 El avance continúa en seis PH, tres elementos terminados y cinco parciales. La gestión de iteraciones sigue abierta para el proyecto.
 Las dieciséis horas son estimadas; las doce horas personales fueron confirmadas el 29/11.
-[Registro de cierre](../manual/verificacion-cierre-20261130.json) · [Cronología y calendario](../entregas/cierre-20261130.md).
+[Registro de cierre](../../soporte/evidencias/I01.1/verificacion-cierre-20261130.json) · [Cronología y calendario](../entregas/final-20261130.md#calendario-vigente).

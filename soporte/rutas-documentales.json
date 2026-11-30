@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "rutas": {
+    "iteracion-01-proyecto.json": "soporte/planificacion/proyecto.json",
+    "docs/entregas/I01.1.json": "soporte/evidencias/I01.1/manifiesto.json",
+    "docs/entregas/revision-final-20261130.json": "soporte/evidencias/entrega-20261130/revision-final.json",
+    "docs/entregas/revision-documental-20261130.json": "soporte/evidencias/I01.1/historico/revision-documental-20261130.json",
+    "docs/entregas/cierre-20261130.md": "docs/entregas/final-20261130.md#calendario-vigente",
+    "docs/historico/incidencias-20261130.json": "soporte/evidencias/I01.1/historico/incidencias-20261130.json",
+    "docs/historico/revisiones-25-30-noviembre.md": "soporte/evidencias/I01.1/historico/revisiones-25-30-noviembre.md",
+    "docs/interfaz-20261128.md": "docs/implementacion.md#interfaz",
+    "docs/manual/README.md": "docs/implementacion.md",
+    "docs/manual/creacion-paso-a-paso.md": "docs/implementacion.md#creacion-de-la-aplicacion-y-sqlite",
+    "docs/manual/creacion-paso-a-paso.json": "soporte/evidencias/creacion/creacion-paso-a-paso.json",
+    "docs/manual/creacion/evidencias.json": "soporte/evidencias/creacion/evidencias.json",
+    "docs/manual/capturas.json": "soporte/evidencias/I01.1/capturas.json",
+    "docs/manual/interfaz-20261128.json": "soporte/evidencias/I01.1/interfaz-20261128.json",
+    "docs/manual/verificacion-contrato-20261130.json": "soporte/evidencias/automatizacion/verificacion-contrato-20261130.json",
+    "docs/verificacion.md": "docs/pruebas.md",
+    "docs/iteraciones/reestimacion-02.md": "docs/iteraciones/iteracion-02.md#reestimacion-del-esfuerzo",
+    "docs/iteraciones/registro-planificacion.md": "docs/iteraciones/iteracion-01.md#registro-de-revisiones",
+    "docs/planificacion/hoja-de-ruta.json": "soporte/planificacion/hoja-de-ruta.json",
+    "docs/planificacion/hoja-de-ruta.md": "docs/iteraciones/hoja-de-ruta.md",
+    "docs/iteraciones/iteracion-01.json": "soporte/planificacion/iteracion-01.json",
+    "docs/iteraciones/iteracion-02.json": "soporte/planificacion/iteracion-02.json",
+    "docs/iteraciones/cierre-01.json": "soporte/planificacion/cierre-01.json",
+    "docs/iteraciones/trazabilidad-01.json": "soporte/planificacion/trazabilidad-01.json",
+    "docs/iteraciones/registro-planificacion.json": "soporte/planificacion/registro-planificacion.json",
+    "docs/iteraciones/reestimacion-02.json": "soporte/planificacion/reestimacion-02.json",
+    "docs/iteraciones/registro-trabajo-02.csv": "soporte/planificacion/registro-trabajo-02.csv",
+    "docs/manual/verificacion.json": "soporte/evidencias/I01.1/historico/verificacion.json",
+    "docs/manual/verificacion-20261127.json": "soporte/evidencias/I01.1/historico/verificacion-20261127.json",
+    "docs/manual/verificacion-20261129.json": "soporte/evidencias/I01.1/historico/verificacion-20261129.json",
+    "docs/manual/revision-previa-cierre-20261130.json": "soporte/evidencias/I01.1/historico/revision-previa-cierre-20261130.json",
+    "docs/manual/verificacion-I01.1.json": "soporte/evidencias/I01.1/verificacion-I01.1.json",
+    "docs/manual/verificacion-cierre-20261130.json": "soporte/evidencias/I01.1/verificacion-cierre-20261130.json"
+  },
+  "compatibilidad_markdown": {
+    "docs/manual/README.md": "docs/implementacion.md",
+    "docs/manual/creacion-paso-a-paso.md": "docs/implementacion.md#creacion-de-la-aplicacion-y-sqlite",
+    "docs/verificacion.md": "docs/pruebas.md",
+    "docs/iteraciones/reestimacion-02.md": "docs/iteraciones/iteracion-02.md#reestimacion-del-esfuerzo",
+    "docs/iteraciones/registro-planificacion.md": "docs/iteraciones/iteracion-01.md#registro-de-revisiones",
+    "docs/entregas/cierre-20261130.md": "docs/entregas/final-20261130.md#calendario-vigente"
+  },
+  "manifiesto_original_conservado": "docs/entregas/I01.1.json",
+  "compatibilidad_json_citada_en_pdf": [
+    "docs/entregas/I01.1.json",
+    "docs/manual/verificacion-I01.1.json",
+    "docs/manual/verificacion-cierre-20261130.json"
+  ]
+}

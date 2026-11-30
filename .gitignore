@@ -10,3 +10,5 @@ artifacts/
 *.db-shm
 *.db-wal
 *.log
+**/__pycache__/
+*.py[cod]
