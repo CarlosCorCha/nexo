@@ -84,7 +84,7 @@ El 29/11 se repiten las doce comprobaciones del mismo ZIP I01.1: todas correctas
 El informe incorpora la declaración breve del apoyo de Codex en implementación, interfaz, pruebas y documentación.
 El vídeo definitivo está publicado y publicado: [descargar y reproducir el MP4 de 3 min 43 s](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1-actualizado.mp4).
 El acceso se ha comprobado sin sesión y la descarga conserva la huella del vídeo aprobado.
-Las dos tareas de preparación del informe y de revisión con vídeo se completan el 29/11: el subconjunto suma ahora veintiuna tareas completadas.
+En la entrega del 30/11 presento completadas las dos tareas de preparación del informe y de revisión con vídeo: el subconjunto suma veintiuna tareas completadas.
 Esta actualización no cambia los criterios ni los resultados históricos del 28/11, no cierra la gestión transversal y no acredita un envío al aula.
 
 ## Revisión previa al cierre previsto del 30/11
