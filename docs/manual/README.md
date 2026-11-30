@@ -148,5 +148,5 @@ La prueba sin Internet del circuito completo, incluido el plano, queda pendiente
 
 GE01, ET01 y HU02 están terminados; los otros cinco elementos seleccionados conservan remanentes.
 Las 21 tareas del subconjunto están completadas; no equivalen a completar el producto.
-La declaración de uso de IA y dos solicitudes técnicas reales seleccionadas permanecen en el [informe](../iteraciones/cierre-01.md#uso-de-herramientas).
+La declaración de uso de IA permanece en el [informe](../iteraciones/cierre-01.md#uso-de-herramientas).
 Las limitaciones de las revisiones anteriores se conservan en sus versiones fechadas, sin presentarlas como instrucciones de uso actuales.

@@ -76,8 +76,6 @@ Segunda iteración del 1 al 10/12, antes del plazo del aula del 13/12. Siete ele
 
 He utilizado Codex para generar y revisar propuestas de código, interfaz, pruebas y documentación, y para ejecutar comprobaciones automatizadas. He fijado el alcance y las prioridades y he realizado un recorrido de uso con los dos perfiles de demostración. Distingo las verificaciones automatizadas de mi comprobación de uso y asumo la responsabilidad del contenido entregado.
 
-El PDF recoge dos solicitudes técnicas reales seleccionadas, sin constituir una transcripción completa.
-
 ## Vídeo y acceso a la entrega
 
 [Vídeo de la entrega final del 30/11](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1-actualizado.mp4).
