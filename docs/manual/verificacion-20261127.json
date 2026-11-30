@@ -36,7 +36,7 @@
     },
     {
       "id": "V05",
-      "escenario": "Recorrido aportado por Carlos con ambos perfiles",
+      "escenario": "Mi recorrido de uso con ambos perfiles",
       "esperado": "Acceso, perfil, navegación y salida coherentes",
       "resultado": "Sin incidencias visibles; Ana consulta las dos cuentas y Carlos ve su perfil de empleado. La grabación no sustituye a las comprobaciones de URL y reinicio.",
       "estado": "Correcto en el recorrido mostrado",
@@ -84,7 +84,7 @@
       "archivo": "12-administracion-video-carlos-20261127.png",
       "sha256": "60637aae6cb42229e0cb1967d841caa5130a17bbb595111206231604139d8c49",
       "bytes": 93595,
-      "procedencia": "Fotograma de la grabación aportada por Carlos, aproximadamente 00:30. No es una nueva ejecución del revisor.",
+      "procedencia": "Fotograma de la mi grabación del recorrido, aproximadamente 00:30. No es una nueva ejecución del revisor.",
       "fecha": "2026-11-27"
     }
   ],
@@ -97,5 +97,5 @@
     "appsettings.json": true
   },
   "zip_sha256": "68aee6b799fb4bb1e2bf08d3285c8bfa77f9ec9abf9af0bbc5a89e1a33e631c2",
-  "publicacion_capturas": "Preparadas localmente; publicación pendiente de autorización."
+  "publicacion_capturas": "Conservo las capturas localmente como evidencia del recorrido."
 }

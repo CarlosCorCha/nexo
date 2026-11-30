@@ -7,11 +7,11 @@ Se implementan arranque local, persistencia técnica y acceso con Empleado y Adm
 Plano, reservas, catálogos y automatismos mantienen sus criterios pendientes.
 
 - [Índice de entrega, paquete y resultados vigentes](docs/entregas/final-20261130.md).
-- [Planificación 1 · versión 1.8](docs/iteraciones/iteracion-01.md).
-- [Informe 1 y Planificación 2 · versión 1.6](docs/iteraciones/cierre-01.md).
+- [Planificación 1 · versión 1.9](docs/iteraciones/iteracion-01.md).
+- [Informe 1 y Planificación 2 · versión 1.7](docs/iteraciones/cierre-01.md).
 - [Matriz de criterios y remanentes](docs/iteraciones/trazabilidad-01.md).
 - [Primera iteración](https://github.com/users/CarlosCorCha/projects/1/views/3) · [Segunda iteración](https://github.com/users/CarlosCorCha/projects/1/views/4).
-- [Vídeo aprobado del 29/11 · 3 min 43 s](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4).
+- [Vídeo final del 30/11 · 3 min 41 s](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1-actualizado.mp4).
 
 Se mantienen 16 h estimadas en la primera planificación, 32 h estimadas revisadas en la segunda (línea base anterior de 14 h) y 12 h personales confirmadas el 29/11, de las que 9 carecen de desglose por tarea.
 El avance es **6/121 PH (4,96 %)**; no equivale a cobertura funcional total.
@@ -68,8 +68,8 @@ Las migraciones se aplican al arrancar; no se precisa un comando de creación ma
 - [Tablero de la primera iteración](https://github.com/users/CarlosCorCha/projects/1/views/3).
 - [Backlog aprobado](https://github.com/users/CarlosCorCha/projects/1).
 
-Carlos prioriza y verifica el incremento antes de aceptarlo.
-Se utiliza asistencia de Codex para implementar, comprobar y documentar el software.
+Priorizo el trabajo y contrasto el incremento con sus criterios de aceptación.
+Utilizo Codex para generar y revisar propuestas de implementación, pruebas y documentación y para ejecutar comprobaciones automatizadas.
 
 ## Versión de referencia de la primera entrega
 
@@ -84,13 +84,13 @@ Los paquetes anteriores y el ZIP de reproducción del manual son evidencias hist
 - [Informe de avance y próxima planificación](docs/iteraciones/cierre-01.md).
 - [Guía de creación y decisiones de implementación](docs/manual/creacion-paso-a-paso.md).
 
-Las capturas nuevas se incluyen en el manual Word y PDF; se mantienen locales mientras su publicación externa no esté autorizada.
-## Registro histórico de preparación del 29 de noviembre
+Conservo las capturas del manual Word y PDF como evidencia local y publico los resultados de las comprobaciones en el repositorio.
+## Preparación final de la entrega del 30 de noviembre
 
-El [vídeo de avance de 3 min 43 s](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4) está aprobado por Carlos y publicado con acceso sin sesión.
+He preparado el [vídeo final de 3 min 41 s](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1-actualizado.mp4) para la entrega del 30/11; se puede reproducir sin iniciar sesión.
 La [Planificación 1](docs/iteraciones/iteracion-01.md) mantiene ocho elementos, veintiuna tareas y dieciséis horas estimadas.
 El [Informe 1 y la Planificación 2](docs/iteraciones/cierre-01.md) registran doce horas personales acumuladas, tres elementos completos y cinco parciales.
-La segunda iteración está planificada del **1 al 10/12**, con siete elementos, diecinueve tareas y catorce horas estimadas; el plazo del aula es el 13/12.
+Planifico la segunda iteración del **1 al 10/12**, con siete elementos, diecinueve tareas y **32 horas estimadas revisadas**; conservo las 14 h anteriores como línea base. El plazo del aula es el 13/12.
 El [registro público de la repetición del ZIP](docs/manual/verificacion-20261129.json) conserva sus doce comprobaciones correctas.
 La declaración breve de uso de herramientas está incorporada al informe. El envío al aula sigue pendiente.
 Las notas y resultados del 27 y 28/11 se conservan como registros históricos.

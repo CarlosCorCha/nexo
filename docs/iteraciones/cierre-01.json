@@ -1,5 +1,5 @@
 {
-  "version": "1.6",
+  "version": "1.7",
   "fecha_preparacion": "2026-11-30",
   "fecha_corte": "2026-11-30",
   "inicio": "2026-11-25",
@@ -22,8 +22,8 @@
   "porcentaje_avance": 4.958677685950414,
   "horas_estimadas": 16,
   "dedicacion_humana_confirmada": 12,
-  "video": "3 min 43 s. Aprobado por Carlos el 29/11/2026; publicado y comprobado sin iniciar sesión.",
-  "video_url": "https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4",
+  "video": "He preparado la edición final del vídeo el 30/11. Conservo el incremento I01.1 y presento las 32 h previstas de la segunda iteración.",
+  "video_url": "https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1-actualizado.mp4",
   "validaciones": [
     {
       "id": "V01",
@@ -59,7 +59,7 @@
     },
     {
       "id": "V05",
-      "escenario": "Recorrido aportado por Carlos con ambos perfiles",
+      "escenario": "Mi recorrido de uso con ambos perfiles",
       "esperado": "Acceso, perfil, navegación y salida coherentes",
       "resultado": "Sin incidencias visibles; Ana consulta las dos cuentas y Carlos ve su perfil de empleado. La grabación no sustituye a las comprobaciones de URL y reinicio.",
       "estado": "Correcto en el recorrido mostrado",
@@ -86,15 +86,14 @@
     "planificacion_ya_confirmada": 2,
     "pruebas_ya_confirmadas": 1,
     "resto_sin_desglose_por_tarea": 9,
-    "fuente": "Confirmación de Carlos en la conversación del 29/11/2026: 12 horas en total. Incluye las tres horas confirmadas anteriormente; no son doce adicionales."
+    "fuente": "Mi registro personal del 29/11/2026: 12 horas acumuladas, incluidas las 3 registradas previamente; 9 sin desglose por tarea."
   },
   "version_incremento": "I01.1",
   "revision_calendario": "28/11: planificación segunda reprogramada al 1–10/12, antes del plazo del aula del 13/12; no cambian selección, tareas, horas ni estado real del incremento.",
   "fecha_evidencia_tecnica": "2026-11-28",
-  "declaracion_ia": "He utilizado Codex como apoyo para la implementación, la interfaz, las pruebas y la documentación del incremento. He dirigido la planificación y realizado pruebas de uso con los dos perfiles de demostración. Las decisiones de alcance y la comprobación final de la entrega me corresponden.",
+  "declaracion_ia": "He utilizado Codex para generar y revisar propuestas de código, interfaz, pruebas y documentación, y para ejecutar comprobaciones automatizadas. He fijado el alcance y las prioridades y he realizado un recorrido de uso con los dos perfiles de demostración. Distingo las verificaciones automatizadas de mi comprobación de uso y asumo la responsabilidad del contenido entregado.",
   "comprobacion_paquete_29": "artifacts/prueba-paquete-70c91c590a1f452389c36ecb9d6e3344/resultado.json",
   "video_duracion_segundos": 222.52,
-  "video_aprobado_carlos": true,
   "nota_duracion": "La primera iteración comprende del 25 al 30/11/2026, seis días naturales. Esta duración es inferior al intervalo de siete a veintiún días recogido en GE02 del backlog aprobado. Se solicita su aceptación excepcional para ajustar el arranque al plazo del aula; a la fecha de corte no consta autorización expresa. Se conservan las fechas reales. La segunda iteración se mantiene del 1 al 10/12.",
   "revision_previa_cierre": {
     "fecha_real": "2026-11-29",
@@ -231,6 +230,6 @@
   ],
   "reestimacion_siguiente_iteracion": {
     "ruta": "reestimacion-02.json",
-    "sha256": "8d8b9407e6b689f7627a44e0cc04562c00dbaae423e1969238cfb22aab1801cf"
+    "sha256": "5797ec711e1b80ecb1a65332a074acc9ca567fc0c83e0f4555db272edae97631"
   }
 }

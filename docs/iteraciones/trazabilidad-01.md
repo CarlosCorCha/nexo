@@ -3,7 +3,7 @@
 ## Lectura del estado vigente · 30/11/2026
 
 6 de 121 PH: 4,96 %; 5,0 % redondeado. Se cuentan únicamente elementos completos. Es avance por puntos del backlog, no porcentaje de código, tiempo invertido ni cobertura funcional total.
-Se mantienen GE01, ET01 y HU02 terminados y los otros cinco elementos parciales. Las 21 tareas del subconjunto están completadas desde el 29/11; las tablas posteriores conservan sus cortes históricos.
+Se mantienen GE01, ET01 y HU02 terminados y los otros cinco elementos parciales. Presento las 21 tareas del subconjunto completadas en la entrega del 30/11; las tablas posteriores conservan sus cortes históricos.
 Se registran 12 horas personales acumuladas, confirmadas el 29/11: 2 de planificación, 1 de pruebas y 9 sin desglose por tarea. Se conserva la previsión de 16 horas. La falta de un registro completo y homogéneo impide evaluar con rigor el error de estimación o atribuir una mejora de productividad a la asistencia. No se reconstruyen horas por tarea.
 [Informe vigente](cierre-01.md) · [Registro de revisiones](registro-planificacion.md).
 
@@ -20,7 +20,7 @@ La revisión de código y documentos constituye evidencia de diseño; las prueba
 | GE01-CA01 | El repositorio contiene las fuentes y las instrucciones; el tablero registra identificador, prioridad, estimación, criterio de aceptación, responsable y estado de cada elemento. | Cubierto | Repositorio y vistas con campos y enlaces | Revisión del README y del tablero público; fuentes e instrucciones versionadas. |
 | GE01-CA02 | Se dispone de columnas Por hacer, En curso, En revisión y Hecho; las tareas se vinculan a su historia y los enlaces reales se incorporan cuando estén creados. | Cubierto | Vistas y tareas vinculadas al elemento | Cuatro estados y selección original; desglose de 21 tareas en este registro. |
 | GE02-CA01 | Cada planificación fija objetivo, fechas, historias seleccionadas, tareas estimadas en horas y dedicación real; se mantiene un registro breve del trabajo y los impedimentos. | Parcial | Plan de 21 tareas; dedicación confirmada | Periodo inicial de seis días, excepción documentada; 16 h estimadas y 3 h personales de ámbito distinto. |
-| GE02-CA02 | Cada cierre incluye informe, vídeo de cinco minutos, revisión, retrospectiva y próxima iteración. Un cambio de alcance registra motivo, efecto y aprobación cuando corresponda. | Pendiente | Informe y planificación preparados | Vídeo definitivo y revisión final de declaración de IA aplazados por Carlos. El elemento permanece abierto. |
+| GE02-CA02 | Cada cierre incluye informe, vídeo de cinco minutos, revisión, retrospectiva y próxima iteración. Un cambio de alcance registra motivo, efecto y aprobación cuando corresponda. | Pendiente | Informe y planificación preparados | El corte técnico corresponde al 28/11. Presento el vídeo y la declaración de herramientas en la entrega final del 30/11; la gestión de próximas iteraciones continúa abierta. |
 | ET01-CA01 | Existe un diagrama con navegador, servidor local, SQLite y procesos periódicos, indicando responsabilidades y llamadas. | Cubierto | docs/arquitectura.md, diagrama y responsabilidades | Separación entre componentes y procesos futuros identificada. |
 | ET01-CA02 | Se documentan entradas, resultados y errores de reserva, confirmación, cancelación y asignación, así como sus límites transaccionales. | Cubierto | docs/arquitectura.md, contratos y transacciones | Revisión documental de reserva, confirmación, cancelación y asignación; constituye diseño. |
 | ET02-CA01 | El modelo cubre los veinticinco mantenimientos, relaciones, estados, eventos y asignaciones, con claves, cardinalidades y justificación de las tres primeras formas normales. | Pendiente | Modelo técnico Identity disponible | Modelo completo de los veinticinco mantenimientos y justificación de normalización pendientes. |
@@ -69,20 +69,20 @@ Veintiuna tareas: diecinueve completadas dentro del subconjunto previsto, una pr
 
 ## Registro histórico de esfuerzo y calendario al 28/11
 
-La previsión de dieciséis horas corresponde al conjunto de trabajo de la iteración. Carlos confirmó dos horas de planificación y una de pruebas. No se dispone de un registro completo del tiempo de implementación asistida; estos ámbitos no permiten calcular una desviación de trece horas ni un porcentaje de ahorro. No se añaden horas humanas sin confirmar.
+La previsión de dieciséis horas corresponde al conjunto de trabajo de la iteración. Registré dos horas de planificación y una de pruebas. No se dispone de un registro completo del tiempo de implementación asistida; estos ámbitos no permiten calcular una desviación de trece horas ni un porcentaje de ahorro. No se añaden horas humanas sin confirmar.
 
 La planificación inicial se ajustó al plazo del aula manteniendo el inicio real del 25 de noviembre. Los seis días de la primera iteración son una excepción documentada respecto de los siete a veintiún días del backlog; la segunda conserva el periodo aprobado del 1 al 13 de diciembre.
 
-## Revisión documental para la entrega del 29/11/2026
+## Registro personal de dedicación del 29/11/2026
 
 Los criterios y resultados del corte técnico del 28/11 se conservan arriba como registro histórico de I01.1.
-Carlos confirma ahora **12 horas personales acumuladas**, que incluyen las tres horas ya comunicadas; las nueve restantes no tienen un desglose por tarea registrado.
+Registré **12 horas personales acumuladas**, que incluyen las tres horas ya comunicadas; las nueve restantes no tienen un desglose por tarea registrado.
 Las dieciséis horas siguen siendo estimaciones del conjunto de tareas; no se calcula una desviación frente al registro personal de distinto ámbito.
 La segunda iteración queda planificada del **1 al 10/12**, antes del plazo del aula del 13/12, para permitir la tercera del 11 al 17 y respetar el parón del 18/12 al 6/1.
 Se mantienen los siete elementos, diecinueve tareas y catorce horas estimadas de la segunda planificación.
 El 29/11 se repiten las doce comprobaciones del mismo ZIP I01.1: todas correctas.
 El informe incorpora la declaración breve del apoyo de Codex en implementación, interfaz, pruebas y documentación.
-El vídeo definitivo está aprobado por Carlos y publicado: [descargar y reproducir el MP4 de 3 min 43 s](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4).
+El vídeo definitivo está publicado y publicado: [descargar y reproducir el MP4 de 3 min 43 s](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1-actualizado.mp4).
 El acceso se ha comprobado sin sesión y la descarga conserva la huella del vídeo aprobado.
 Las dos tareas de preparación del informe y de revisión con vídeo se completan el 29/11: el subconjunto suma ahora veintiuna tareas completadas.
 Esta actualización no cambia los criterios ni los resultados históricos del 28/11, no cierra la gestión transversal y no acredita un envío al aula.

@@ -3,7 +3,7 @@
 Referencia vigente al 30/11/2026: I01.1, consolidado el 28/11.
 El incremento permite arranque local, persistencia técnica, acceso con ambos perfiles y autorización de Administración.
 Los catálogos, el plano y las reservas mantienen sus criterios pendientes.
-El vídeo aprobado el 29/11 está publicado; el envío al campus continúa pendiente.
+He preparado la edición final del vídeo para la entrega del 30/11; todavía no he enviado el trabajo al campus.
 
 [Índice de entrega](../entregas/final-20261130.md) · [Informe vigente](../iteraciones/cierre-01.md) · [Histórico fechado](../historico/revisiones-25-30-noviembre.md).
 

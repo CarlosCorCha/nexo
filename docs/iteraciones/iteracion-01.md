@@ -1,6 +1,6 @@
 # Planificación 1 de Nexo
 
-Versión documental 1.8 preparada para presentación el 30/11/2026. Plan inicial elaborado el 25/11/2026.
+Versión documental 1.9 preparada para presentación el 30/11/2026. Plan inicial elaborado el 25/11/2026.
 Periodo de trabajo: 25–30 de noviembre de 2026.
 
 Esta entrega formaliza la planificación elaborada el 25/11/2026 para la primera iteración de Nexo. Conservo su objetivo, selección de elementos y estimaciones. El periodo comprende del 25 al 30/11; los resultados y la planificación siguiente se presentan en la actividad de cierre correspondiente.
@@ -15,7 +15,7 @@ Este periodo cubre la base técnica y el acceso. El modelo completo, el plano, l
 
 ## Fechas y estimación
 
-La primera iteración comprende del 25 al 30/11/2026, seis días naturales. Esta duración es inferior al intervalo de siete a veintiún días recogido en GE02 del backlog aprobado. Se solicita su aceptación excepcional para ajustar el arranque al plazo del aula; a la fecha de corte no consta autorización expresa. Se conservan las fechas reales. La segunda iteración se mantiene del 1 al 10/12.
+La primera iteración comprende del 25 al 30/11/2026, seis días naturales. Esta duración es inferior al intervalo de siete a veintiún días recogido en GE02 del backlog aprobado. Solicito su aceptación excepcional para ajustar el arranque al plazo del aula; a la fecha de corte no consta autorización expresa. Se conservan las fechas reales. La segunda iteración se mantiene del 1 al 10/12.
 
 La referencia agregada inicial de 14 horas se concreta en 16 al explicitar dos tareas de gestión ya previstas en el backlog: informe y próxima planificación (1 h estimada), y revisión, retrospectiva y vídeo (1 h estimada).
 

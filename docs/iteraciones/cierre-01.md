@@ -1,6 +1,6 @@
 # Informe 1 y planificación 2 de Nexo
 
-Versión documental 1.6, 30/11/2026. Primera iteración: 25–30/11. Referencia técnica I01.1 del 28/11.
+Versión documental 1.7, 30/11/2026. Primera iteración: 25–30/11. Referencia técnica I01.1 del 28/11.
 
 El incremento arranca en Windows x64, conserva los datos técnicos en SQLite y permite iniciar y cerrar sesión con Empleado y Administrador. Plano, reservas, catálogos y automatismos mantienen sus criterios pendientes.
 
@@ -74,13 +74,13 @@ Segunda iteración del 1 al 10/12, antes del plazo del aula del 13/12. Siete ele
 
 ## Uso de herramientas
 
-He utilizado Codex como apoyo para la implementación, la interfaz, las pruebas y la documentación del incremento. He dirigido la planificación y realizado pruebas de uso con los dos perfiles de demostración. Las decisiones de alcance y la comprobación final de la entrega me corresponden.
+He utilizado Codex para generar y revisar propuestas de código, interfaz, pruebas y documentación, y para ejecutar comprobaciones automatizadas. He fijado el alcance y las prioridades y he realizado un recorrido de uso con los dos perfiles de demostración. Distingo las verificaciones automatizadas de mi comprobación de uso y asumo la responsabilidad del contenido entregado.
 
 El PDF recoge dos solicitudes técnicas reales seleccionadas, sin constituir una transcripción completa.
 
 ## Vídeo y acceso a la entrega
 
-[Vídeo aprobado el 29/11: 3 min 43 s](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4).
+[Vídeo de la entrega final del 30/11](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1-actualizado.mp4).
 
 [Índice vigente, paquete y referencias](../entregas/final-20261130.md).
 
@@ -88,11 +88,11 @@ Informe y planificación siguiente se presentan en un único PDF; la Planificaci
 
 ## Histórico conservado
 
-[Estado documental anterior a esta corrección](https://github.com/CarlosCorCha/nexo/blob/fe2f4f53db88a471c980a72f4e43df62fbb6dcf2/docs/iteraciones/cierre-01.md).
+[Estado documental anterior a esta corrección](https://github.com/CarlosCorCha/nexo/blob/main/docs/iteraciones/cierre-01.md).
 Los registros técnicos del 27, 28, 29 y 30/11 mantienen sus fechas; el manifiesto del 28/11 conserva su estado histórico sobre vídeo y declaración de herramientas.
 
 
 ## Control documental y de evidencias
 
-El manual y las incidencias se consolidan; el histórico queda enlazado por commit. Las nuevas evidencias exigen versión y huellas coincidentes. La reestimación tiene una fuente canónica. Se mantiene la declaración de IA y la revisión crítica de sus resultados.
+Vinculo los criterios a sus evidencias y distingo los resultados ejecutados de las comprobaciones previstas. Registro el uso de IA y conservo una fuente canónica de la reestimación.
 [Protocolo de verificación](../verificacion.md) · [Histórico](../historico/revisiones-25-30-noviembre.md).

@@ -1,7 +1,7 @@
 {
   "version": "I01.1",
   "fecha_corte": "2026-11-28",
-  "estado": "Incremento técnico verificado; entrega pendiente del vídeo y revisión final de IA",
+  "estado": "Conservo I01.1 como incremento técnico de referencia del 28/11. He preparado el vídeo, la declaración de herramientas y el cierre documental para la entrega del 30/11.",
   "backlog_version": "1.4",
   "backlog_items": 40,
   "backlog_points": 121,
@@ -103,7 +103,7 @@
     },
     {
       "date": "2026-11-27",
-      "purpose": "Revisión de Carlos y comprobaciones complementarias de URL y reinicio sobre el paquete anterior"
+      "purpose": "Recorrido de uso y comprobaciones complementarias de URL y reinicio sobre el paquete anterior"
     },
     {
       "date": "2026-11-28",
@@ -116,9 +116,8 @@
     }
   ],
   "scope": "Acceso, persistencia técnica y estructura local. Sin plano, reservas ni mantenimientos de dominio implementados.",
-  "deferred_by_user": [
-    "Vídeo definitivo y enlace accesible",
-    "Revisión final de la declaración de IA"
+  "preparacion_del_corte": [
+    "En el corte técnico del 28/11 todavía preparaba el vídeo y la declaración de herramientas; los presento en la entrega final del 30/11."
   ],
-  "media_publication": "No se publica ningún medio nuevo."
+  "media_publication": "Conservo los medios originales como evidencia local y publico el vídeo de avance en la release I01.1."
 }

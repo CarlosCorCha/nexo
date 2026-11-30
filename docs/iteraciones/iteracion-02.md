@@ -1,6 +1,6 @@
 # Iteración 2 · Modelo, datos y primeros catálogos
 
-Planificación 0.6 revisada el 30/11/2026. Periodo: 1–10/12/2026. Plazo del aula: 13/12/2026, 23:59 CET.
+Planificación 0.7 revisada el 30/11/2026. Periodo: 1–10/12/2026. Plazo del aula: 13/12/2026, 23:59 CET.
 Estado: planificada; pendiente de inicio.
 
 Completar el modelo de dominio y los escenarios de demostración, e incorporar los mantenimientos de organización y empleados con persistencia, validaciones y autorización en servidor.
@@ -165,9 +165,9 @@ Cada ejecución registrará criterio original, datos, rol, entrada, resultado, v
 
 | Riesgo | Detección | Respuesta | Responsable |
 |---|---|---|---|
-| R1 · La estimación supera la capacidad disponible. | Revisión inicial I02-GE02-T01, antes del desarrollo; seguimiento C1, C2 y C3. | Contrastar las 32 h previstas con capacidad disponible y ajustar el compromiso con trazabilidad si no cabe. Mantener fechas de esta planificación y criterios; conservar la línea base anterior de 14 h. | Carlos |
-| R2 · Esquema o datos de prueba insuficientes para demostrar relaciones y bajas. | C1, 4/12: migración, estados y escenarios persistentes. | Conservar abierto ET05 o el criterio afectado y registrar su remanente; no confundir datos con circuito implementado. | Carlos |
-| R3 · Defecto de autorización, duplicados o integridad. | Pruebas durante el desarrollo y revisión de C2/C3. | Corregir y repetir la prueba antes de cerrar el criterio; registrar versión y evidencia. | Carlos |
+| R1 · La estimación supera la capacidad disponible. | Revisión inicial I02-GE02-T01, antes del desarrollo; seguimiento C1, C2 y C3. | Contrastar las 32 h previstas con capacidad disponible y ajustar el compromiso con trazabilidad si no cabe. Mantener fechas de esta planificación y criterios; conservar la línea base anterior de 14 h. | Yo, como responsable del proyecto |
+| R2 · Esquema o datos de prueba insuficientes para demostrar relaciones y bajas. | C1, 4/12: migración, estados y escenarios persistentes. | Conservar abierto ET05 o el criterio afectado y registrar su remanente; no confundir datos con circuito implementado. | Yo, como responsable del proyecto |
+| R3 · Defecto de autorización, duplicados o integridad. | Pruebas durante el desarrollo y revisión de C2/C3. | Corregir y repetir la prueba antes de cerrar el criterio; registrar versión y evidencia. | Yo, como responsable del proyecto |
 
 ## Criterios de cierre
 

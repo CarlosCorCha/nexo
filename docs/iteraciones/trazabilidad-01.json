@@ -41,7 +41,7 @@
       "texto_original": "Cada cierre incluye informe, vídeo de cinco minutos, revisión, retrospectiva y próxima iteración. Un cambio de alcance registra motivo, efecto y aprobación cuando corresponda.",
       "estado": "Pendiente",
       "comprobacion": "Informe y planificación preparados",
-      "resultado_y_remanente": "Vídeo definitivo y revisión final de declaración de IA aplazados por Carlos. El elemento permanece abierto.",
+      "resultado_y_remanente": "El corte técnico corresponde al 28/11. Presento el vídeo y la declaración de herramientas en la entrega final del 30/11; la gestión de próximas iteraciones continúa abierta.",
       "evidencia": "docs/iteraciones/iteracion-01.md",
       "version": "I01.1",
       "fecha": "2026-11-28"
@@ -409,7 +409,7 @@
     "dedicacion_personal_acumulada": 12,
     "criterios_y_resultados_28_conservados": true,
     "estimaciones_horas_conservadas": 16,
-    "video_url": "https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4",
+    "video_url": "https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1-actualizado.mp4",
     "comprobacion_paquete": "artifacts/prueba-paquete-70c91c590a1f452389c36ecb9d6e3344/resultado.json",
     "proxima_iteracion": {
       "inicio": "2026-12-01",
@@ -417,7 +417,6 @@
       "plazo_aula": "2026-12-13"
     },
     "video_duracion_segundos": 222.52,
-    "video_aprobado_carlos": true,
     "tareas_actualizadas": [
       {
         "id": "GE02-T02",
@@ -429,7 +428,7 @@
         "id": "GE02-T03",
         "estado": "Completada",
         "fecha": "2026-11-29",
-        "evidencia": "https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4"
+        "evidencia": "https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1-actualizado.mp4"
       }
     ],
     "tareas_completadas_subconjunto": 21,

@@ -1,5 +1,5 @@
 {
-  "version": "1.8",
+  "version": "1.9",
   "fecha": "2026-11-25",
   "inicio": "2026-11-25",
   "fin": "2026-11-30",
@@ -162,7 +162,7 @@
         }
       ],
       "validacion": "Carlos y Ana deben acceder con su perfil; una contraseña errónea no crea sesión ni revela la cuenta. Tras salir, /Perfil exige autenticación. Verificar hash y rechazo de peticiones sin token.",
-      "evidencia": "Pruebas de acceso y capturas de ambos perfiles; aceptación pendiente."
+      "evidencia": "Preveo contrastar el acceso con pruebas y capturas de ambos perfiles."
     },
     {
       "id": "HU03",
@@ -190,7 +190,7 @@
     }
   ],
   "revision_documental": {
-    "version": "1.8",
+    "version": "1.9",
     "fecha_preparacion": "2026-11-30",
     "actividad": "Planificación #1",
     "fecha_plan_inicial": "2026-11-25",
