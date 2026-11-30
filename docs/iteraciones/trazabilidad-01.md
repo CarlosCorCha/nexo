@@ -1,5 +1,12 @@
 # Trazabilidad de la primera iteración
 
+## Lectura del estado vigente · 30/11/2026
+
+6 de 121 PH: 4,96 %; 5,0 % redondeado. Se cuentan únicamente elementos completos. Es avance por puntos del backlog, no porcentaje de código, tiempo invertido ni cobertura funcional total.
+Se mantienen GE01, ET01 y HU02 terminados y los otros cinco elementos parciales. Las 21 tareas del subconjunto están completadas desde el 29/11; las tablas posteriores conservan sus cortes históricos.
+Se registran 12 horas personales acumuladas, confirmadas el 29/11: 2 de planificación, 1 de pruebas y 9 sin desglose por tarea. Se conserva la previsión de 16 horas. La falta de un registro completo y homogéneo impide evaluar con rigor el error de estimación o atribuir una mejora de productividad a la asistencia. No se reconstruyen horas por tarea.
+[Informe vigente](cierre-01.md) · [Registro de revisiones](registro-planificacion.md).
+
 Versión I01.1. Corte real: 28/11/2026. Periodo previsto: 25–30/11/2026.
 
 Los textos de aceptación se conservan literalmente del backlog aprobado 1.4. El identificador de criterio corresponde a su posición original. Cubierto exige una comprobación concreta; Parcial conserva el remanente indicado.

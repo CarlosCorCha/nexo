@@ -1,5 +1,23 @@
 # Nexo · Oficinas híbridas
 
+## Evaluación de la primera entrega · 30/11/2026
+
+Referencia técnica **I01.1 del 28/11**, cierre documental **30/11**.
+Se implementan arranque local, persistencia técnica y acceso con Empleado y Administrador.
+Plano, reservas, catálogos y automatismos mantienen sus criterios pendientes.
+
+- [Índice de entrega, paquete y resultados vigentes](docs/entregas/final-20261130.md).
+- [Planificación 1 · versión 1.6](docs/iteraciones/iteracion-01.md).
+- [Informe 1 y Planificación 2 · versión 1.4](docs/iteraciones/cierre-01.md).
+- [Matriz de criterios y remanentes](docs/iteraciones/trazabilidad-01.md).
+- [Primera iteración](https://github.com/users/CarlosCorCha/projects/1/views/3) · [Segunda iteración](https://github.com/users/CarlosCorCha/projects/1/views/4).
+- [Vídeo aprobado del 29/11 · 3 min 43 s](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4).
+
+Se mantienen 16 h estimadas en la primera planificación, 14 h nominales en la segunda y 12 h personales confirmadas el 29/11, de las que 9 carecen de desglose por tarea.
+El avance es **6/121 PH (4,96 %)**; no equivale a cobertura funcional total.
+La primera iteración dura seis días y su solicitud de excepción no tiene aceptación expresa registrada.
+La segunda conserva el periodo 1–10/12, con capacidad revisable antes del desarrollo y [escenarios, riesgos y registro prospectivo](docs/iteraciones/iteracion-02.md).
+
 Aplicación académica para coordinar la asistencia a una oficina híbrida.
 El primer incremento implementa arranque local, persistencia y acceso con dos perfiles.
 El plano, las reservas, los catálogos y los automatismos se desarrollarán conforme al backlog aprobado.
@@ -67,7 +85,7 @@ Los paquetes anteriores y el ZIP de reproducción del manual son evidencias hist
 - [Guía de creación y decisiones de implementación](docs/manual/creacion-paso-a-paso.md).
 
 Las capturas nuevas se incluyen en el manual Word y PDF; se mantienen locales mientras su publicación externa no esté autorizada.
-## Preparación del cierre del 29 de noviembre
+## Registro histórico de preparación del 29 de noviembre
 
 El [vídeo de avance de 3 min 43 s](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4) está aprobado por Carlos y publicado con acceso sin sesión.
 La [Planificación 1](docs/iteraciones/iteracion-01.md) mantiene ocho elementos, veintiuna tareas y dieciséis horas estimadas.

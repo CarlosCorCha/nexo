@@ -1,6 +1,6 @@
 # Planificación 1 de Nexo
 
-Versión documental 1.5 preparada para presentación el 30/11/2026. Plan inicial elaborado el 25/11/2026.
+Versión documental 1.6 preparada para presentación el 30/11/2026. Plan inicial elaborado el 25/11/2026.
 Periodo de trabajo: 25–30 de noviembre de 2026.
 
 Esta entrega formaliza la planificación elaborada el 25/11/2026 para la primera iteración de Nexo. Conservo su objetivo, selección de elementos y estimaciones. El periodo comprende del 25 al 30/11; los resultados y la planificación siguiente se presentan en la actividad de cierre correspondiente.
@@ -15,11 +15,11 @@ Este periodo cubre la base técnica y el acceso. El modelo completo, el plano, l
 
 ## Fechas y estimación
 
-El periodo de la primera iteración técnica comprende del 25 al 30 de noviembre de 2026, seis días naturales, para ajustar el arranque al plazo de entrega. Solicito la aceptación excepcional de esta duración, inferior al intervalo requerido de siete a veintiún días. La segunda iteración se mantiene del 1 al 10 de diciembre.
+La primera iteración comprende del 25 al 30/11/2026, seis días naturales. Esta duración es inferior al intervalo de siete a veintiún días recogido en GE02 del backlog aprobado. Se solicita su aceptación excepcional para ajustar el arranque al plazo del aula; a la fecha de corte no consta autorización expresa. Se conservan las fechas reales. La segunda iteración se mantiene del 1 al 10/12.
 
 La referencia agregada inicial de 14 horas se concreta en 16 al explicitar dos tareas de gestión ya previstas en el backlog: informe y próxima planificación (1 h estimada), y revisión, retrospectiva y vídeo (1 h estimada).
 
-Las horas son estimaciones del esfuerzo previsto para las tareas de esta iteración. No son un registro de horas trabajadas por mí. La dedicación real se documenta por separado en el informe de cierre.
+Las horas conservan la estimación de esfuerzo previsto por tarea; no acreditan tiempo personal realizado. El criterio de medición y su limitación se explican en el registro de planificación. La dedicación real se documenta por separado en el cierre.
 
 ## Selección de elementos
 
@@ -147,6 +147,14 @@ El servidor aplicará autenticación y autorización; las comprobaciones de URL 
 El arranque creará SQLite y las cuentas ausentes, conservará los datos al reiniciar y mostrará errores comprensibles sin cerrar procesos ajenos.
 Cada comprobación se relacionará con el criterio original, los datos utilizados y el resultado obtenido. Un criterio sin cubrir mantendrá abierto su elemento.
 El modelo completo de oficina, la persistencia de reservas, el plano y los permisos sobre el circuito de negocio conservan sus validaciones futuras.
+
+El subconjunto del incremento se considerará cerrado cuando su versión esté identificada, las comprobaciones aplicables sean correctas y cada criterio declarado cubierto tenga evidencia enlazada. Los criterios pendientes mantendrán abierto el elemento original y su remanente. Completar tareas no cierra por sí solo una historia transversal.
+
+## Línea base y medición
+
+La línea base conserva 16 horas estimadas para las tareas seleccionadas. No quedó fijado un criterio homogéneo para comparar esa previsión con el trabajo personal asistido. Se conserva esta limitación y no se calcula un ahorro. En la segunda iteración se estimará y registrará el tiempo personal de preparación, supervisión, implementación, validación y documentación por tarea; la espera de herramientas se anotará por separado cuando afecte al calendario.
+
+[Registro de revisiones acreditadas](registro-planificacion.md).
 
 ## Entrega del cierre
 

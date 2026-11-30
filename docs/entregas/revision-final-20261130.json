@@ -1,0 +1,153 @@
+{
+  "fecha_revision": "2026-11-30",
+  "versiones": {
+    "planificacion_1": "1.6",
+    "informe_1_planificacion_2": "1.4",
+    "fuente_planificacion_2": "0.4"
+  },
+  "version_tecnica": "I01.1",
+  "commit_tecnico": "d3cd4f3576354fd0f5496f30299214242a5e278e",
+  "horas_estimadas": {
+    "iteracion_1": 16,
+    "iteracion_2": 14
+  },
+  "dedicacion_personal_confirmada": {
+    "fecha": "2026-11-29",
+    "total": 12,
+    "planificacion": 2,
+    "pruebas": 1,
+    "sin_desglose": 9
+  },
+  "calendario": {
+    "iteracion_1": [
+      "2026-11-25",
+      "2026-11-30"
+    ],
+    "iteracion_2": [
+      "2026-12-01",
+      "2026-12-10"
+    ],
+    "excepcion_seis_dias_aceptada": false
+  },
+  "backlog": {
+    "elementos": 40,
+    "PH": 121,
+    "PH_completos": 6,
+    "elementos_completos": [
+      "GE01",
+      "ET01",
+      "HU02"
+    ]
+  },
+  "fuentes_tecnicas_manifiesto_coincidentes": 36,
+  "compilacion": {
+    "errores": 0,
+    "advertencias": 0
+  },
+  "integracion": {
+    "fecha": "2026-11-30",
+    "correctas": 17,
+    "fallidas": 0,
+    "omitidas": 0
+  },
+  "zip": {
+    "sha256": "e6a88a3ac21e983d9225499f15a8c799d5deef2024481f85f6cefe89e5f3ccbc",
+    "comprobaciones_correctas": 12
+  },
+  "correcciones": [
+    "Registro versionado de revisiones",
+    "Medición del avance y del tiempo",
+    "Retrospectiva causal",
+    "Capacidad nominal y revisión inicial",
+    "Dependencias de datos de prueba",
+    "Tres riesgos y ocho casos de aceptación",
+    "Índice público vigente y reproducción del ZIP"
+  ],
+  "envio_campus_realizado": false,
+  "horas_y_fechas_reales_conservadas": true,
+  "documentos": [
+    {
+      "documento": "CARLOS DANIEL CORDERO CHAPARRO - PLANIFICACIÓN 1 DE NEXO",
+      "version": "1.6",
+      "paginas": 7,
+      "sha256_word": "5209fb06db48b041b62ad7e43a2218a2aea271282472d00bff07b2958b5be32b",
+      "sha256_pdf": "995ae7ce72c9326bbd1c0e8621fa179ec2dbf57d589cc50663a4d53b5d37c0dd",
+      "enlaces": [
+        "https://github.com/CarlosCorCha/nexo/issues/1",
+        "https://github.com/CarlosCorCha/nexo/issues/2",
+        "https://github.com/CarlosCorCha/nexo/issues/3",
+        "https://github.com/CarlosCorCha/nexo/issues/4",
+        "https://github.com/CarlosCorCha/nexo/issues/5",
+        "https://github.com/CarlosCorCha/nexo/issues/6",
+        "https://github.com/CarlosCorCha/nexo/issues/7",
+        "https://github.com/CarlosCorCha/nexo/issues/8",
+        "https://github.com/users/CarlosCorCha/projects/1/views/3",
+        "https://github.com/CarlosCorCha/nexo/tree/d3cd4f3576354fd0f5496f30299214242a5e278e",
+        "https://github.com/CarlosCorCha/nexo/blob/main/docs/iteraciones/registro-planificacion.md"
+      ],
+      "destinos_indice": [
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        7,
+        7
+      ],
+      "partes_plantilla_conservadas": 23,
+      "parrafos_coincidentes": 227
+    },
+    {
+      "documento": "CARLOS DANIEL CORDERO CHAPARRO - INFORME 1 Y PLANIFICACIÓN 2 DE NEXO",
+      "version": "1.4",
+      "paginas": 10,
+      "sha256_word": "4b651caa6809eaf93143d2971cad3a53adbb5f94664a0716de6dc5efafed382c",
+      "sha256_pdf": "e70cd1bd3dc143f1513560ef307c379a2cd575d8c80e904d63fb63de7f13850b",
+      "enlaces": [
+        "https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4",
+        "https://github.com/users/CarlosCorCha/projects/1/views/3",
+        "https://github.com/CarlosCorCha/nexo/tree/d3cd4f3576354fd0f5496f30299214242a5e278e",
+        "https://github.com/users/CarlosCorCha/projects/1/views/3",
+        "https://github.com/CarlosCorCha/nexo/blob/main/docs/entregas/cierre-20261130.md",
+        "https://github.com/CarlosCorCha/nexo/blob/main/docs/iteraciones/trazabilidad-01.md#criterios-y-resultados",
+        "https://github.com/CarlosCorCha/nexo/blob/main/docs/iteraciones/trazabilidad-01.md#criterios-y-resultados",
+        "https://github.com/CarlosCorCha/nexo/blob/main/docs/manual/verificacion-cierre-20261130.json",
+        "https://github.com/CarlosCorCha/nexo/blob/main/docs/manual/verificacion-cierre-20261130.json",
+        "https://github.com/CarlosCorCha/nexo/blob/main/docs/iteraciones/trazabilidad-01.md#criterios-y-resultados",
+        "https://github.com/CarlosCorCha/nexo/blob/main/docs/manual/verificacion-cierre-20261130.json",
+        "https://github.com/CarlosCorCha/nexo/blob/main/docs/iteraciones/trazabilidad-01.md",
+        "https://github.com/CarlosCorCha/nexo/blob/d3cd4f3576354fd0f5496f30299214242a5e278e/docs/entregas/I01.1.json",
+        "https://github.com/CarlosCorCha/nexo/blob/main/docs/manual/verificacion-cierre-20261130.json",
+        "https://github.com/CarlosCorCha/nexo/blob/d3cd4f3576354fd0f5496f30299214242a5e278e/docs/manual/verificacion-I01.1.json",
+        "https://github.com/users/CarlosCorCha/projects/1/views/4",
+        "https://github.com/CarlosCorCha/nexo/blob/main/docs/iteraciones/registro-trabajo-02.csv"
+      ],
+      "destinos_indice": [
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        7,
+        7,
+        8,
+        8,
+        9,
+        9,
+        10,
+        10
+      ],
+      "partes_plantilla_conservadas": 23,
+      "parrafos_coincidentes": 395
+    }
+  ],
+  "paginas_revisadas": 17,
+  "revision_visual": "Todas las páginas revisadas; sin defectos visibles",
+  "indices_y_plantilla_verificados": true
+}

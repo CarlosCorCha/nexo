@@ -4,9 +4,9 @@
 flowchart LR
     N[Navegador local] --> R[Servidor local ASP.NET Core / Razor Pages]
     R --> I[Identity y autorización]
-    R --> S[Servicios de aplicación]
+    R -.-> S[Servicios de negocio previstos]
     I --> E[EF Core]
-    S --> E
+    S -.-> E
     E --> D[(SQLite)]
     A[Procesos automáticos futuros] -.-> S
 ```

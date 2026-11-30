@@ -1,32 +1,31 @@
 # Informe 1 y planificación 2 de Nexo
 
-Versión documental 1.3 preparada el 30/11/2026. Cierre documental de la primera iteración, periodo 25–30/11/2026. Referencia técnica I01.1 verificada originalmente el 28/11.
+Versión documental 1.4, 30/11/2026. Primera iteración: 25–30/11. Referencia técnica I01.1 del 28/11.
 
-El incremento ejecuta Nexo desde una carpeta Windows x64, conserva los datos técnicos en SQLite y permite acceder y salir con Carlos como empleado y Ana como administradora.
-El plano, las reservas, los catálogos y los automatismos conservan sus criterios pendientes.
+El incremento arranca en Windows x64, conserva los datos técnicos en SQLite y permite iniciar y cerrar sesión con Empleado y Administrador. Plano, reservas, catálogos y automatismos mantienen sus criterios pendientes.
 
 ## Estado y trazabilidad
+
+6 de 121 PH: 4,96 %; 5,0 % redondeado. Se cuentan únicamente elementos completos. Es avance por puntos del backlog, no porcentaje de código, tiempo invertido ni cobertura funcional total.
+
+Se completan 21 de 21 tareas del subconjunto; tres elementos completos y cinco parciales. Los 22 PH seleccionados incluyen elementos con aportaciones parciales y no constituyen un compromiso de cierre íntegro.
 
 | Elemento | Estado al 30/11 |
 |---|---|
 | GE01 | Hecho |
-| GE02 | En curso |
+| GE02 | En curso; conserva remanentes |
 | ET01 | Hecho |
-| ET02 | En curso |
-| ET05 | En curso |
-| HU01 | En curso |
+| ET02 | En curso; conserva remanentes |
+| ET05 | En curso; conserva remanentes |
+| HU01 | En curso; conserva remanentes |
 | HU02 | Hecho |
-| HU03 | En curso |
+| HU03 | En curso; conserva remanentes |
 
-Avance general: 6 de 121 PH, 5,0 % redondeado; no se computan aportaciones parciales.
-Se conservan los diecinueve criterios originales y las veintiuna tareas, con las veintiuna tareas del subconjunto completadas al 29/11. Las dos tareas de informe y revisión con vídeo se completan en esta fecha; el corte técnico del 28/11 se conserva como histórico.
-[Matriz de criterios, tareas y actualización del cierre del 30/11](trazabilidad-01.md).
+[Matriz de criterios y tareas](trazabilidad-01.md).
 
 ## Lo previsto y lo conseguido
 
-La comparación se refiere al subconjunto previsto para esta iteración. Los elementos parciales conservan sus criterios originales pendientes.
-
-| Elemento y evidencia | Previsto | Resultado obtenido | Remanente |
+| Elemento y evidencia | Previsto | Obtenido | Remanente |
 |---|---|---|---|
 | [GE01](https://github.com/users/CarlosCorCha/projects/1/views/3) | Repositorio y tablero | Fuentes versionadas y vista pública | Sin remanente |
 | [GE02](https://github.com/CarlosCorCha/nexo/blob/main/docs/entregas/cierre-20261130.md) | Gestionar la iteración | Plan, informe, retrospectiva y vídeo | Envío y gestión de próximas iteraciones |
@@ -37,81 +36,57 @@ La comparación se refiere al subconjunto previsto para esta iteración. Los ele
 | [HU02](https://github.com/CarlosCorCha/nexo/blob/main/docs/iteraciones/trazabilidad-01.md#criterios-y-resultados) | Inicio y cierre de sesión | Ambos perfiles verificados | Sin remanente |
 | [HU03](https://github.com/CarlosCorCha/nexo/blob/main/docs/manual/verificacion-cierre-20261130.json) | Permisos del incremento | Administración rechazada a Carlos | Catálogos, solicitudes e informes |
 
-## Evidencias de la versión
-
-Compilación Release del 28/11: cero errores y advertencias; diecisiete pruebas de integración y doce comprobaciones del ZIP correctas.
-La revisión visual del paquete comprende acceso, perfil, administración y adaptación móvil.
-El 29/11 se han repetido las doce comprobaciones sobre el mismo ZIP, todas correctas.
-No se atribuyen al ZIP I01.1 métricas de pruebas del código de trabajo posterior.
-[Código de referencia](https://github.com/CarlosCorCha/nexo/tree/d3cd4f3576354fd0f5496f30299214242a5e278e) · [Resultados](../manual/verificacion-I01.1.json) · [Manifiesto y SHA-256](../entregas/I01.1.json).
-
 ## Esfuerzo y calendario
 
-La planificación conserva 16 horas estimadas para el conjunto de tareas.
-Carlos confirma 12 horas personales acumuladas al 29/11, incluyendo las 2 horas de planificación y 1 de pruebas comunicadas antes; las 9 restantes no se distribuyen artificialmente por tarea.
-Los ámbitos son distintos y no permiten calcular una desviación de cuatro horas ni una mejora de productividad.
-El primer periodo conserva su inicio real del 25/11 y se cierra documentalmente el 30/11, con la comprobación final del incremento.
-El periodo de la primera iteración técnica comprende del 25 al 30 de noviembre de 2026, seis días naturales, para ajustar el arranque al plazo de entrega. Solicito la aceptación excepcional de esta duración, inferior al intervalo requerido de siete a veintiún días. La segunda iteración se mantiene del 1 al 10 de diciembre.
+Se registran 12 horas personales acumuladas, confirmadas el 29/11: 2 de planificación, 1 de pruebas y 9 sin desglose por tarea. Se conserva la previsión de 16 horas. La falta de un registro completo y homogéneo impide evaluar con rigor el error de estimación o atribuir una mejora de productividad a la asistencia. No se reconstruyen horas por tarea.
 
-## Problemas y retrospectiva
+La primera iteración comprende del 25 al 30/11/2026, seis días naturales. Esta duración es inferior al intervalo de siete a veintiún días recogido en GE02 del backlog aprobado. Se solicita su aceptación excepcional para ajustar el arranque al plazo del aula; a la fecha de corte no consta autorización expresa. Se conservan las fechas reales. La segunda iteración se mantiene del 1 al 10/12.
 
-El calendario inicial terminaba el 8/12 y se corrigió al plazo del aula, sin prórroga.
-La revisión visual inicial no demostraba permisos ni reinicio; se completaron ambas comprobaciones con resultado correcto.
-El ZIP autocontenido y las dos cuentas ficticias facilitan evaluar el incremento.
-La siguiente iteración registrará desde el principio criterio, escenario, resultado y versión; los remanentes seguirán abiertos.
+[Línea base y registro de revisiones](registro-planificacion.md).
+
+## Evidencias de la versión
+
+El 28/11 se registraron 17 pruebas de integración y 12 comprobaciones del ZIP I01.1 correctas; los registros del 29 y 30/11 conservan sus fechas. La repetición independiente del 30/11 vuelve a superar las 17 pruebas públicas y las 12 comprobaciones del mismo ZIP. No se atribuyen al paquete métricas de suites locales posteriores.
+
+[Resultados históricos de I01.1](../manual/verificacion-I01.1.json) · [Cierre del 30/11](../manual/verificacion-cierre-20261130.json) · [Manifiesto](../entregas/I01.1.json) · [Verificación final documental](../entregas/revision-final-20261130.json).
+
+## Problemas, impacto y retrospectiva
+
+| Problema | Impacto | Acción y comprobación |
+|---|---|---|
+| Calendario inicial hasta el 8/12, incompatible con el plazo del aula del 30/11. | Se acorta el periodo y surge una duración de seis días sin aceptación expresa acreditada. | Contrastar plazos antes de fijar la siguiente línea base; registrar cada ajuste y mantener la solicitud de excepción. |
+| La revisión visual inicial no demostraba autorización ni persistencia. | La evidencia inicial era insuficiente para sostener ambas afirmaciones. | Se completaron acceso directo y reinicio sobre el paquete. En la siguiente iteración cada criterio cubierto enlazará su prueba y resultado. |
+| Nueve de las doce horas personales no tienen desglose por tarea. | No permite evaluar de forma homogénea el error de estimación; no se cuantifica un retrabajo desconocido. | Registrar esfuerzo e impedimentos prospectivamente y revisar su efecto en cada control. |
+
+Se mantienen el ZIP con runtime propio y el recorrido con dos cuentas ficticias, que facilitan la evaluación.
 
 ## Mejoras para la segunda iteración
 
-Registraré cada validación con su criterio, escenario, resultado, versión y enlace a evidencia. Al cerrar, comprobaré que cada criterio declarado cubierto tenga evidencia enlazada y que los remanentes permanezcan abiertos.
+Registraré cada validación con criterio, escenario, resultado, versión y enlace a evidencia. Cada criterio declarado cubierto tendrá evidencia; los remanentes seguirán abiertos.
 
-Revisaré los tres puntos de control y registraré los impedimentos o ajustes cuando aparezcan. Comprobaré que el seguimiento conserve la fecha y el resultado de cada revisión, o su reprogramación motivada.
+Registraré prospectivamente el tiempo personal por tarea y los impedimentos. Revisaré capacidad, estimación y reprogramaciones al inicio y en C1, C2 y C3; no reconstruiré las nueve horas sin desglose.
 
 ## Próxima planificación
 
-La [segunda iteración](iteracion-02.md) permanece planificada y se ejecutará del 1 al 10/12, antes del plazo del aula del 13/12.
-Incluye siete elementos originales, diecinueve tareas y catorce horas estimadas: modelo completo, datos de demostración y mantenimientos de organización y empleados, con validaciones, autorización y persistencia.
-Se programan dos de los cinco CRUD aprobados; no se amplía el alcance.
-El cierre permite la tercera iteración del 11 al 17/12 y mantiene el parón del 18/12 al 6/1.
+Segunda iteración del 1 al 10/12, antes del plazo del aula del 13/12. Siete elementos y 19 tareas; 14 horas nominales, con contraste inicial de capacidad, dependencias de datos de prueba, riesgos y casos de aceptación explícitos. Se prevén organización y empleados, dos de los cinco CRUD aprobados. La tercera conserva el 11–17/12 y el parón el 18/12–6/1.
+
+[Planificación detallada](iteracion-02.md).
 
 ## Uso de herramientas
 
 He utilizado Codex como apoyo para la implementación, la interfaz, las pruebas y la documentación del incremento. He dirigido la planificación y realizado pruebas de uso con los dos perfiles de demostración. Las decisiones de alcance y la comprobación final de la entrega me corresponden.
 
-El PDF conserva una selección de dos solicitudes técnicas reales; no constituye una transcripción completa de la conversación.
+El PDF recoge dos solicitudes técnicas reales seleccionadas, sin constituir una transcripción completa.
 
-## Vídeo de avance
+## Vídeo y acceso a la entrega
 
-[Descargar y reproducir el vídeo de 3 min 43 s](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4).
-Vídeo aprobado por Carlos y publicado el 29/11/2026.
-Página pública y descarga verificadas sin iniciar sesión; el archivo coincide por SHA-256 con el aprobado.
-[Página de publicación y huella](https://github.com/CarlosCorCha/nexo/releases/tag/I01.1).
+[Vídeo aprobado el 29/11: 3 min 43 s](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4).
 
-## Revisión de la presentación del 30/11
+[Índice vigente, paquete y referencias](../entregas/final-20261130.md).
 
-El Word y PDF de la planificación se revisan a 1.5 y este informe a 1.3; conservan seis y ocho páginas, respectivamente, e incorporan índices clicables.
-Los enlaces principales de evaluación se agrupan en el informe; los identificadores de la comparación enlazan a las evidencias.
-No cambia el estado del incremento ni se realizan nuevas funcionalidades.
+Informe y planificación siguiente se presentan en un único PDF; la Planificación 1 se entrega por separado. No se registra envío al campus.
 
-## Presentación en el aula
+## Histórico conservado
 
-Informe y planificación siguiente preparados en un único PDF.
-La Planificación 1 se presenta en su actividad independiente.
-Los textos del aula incluyen los enlaces de seguimiento, código y vídeo correspondientes.
-No se ha registrado un envío al aula.
-
-## Registro histórico de la revisión previa del 29/11
-
-Comprobaciones ejecutadas el **29/11/2026**, previas al cierre previsto del 30/11.
-Estado en esa fecha: revisión previa completada; el cierre del periodo y el envío estaban pendientes.
-El mismo ZIP supera doce comprobaciones con acceso local. El recorrido en navegador verifica Carlos, Ana, Administración, cierre de sesión y conservación del perfil tras reiniciar.
-Las dos vistas y el código son accesibles sin sesión; la descarga pública del vídeo conserva su SHA-256.
-[Resultados de esta revisión previa](../manual/revision-previa-cierre-20261130.json).
-Las evidencias técnicas anteriores y las doce horas personales confirmadas el 29/11 mantienen sus fechas y ámbito.
-
-## Cierre del 30/11/2026
-
-Se ejecutan hoy doce comprobaciones del mismo ZIP I01.1 y un recorrido real con ambos perfiles, acceso directo restringido, reinicio y salida, con resultado correcto.
-La fecha del informe y de la revisión de la planificación pasa al 30/11; las pruebas y el vídeo anteriores conservan sus fechas.
-Las doce horas personales siguen siendo el total confirmado el 29/11; no se añaden horas sin confirmación.
-El cierre documental de la primera iteración queda completado; la gestión transversal continúa para las siguientes iteraciones y el envío al aula permanece pendiente.
-[Resultados del cierre](../manual/verificacion-cierre-20261130.json) · [Cronología y calendario vigente](../entregas/cierre-20261130.md).
+[Estado documental anterior a esta corrección](https://github.com/CarlosCorCha/nexo/blob/fe2f4f53db88a471c980a72f4e43df62fbb6dcf2/docs/iteraciones/cierre-01.md).
+Los registros técnicos del 27, 28, 29 y 30/11 mantienen sus fechas; el manifiesto del 28/11 conserva su estado histórico sobre vídeo y declaración de herramientas.

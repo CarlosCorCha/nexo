@@ -1,5 +1,5 @@
 {
-  "version": "1.3",
+  "version": "1.4",
   "fecha_preparacion": "2026-11-30",
   "fecha_corte": "2026-11-30",
   "inicio": "2026-11-25",
@@ -95,7 +95,7 @@
   "comprobacion_paquete_29": "artifacts/prueba-paquete-70c91c590a1f452389c36ecb9d6e3344/resultado.json",
   "video_duracion_segundos": 222.52,
   "video_aprobado_carlos": true,
-  "nota_duracion": "El periodo de la primera iteración técnica comprende del 25 al 30 de noviembre de 2026, seis días naturales, para ajustar el arranque al plazo de entrega. Solicito la aceptación excepcional de esta duración, inferior al intervalo requerido de siete a veintiún días. La segunda iteración se mantiene del 1 al 10 de diciembre.",
+  "nota_duracion": "La primera iteración comprende del 25 al 30/11/2026, seis días naturales. Esta duración es inferior al intervalo de siete a veintiún días recogido en GE02 del backlog aprobado. Se solicita su aceptación excepcional para ajustar el arranque al plazo del aula; a la fecha de corte no consta autorización expresa. Se conservan las fechas reales. La segunda iteración se mantiene del 1 al 10/12.",
   "revision_previa_cierre": {
     "fecha_real": "2026-11-29",
     "hora_real": "2026-11-29T17:13:29.214101+01:00",
@@ -200,14 +200,33 @@
   ],
   "mejoras_siguiente_iteracion": [
     {
-      "accion": "Registraré cada validación con su criterio, escenario, resultado, versión y enlace a evidencia.",
-      "verificacion": "Al cerrar, comprobaré que cada criterio declarado cubierto tenga evidencia enlazada y que los remanentes permanezcan abiertos.",
+      "accion": "Registraré cada validación con criterio, escenario, resultado, versión y enlace a evidencia.",
+      "verificacion": "Cada criterio declarado cubierto tendrá evidencia; los remanentes seguirán abiertos.",
       "control": "10/12/2026"
     },
     {
-      "accion": "Revisaré los tres puntos de control y registraré los impedimentos o ajustes cuando aparezcan.",
-      "verificacion": "Comprobaré que el seguimiento conserve la fecha y el resultado de cada revisión, o su reprogramación motivada.",
-      "control": "4, 9 y 10/12/2026"
+      "accion": "Registraré prospectivamente el tiempo personal por tarea y los impedimentos.",
+      "verificacion": "Revisaré capacidad, estimación y reprogramaciones al inicio y en C1, C2 y C3; no reconstruiré las nueve horas sin desglose.",
+      "control": "Inicio, 4, 9 y 10/12/2026"
+    }
+  ],
+  "nota_medicion": "Se registran 12 horas personales acumuladas, confirmadas el 29/11: 2 de planificación, 1 de pruebas y 9 sin desglose por tarea. Se conserva la previsión de 16 horas. La falta de un registro completo y homogéneo impide evaluar con rigor el error de estimación o atribuir una mejora de productividad a la asistencia. No se reconstruyen horas por tarea.",
+  "indicador_avance": "6 de 121 PH: 4,96 %; 5,0 % redondeado. Se cuentan únicamente elementos completos. Es avance por puntos del backlog, no porcentaje de código, tiempo invertido ni cobertura funcional total.",
+  "incidencias_y_acciones": [
+    {
+      "problema": "Calendario inicial hasta el 8/12, incompatible con el plazo del aula del 30/11.",
+      "impacto": "Se acorta el periodo y surge una duración de seis días sin aceptación expresa acreditada.",
+      "accion": "Contrastar plazos antes de fijar la siguiente línea base; registrar cada ajuste y mantener la solicitud de excepción."
+    },
+    {
+      "problema": "La revisión visual inicial no demostraba autorización ni persistencia.",
+      "impacto": "La evidencia inicial era insuficiente para sostener ambas afirmaciones.",
+      "accion": "Se completaron acceso directo y reinicio sobre el paquete. En la siguiente iteración cada criterio cubierto enlazará su prueba y resultado."
+    },
+    {
+      "problema": "Nueve de las doce horas personales no tienen desglose por tarea.",
+      "impacto": "No permite evaluar de forma homogénea el error de estimación; no se cuantifica un retrabajo desconocido.",
+      "accion": "Registrar esfuerzo e impedimentos prospectivamente y revisar su efecto en cada control."
     }
   ]
 }
