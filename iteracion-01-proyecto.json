@@ -16,7 +16,7 @@
     "HU03"
   ],
   "filter": "label:iteracion-01",
-  "status": "Revisión previa completada el 29/11; cierre previsto 30/11 y envío pendientes",
+  "status": "Primera iteración cerrada el 30/11; envío al aula pendiente",
   "estados": {
     "GE01": "Hecho",
     "GE02": "En curso",
@@ -28,16 +28,17 @@
     "HU03": "En curso"
   },
   "revisión": "https://github.com/CarlosCorCha/nexo/pull/41",
-  "accesoPúblicoComprobado": "2026-11-29",
-  "notes": "Revisión previa al cierre previsto del 30/11, ejecutada el 29/11. Doce comprobaciones del ZIP y recorrido de los dos perfiles correctos. Solicitud de excepción para los seis días incorporada. Se mantienen tres elementos completos, cinco parciales y la segunda iteración planificada 1–10/12.",
-  "fechaCorte": "2026-11-29",
+  "accesoPúblicoComprobado": "2026-11-30",
+  "notes": "Cierre documental del 30/11 sobre I01.1. Tres elementos completos y cinco parciales; doce horas personales confirmadas el 29/11. Vídeo aprobado el 29/11. Segunda iteración planificada 1–10/12, sin iniciar.",
+  "fechaCorte": "2026-11-30",
   "next_view": "https://github.com/users/CarlosCorCha/projects/1/views/4",
   "next_filter": "label:iteracion-02",
   "calendario": [
     {
       "iteracion": 1,
       "inicio": "2026-11-25",
-      "fin": "2026-11-30"
+      "fin": "2026-11-30",
+      "estado": "Cerrada el 30/11; envío pendiente"
     },
     {
       "iteracion": 2,
@@ -59,5 +60,6 @@
     "fecha_real": "2026-11-29",
     "cierre_previsto": "2026-11-30",
     "evidencia_publica": "docs/manual/revision-previa-cierre-20261130.json"
-  }
+  },
+  "fechaCierreReal": "2026-11-30"
 }

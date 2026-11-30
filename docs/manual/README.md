@@ -1,7 +1,15 @@
 # Manual de implementación · Primer incremento
 
+## Estado vigente al 30/11/2026
+
+El informe de la primera iteración tiene corte del 30/11 y conserva I01.1 como versión técnica. El vídeo del 29/11 está publicado y la declaración breve de herramientas está incorporada.
+El cierre documental y sus doce comprobaciones finales están registrados; el envío al aula sigue pendiente.
+Los apartados que siguen conservan los registros históricos de las revisiones del 25 al 29/11.
+[Resultados de cierre](verificacion-cierre-20261130.json) · [Cronología de la entrega](../entregas/cierre-20261130.md).
+
+
 Nexo · Oficinas híbridas.
-Revisión vigente del 28 de noviembre de 2026. Incremento de referencia I01.1.
+Referencia técnica consolidada el 28 de noviembre de 2026: incremento I01.1.
 Los apartados históricos conservan expresamente sus fechas y paquetes originales.
 Este manual se ampliará a medida que se implemente el backlog.
 
@@ -19,7 +27,7 @@ La reproducción conserva el alcance de acceso y persistencia técnica; el model
 
 El [manifiesto I01.1](../entregas/I01.1.json) identifica las fuentes y el ZIP de referencia.
 Las [pruebas de esta versión](verificacion-I01.1.json) y la [matriz por criterio y tarea](../iteraciones/trazabilidad-01.md) son las evidencias vigentes.
-El manual Word y PDF 1.1 añade las decisiones de implementación y conserva cinco capturas de la reproducción didáctica, identificada por separado.
+El manual Word y PDF 1.2 conserva cinco capturas de la reproducción didáctica y añade la estrategia de pruebas y las referencias bibliográficas revisadas el 29/11.
 
 ## Resultado disponible
 
@@ -213,14 +221,14 @@ No se han publicado las nuevas capturas ni el vídeo base.
 La revisión posterior de I01.1 del 28/11 resuelve el pendiente de capturas de la primera sesión.
 Se revisaron visualmente acceso, inicio, perfil, administración y móvil en el navegador, sobre el ejecutable publicado y con datos ficticios separados.
 El manifiesto vigente identifica sus capturas por nombre y SHA-256; los medios permanecen locales.
-El informe tiene ahora corte del 28/11 e identifica el mismo ZIP I01.1 que las pruebas nuevas.
-El vídeo definitivo comentado y la revisión de la declaración de IA se completarán al final, por indicación de Carlos.
+En el corte del 28/11, el informe identificaba el mismo ZIP I01.1 que las pruebas de esa fecha.
+El vídeo definitivo y la declaración de herramientas seguían pendientes en ese corte; su resolución del 29/11 y el cierre del 30/11 se identifican por separado.
 Los apartados anteriores se conservan como registros fechados de las revisiones previas.
 
-## Actualización del cierre del 29 de noviembre
+## Preparación de la entrega del 29 de noviembre
 
-Las notas anteriores conservan su fecha. El [informe vigente](../iteraciones/cierre-01.md) actualiza la dedicación personal acumulada a doce horas y conserva las dieciséis horas estimadas.
-El [vídeo aprobado de 3 min 43 s](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4) está publicado y su descarga sin sesión coincide por SHA-256 con el original.
-La segunda iteración se planifica del 1 al 10/12; el plazo del aula es el 13/12.
-[Repetición de las doce comprobaciones del mismo ZIP I01.1](verificacion-20261129.json), todas correctas el 29/11.
-La declaración breve de herramientas está incorporada al informe; el envío al aula sigue pendiente.
+Los registros anteriores conservan los cortes del 27 y 28 de noviembre.
+El [informe revisado](../iteraciones/cierre-01.md) actualiza la dedicación personal acumulada a doce horas confirmadas por Carlos, manteniendo las dieciséis horas estimadas de la planificación.
+La [segunda planificación](../iteraciones/iteracion-02.md) fija el periodo vigente del 1 al 10 de diciembre; el plazo del aula es el 13/12.
+El mismo ZIP I01.1 supera una repetición de sus doce comprobaciones el 29/11.
+La declaración breve de uso de herramientas está incorporada al informe. El vídeo definitivo está aprobado por Carlos y publicado: [MP4 de 3 min 43 s](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4). El acceso público y la huella de la descarga están comprobados; el envío al aula sigue pendiente.

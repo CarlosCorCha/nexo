@@ -32,7 +32,7 @@ La revisión de código y documentos constituye evidencia de diseño; las prueba
 
 [Resultados de I01.1](../manual/verificacion-I01.1.json) · [Arquitectura](../arquitectura.md) · [Versión y huellas](../entregas/I01.1.json)
 
-## Resultado del desglose inicial
+## Resultado histórico del desglose al 28/11
 
 | Tarea | Trabajo previsto | Horas estimadas | Estado al corte | Evidencia |
 |---|---|---:|---|---|
@@ -60,7 +60,7 @@ La revisión de código y documentos constituye evidencia de diseño; las prueba
 
 Veintiuna tareas: diecinueve completadas dentro del subconjunto previsto, una preparada y una parcial. Las horas son las estimaciones originales, no horas realizadas. Los elementos completos continúan siendo repositorio y tablero, arquitectura y contratos, e inicio y cierre de sesión: seis puntos de ciento veintiuno.
 
-## Gestión del esfuerzo y calendario
+## Registro histórico de esfuerzo y calendario al 28/11
 
 La previsión de dieciséis horas corresponde al conjunto de trabajo de la iteración. Carlos confirmó dos horas de planificación y una de pruebas. No se dispone de un registro completo del tiempo de implementación asistida; estos ámbitos no permiten calcular una desviación de trece horas ni un porcentaje de ahorro. No se añaden horas humanas sin confirmar.
 
@@ -87,3 +87,11 @@ La cobertura y el texto de los criterios del corte técnico del 28/11 permanecen
 La solicitud de excepción para el periodo previsto de seis días figura en el informe; no consta autorización del profesor.
 [Registro de la revisión previa](../manual/revision-previa-cierre-20261130.json).
 El cierre previsto del 30/11 y el envío al aula no se presentan como realizados.
+
+## Cierre documental del 30/11/2026
+
+El informe vigente tiene fecha de corte 30/11. Se han repetido doce comprobaciones del mismo ZIP y el recorrido con ambos perfiles, URL directa, reinicio y salida, con resultado correcto.
+Las tablas anteriores conservan el corte técnico del 28/11 y las actualizaciones fechadas del 29/11. Las veintiuna tareas del subconjunto están completadas desde el 29/11; el cierre documental se formaliza el 30/11.
+El avance continúa en seis PH, tres elementos terminados y cinco parciales. La gestión de iteraciones sigue abierta para el proyecto.
+Las dieciséis horas son estimadas; las doce horas personales fueron confirmadas el 29/11.
+[Registro de cierre](../manual/verificacion-cierre-20261130.json) · [Cronología y calendario](../entregas/cierre-20261130.md).

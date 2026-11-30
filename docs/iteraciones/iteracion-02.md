@@ -1,6 +1,6 @@
 # Iteración 2 · Modelo, datos y primeros catálogos
 
-Planificación 0.2 revisada el 29/11/2026. Periodo previsto: 1–10 de diciembre de 2026. Plazo del aula: 13/12/2026 a las 23:59 CET.
+Planificación 0.2 revisada el 30/11/2026. Periodo previsto: 1–10 de diciembre de 2026. Plazo del aula: 13/12/2026 a las 23:59 CET.
 Estado: planificada, pendiente de inicio. No se declaran tareas realizadas en el futuro.
 Vista de seguimiento: https://github.com/users/CarlosCorCha/projects/1/views/4
 
@@ -118,4 +118,4 @@ Preparar el informe de avance y la planificación tercera en un mismo PDF y un v
 ## Ajuste prospectivo del calendario
 
 Se adelanta el cierre previsto del 13 al 10 de diciembre para disponer de una tercera iteración de siete días, del 11 al 17, y respetar el parón del 18/12 al 6/1. No cambia la selección, las tareas ni las catorce horas estimadas.
-[Hoja de ruta global](../planificacion/hoja-de-ruta.md).
+[Calendario vigente y cierre de la primera iteración](../entregas/cierre-20261130.md#calendario-vigente).

@@ -441,5 +441,12 @@
     "cierre_previsto": "2026-11-30",
     "evidencia_publica": "docs/manual/revision-previa-cierre-20261130.json",
     "estado": "Comprobaciones previas correctas"
+  },
+  "cierre_documental_30": {
+    "fecha": "2026-11-30",
+    "evidencia_publica": "docs/manual/verificacion-cierre-20261130.json",
+    "criterios_y_tareas_historicos_conservados": true,
+    "horas_personales_confirmadas": 12,
+    "fecha_confirmacion_horas": "2026-11-29"
   }
 }

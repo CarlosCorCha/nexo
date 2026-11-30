@@ -1,0 +1,126 @@
+{
+  "fecha_cierre": "2026-11-30",
+  "fecha_registro": "2026-11-30T18:07:18.822804+01:00",
+  "version_tecnica": "I01.1",
+  "commit_tecnico": "d3cd4f3576354fd0f5496f30299214242a5e278e",
+  "paquete": {
+    "archivo": "Nexo-I01.1-win-x64.zip",
+    "sha256": "e6a88a3ac21e983d9225499f15a8c799d5deef2024481f85f6cefe89e5f3ccbc",
+    "fecha_prueba_original": "2026-11-30T17:00:11.8603356+00:00",
+    "comprobaciones": [
+      {
+        "comprobacion": "El ZIP extraído arranca con su propio runtime y crea SQLite",
+        "correcta": true
+      },
+      {
+        "comprobacion": "Solo escucha en 127.0.0.1",
+        "correcta": true
+      },
+      {
+        "comprobacion": "Una página protegida exige autenticación",
+        "correcta": true
+      },
+      {
+        "comprobacion": "Acceso de Carlos en el ejecutable publicado",
+        "correcta": true
+      },
+      {
+        "comprobacion": "El perfil propio se consulta tras acceder",
+        "correcta": true
+      },
+      {
+        "comprobacion": "El ejecutable rechaza administración para el empleado",
+        "correcta": true
+      },
+      {
+        "comprobacion": "CSS y marca se sirven desde la carpeta publicada",
+        "correcta": true
+      },
+      {
+        "comprobacion": "Una segunda instancia sobre los mismos datos falla de forma controlada",
+        "correcta": true
+      },
+      {
+        "comprobacion": "Puerto ocupado: error comprensible sin cerrar el proceso existente",
+        "correcta": true
+      },
+      {
+        "comprobacion": "Una ubicación de datos no válida presenta un error de arranque",
+        "correcta": true
+      },
+      {
+        "comprobacion": "Reinicio: se conservan la sesión y la información del perfil",
+        "correcta": true
+      },
+      {
+        "comprobacion": "El último acceso guardado permanece sin un nuevo login",
+        "correcta": true
+      }
+    ]
+  },
+  "recorrido_navegador": [
+    {
+      "id": "V01",
+      "escenario": "URL directa de Administración con Carlos",
+      "resultado": "Rechazo en /Acceso/Denegado y mensaje ACCESO / 403; no se muestran datos restringidos.",
+      "fecha": "2026-11-30",
+      "estado": "Correcto"
+    },
+    {
+      "id": "V02",
+      "escenario": "Acceso a Administración con Ana",
+      "resultado": "Consulta autorizada de las dos cuentas ficticias y de sus perfiles.",
+      "fecha": "2026-11-30",
+      "estado": "Correcto"
+    },
+    {
+      "id": "V03",
+      "escenario": "Reinicio y recarga del perfil de Carlos",
+      "resultado": "Se conserva la sesión y el último acceso 30/11/2026 · 18:03.",
+      "fecha": "2026-11-30",
+      "estado": "Correcto"
+    },
+    {
+      "id": "V04",
+      "escenario": "Pedir /Perfil después de cerrar sesión",
+      "resultado": "Se exige de nuevo autenticación mediante /Acceso/Entrar?ReturnUrl=%2FPerfil.",
+      "fecha": "2026-11-30",
+      "estado": "Correcto"
+    }
+  ],
+  "video": {
+    "url": "https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4",
+    "fecha_grabacion_y_aprobacion": "2026-11-29",
+    "fecha_descarga_comprobada": "2026-11-30",
+    "duracion_segundos": 222.52,
+    "sha256": "5ce8baefc249fad6daf09321214516cd48754f12acd4007b4fcc264381336ec9"
+  },
+  "dedicacion_personal": {
+    "horas_acumuladas_confirmadas": 12,
+    "fecha_confirmacion": "2026-11-29",
+    "horas_adicionales_no_declaradas": true
+  },
+  "tableros_publicos": {
+    "fecha_comprobacion": "2026-11-30",
+    "primera_iteracion": {
+      "elementos": 8,
+      "hechos": 3,
+      "parciales": 5
+    },
+    "segunda_iteracion": {
+      "elementos": 7,
+      "estado": "Planificada; pendiente de inicio",
+      "periodo": "1–10/12"
+    }
+  },
+  "nota_duracion": "El periodo de la primera iteración técnica comprende del 25 al 30 de noviembre de 2026, seis días naturales, para ajustar el arranque al plazo de entrega. Solicito la aceptación excepcional de esta duración, inferior al intervalo requerido de siete a veintiún días. La segunda iteración se mantiene del 1 al 10 de diciembre.",
+  "autorizacion_excepcion_consta": false,
+  "envio_al_aula_realizado": false,
+  "fuentes_historicas_conservadas": [
+    "docs/entregas/I01.1.json",
+    "docs/manual/verificacion-20261127.json",
+    "docs/manual/verificacion-I01.1.json",
+    "docs/manual/verificacion-20261129.json",
+    "docs/manual/revision-previa-cierre-20261130.json"
+  ]
+}

@@ -1,10 +1,10 @@
 {
-  "version": "1.1",
-  "fecha_preparacion": "2026-11-29",
-  "fecha_corte": "2026-11-29",
+  "version": "1.2",
+  "fecha_preparacion": "2026-11-30",
+  "fecha_corte": "2026-11-30",
   "inicio": "2026-11-25",
   "cierre_previsto": "2026-11-30",
-  "estado": "Revisión previa al cierre previsto del 30/11; ejecutada el 29/11, sin envío al aula",
+  "estado": "Primera iteración cerrada documentalmente el 30/11; entrega al aula pendiente",
   "terminados": [
     "GE01",
     "ET01",
@@ -77,10 +77,10 @@
     "En la siguiente iteración se fijarán desde el inicio escenarios, resultados esperados y evidencias por historia. Los elementos parciales conservarán sus criterios pendientes."
   ],
   "pendientes_entrega": [
-    "Presentar ambas actividades en el aula; cierre previsto 30/11"
+    "Presentar la Planificación 1 y el Informe 1 con la Planificación 2 en sus actividades del aula"
   ],
   "alcance_restante": "Modelo completo y diccionario; datos de oficina y escenarios; permisos sobre solicitudes, catálogos e informes; cinco CRUD del circuito, plano, automatismos, informes, indicadores y demás requisitos aprobados.",
-  "publicacion_evidencias": "Vídeo aprobado y público; revisión adicional ejecutada el 29/11 antes del cierre previsto del 30/11. Envío al aula pendiente.",
+  "publicacion_evidencias": "Vídeo aprobado y público desde el 29/11; comprobaciones finales del 30/11 registradas. Envío al aula pendiente.",
   "dedicacion_detalle": {
     "total_acumulado": 12,
     "planificacion_ya_confirmada": 2,
@@ -95,12 +95,49 @@
   "comprobacion_paquete_29": "artifacts/prueba-paquete-70c91c590a1f452389c36ecb9d6e3344/resultado.json",
   "video_duracion_segundos": 222.52,
   "video_aprobado_carlos": true,
-  "nota_duracion": "La primera iteración técnica está prevista del 25 al 30 de noviembre de 2026, seis días naturales, para ajustar el arranque al plazo de entrega. Solicito la aceptación excepcional de esta duración, inferior al intervalo requerido de siete a veintiún días. La segunda iteración se mantiene del 1 al 10 de diciembre.",
+  "nota_duracion": "El periodo de la primera iteración técnica comprende del 25 al 30 de noviembre de 2026, seis días naturales, para ajustar el arranque al plazo de entrega. Solicito la aceptación excepcional de esta duración, inferior al intervalo requerido de siete a veintiún días. La segunda iteración se mantiene del 1 al 10 de diciembre.",
   "revision_previa_cierre": {
     "fecha_real": "2026-11-29",
     "hora_real": "2026-11-29T17:13:29.214101+01:00",
     "cierre_previsto": "2026-11-30",
     "evidencia_publica": "docs/manual/revision-previa-cierre-20261130.json",
     "estado": "Comprobaciones previas correctas"
-  }
+  },
+  "fecha_cierre_real": "2026-11-30",
+  "revision_cierre": {
+    "fecha_real": "2026-11-30",
+    "hora_real": "2026-11-30T18:07:18.822804+01:00",
+    "evidencia_publica": "docs/manual/verificacion-cierre-20261130.json",
+    "estado": "Comprobaciones de cierre correctas"
+  },
+  "validaciones_cierre": [
+    {
+      "id": "V01",
+      "escenario": "URL directa de Administración con Carlos",
+      "resultado": "Rechazo en /Acceso/Denegado y mensaje ACCESO / 403; no se muestran datos restringidos.",
+      "fecha": "2026-11-30",
+      "estado": "Correcto"
+    },
+    {
+      "id": "V02",
+      "escenario": "Acceso a Administración con Ana",
+      "resultado": "Consulta autorizada de las dos cuentas ficticias y de sus perfiles.",
+      "fecha": "2026-11-30",
+      "estado": "Correcto"
+    },
+    {
+      "id": "V03",
+      "escenario": "Reinicio y recarga del perfil de Carlos",
+      "resultado": "Se conserva la sesión y el último acceso 30/11/2026 · 18:03.",
+      "fecha": "2026-11-30",
+      "estado": "Correcto"
+    },
+    {
+      "id": "V04",
+      "escenario": "Pedir /Perfil después de cerrar sesión",
+      "resultado": "Se exige de nuevo autenticación mediante /Acceso/Entrar?ReturnUrl=%2FPerfil.",
+      "fecha": "2026-11-30",
+      "estado": "Correcto"
+    }
+  ]
 }
