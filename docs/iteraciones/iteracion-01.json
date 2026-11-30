@@ -1,5 +1,5 @@
 {
-  "version": "1.6",
+  "version": "1.7",
   "fecha": "2026-11-25",
   "inicio": "2026-11-25",
   "fin": "2026-11-30",
@@ -190,13 +190,13 @@
     }
   ],
   "revision_documental": {
-    "version": "1.6",
+    "version": "1.7",
     "fecha_preparacion": "2026-11-30",
     "actividad": "Planificación #1",
     "fecha_plan_inicial": "2026-11-25",
     "fecha_cierre_prevista": "2026-11-30",
     "envio_al_aula_realizado": false,
-    "motivo": "Corrección final: registro de revisiones, medición y condiciones verificables de cierre; fechas, tareas, horas y alcance conservados."
+    "motivo": "Registro de la reestimación prospectiva de la segunda iteración; la primera conserva fechas, tareas y 16 h estimadas."
   },
   "ajuste_historico_25_11": "Se adelanta el cierre del 8 de diciembre al 30 de noviembre para respetar el plazo del aula. El inicio permanece en el 25 de noviembre, fecha real del arranque. Esta primera iteración tiene excepcionalmente seis días naturales; las siguientes recuperarán la duración ordinaria de siete a veintiún días. No existe autorización de prórroga.",
   "version_plan_inicial": "0.1",
@@ -223,9 +223,15 @@
     },
     {
       "fecha": "2026-11-30",
-      "referencia": "Revisión final 1.6 / 1.4 / 0.4",
+      "referencia": "e65077594574f342d3448b84449efa07111b1837",
       "cambio": "Se explicitan medición, capacidad nominal, dependencias, riesgos y casos de aceptación.",
       "motivo_efecto": "Mejorar la fiabilidad del seguimiento sin añadir horas reales ni modificar el alcance aprobado."
+    },
+    {
+      "fecha": "2026-11-30",
+      "referencia": "Reestimación 1.7 / 1.5 / 0.5",
+      "cambio": "La segunda iteración pasa de 14 a 32 h estimadas, con las mismas 19 tareas. Se incorpora A09 para la baja de organización con relaciones.",
+      "motivo_efecto": "Se revisan esfuerzo de modelado, construcción, pruebas y documentación. Se mantienen fechas, horas realmente trabajadas y criterios originales."
     }
   ],
   "condicion_cierre_incremento": "El subconjunto del incremento se considerará cerrado cuando su versión esté identificada, las comprobaciones aplicables sean correctas y cada criterio declarado cubierto tenga evidencia enlazada. Los criterios pendientes mantendrán abierto el elemento original y su remanente. Completar tareas no cierra por sí solo una historia transversal."

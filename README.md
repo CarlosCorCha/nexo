@@ -7,16 +7,16 @@ Se implementan arranque local, persistencia técnica y acceso con Empleado y Adm
 Plano, reservas, catálogos y automatismos mantienen sus criterios pendientes.
 
 - [Índice de entrega, paquete y resultados vigentes](docs/entregas/final-20261130.md).
-- [Planificación 1 · versión 1.6](docs/iteraciones/iteracion-01.md).
-- [Informe 1 y Planificación 2 · versión 1.4](docs/iteraciones/cierre-01.md).
+- [Planificación 1 · versión 1.7](docs/iteraciones/iteracion-01.md).
+- [Informe 1 y Planificación 2 · versión 1.5](docs/iteraciones/cierre-01.md).
 - [Matriz de criterios y remanentes](docs/iteraciones/trazabilidad-01.md).
 - [Primera iteración](https://github.com/users/CarlosCorCha/projects/1/views/3) · [Segunda iteración](https://github.com/users/CarlosCorCha/projects/1/views/4).
 - [Vídeo aprobado del 29/11 · 3 min 43 s](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4).
 
-Se mantienen 16 h estimadas en la primera planificación, 14 h nominales en la segunda y 12 h personales confirmadas el 29/11, de las que 9 carecen de desglose por tarea.
+Se mantienen 16 h estimadas en la primera planificación, 32 h estimadas revisadas en la segunda (línea base anterior de 14 h) y 12 h personales confirmadas el 29/11, de las que 9 carecen de desglose por tarea.
 El avance es **6/121 PH (4,96 %)**; no equivale a cobertura funcional total.
 La primera iteración dura seis días y su solicitud de excepción no tiene aceptación expresa registrada.
-La segunda conserva el periodo 1–10/12, con capacidad revisable antes del desarrollo y [escenarios, riesgos y registro prospectivo](docs/iteraciones/iteracion-02.md).
+La segunda conserva el periodo 1–10/12, con [reestimación por tarea](docs/iteraciones/reestimacion-02.md), el caso A09 de baja de organización y [escenarios, riesgos y registro prospectivo](docs/iteraciones/iteracion-02.md).
 
 Aplicación académica para coordinar la asistencia a una oficina híbrida.
 El primer incremento implementa arranque local, persistencia y acceso con dos perfiles.

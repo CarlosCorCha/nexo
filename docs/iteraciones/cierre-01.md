@@ -1,6 +1,6 @@
 # Informe 1 y planificación 2 de Nexo
 
-Versión documental 1.4, 30/11/2026. Primera iteración: 25–30/11. Referencia técnica I01.1 del 28/11.
+Versión documental 1.5, 30/11/2026. Primera iteración: 25–30/11. Referencia técnica I01.1 del 28/11.
 
 El incremento arranca en Windows x64, conserva los datos técnicos en SQLite y permite iniciar y cerrar sesión con Empleado y Administrador. Plano, reservas, catálogos y automatismos mantienen sus criterios pendientes.
 
@@ -68,9 +68,9 @@ Registraré prospectivamente el tiempo personal por tarea y los impedimentos. Re
 
 ## Próxima planificación
 
-Segunda iteración del 1 al 10/12, antes del plazo del aula del 13/12. Siete elementos y 19 tareas; 14 horas nominales, con contraste inicial de capacidad, dependencias de datos de prueba, riesgos y casos de aceptación explícitos. Se prevén organización y empleados, dos de los cinco CRUD aprobados. La tercera conserva el 11–17/12 y el parón el 18/12–6/1.
+Segunda iteración del 1 al 10/12, antes del plazo del aula del 13/12. Siete elementos y 19 tareas; 32 horas estimadas revisadas frente a las 14 h de la línea base anterior, con fundamento por tarea, contraste inicial de capacidad, riesgos y nueve casos de aceptación. A09 comprueba la baja de organización con relaciones activas. Se prevén organización y empleados, dos de los cinco CRUD aprobados. La tercera conserva el 11–17/12 y el parón el 18/12–6/1.
 
-[Planificación detallada](iteracion-02.md).
+[Planificación detallada](iteracion-02.md) · [Reestimación y línea base](reestimacion-02.md).
 
 ## Uso de herramientas
 

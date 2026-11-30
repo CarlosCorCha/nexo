@@ -21,9 +21,15 @@
     },
     {
       "fecha": "2026-11-30",
-      "referencia": "Revisión final 1.6 / 1.4 / 0.4",
+      "referencia": "e65077594574f342d3448b84449efa07111b1837",
       "cambio": "Se explicitan medición, capacidad nominal, dependencias, riesgos y casos de aceptación.",
       "motivo_efecto": "Mejorar la fiabilidad del seguimiento sin añadir horas reales ni modificar el alcance aprobado."
+    },
+    {
+      "fecha": "2026-11-30",
+      "referencia": "Reestimación 1.7 / 1.5 / 0.5",
+      "cambio": "La segunda iteración pasa de 14 a 32 h estimadas, con las mismas 19 tareas. Se incorpora A09 para la baja de organización con relaciones.",
+      "motivo_efecto": "Se revisan esfuerzo de modelado, construcción, pruebas y documentación. Se mantienen fechas, horas realmente trabajadas y criterios originales."
     }
   ]
 }

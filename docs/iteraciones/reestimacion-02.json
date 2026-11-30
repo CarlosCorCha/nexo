@@ -1,0 +1,179 @@
+{
+  "fecha_revision": "2026-11-30",
+  "version_anterior": "0.4",
+  "version_revisada": "0.5",
+  "linea_base_horas": 14,
+  "estimacion_revisada_horas": 32,
+  "incremento_estimado_horas": 18,
+  "motivo": "La previsión anterior infravaloraba el modelo completo, la construcción de formularios y las pruebas de integridad, permisos, bajas y persistencia. Se revisa el esfuerzo antes de iniciar la segunda iteración.",
+  "metodo": "Estimación ascendente de las diecinueve tareas. Se contempla preparación, construcción, validación y documentación; no se convierten PH en horas ni se extrapola productividad del registro personal anterior.",
+  "reutilizacion": "Estructura Razor Pages, estilo, Identity, acceso SQLite y base de pruebas ya disponibles; entidades, reglas y pantallas de dominio todavía requieren implementación.",
+  "reserva": "No se añade una reserva de horas independiente; las tareas de validación y cierre están explicitadas. El riesgo de capacidad se revisa antes del desarrollo y en los tres controles.",
+  "periodo_conservado": [
+    "2026-12-01",
+    "2026-12-10"
+  ],
+  "fecha_horas_reales_confirmadas": "2026-11-29",
+  "horas_reales_confirmadas": 12,
+  "fuente_linea_base": "https://github.com/CarlosCorCha/nexo/blob/e65077594574f342d3448b84449efa07111b1837/docs/iteraciones/iteracion-02.json",
+  "tareas": [
+    {
+      "id": "I02-GE02-T01",
+      "nombre": "Confirmar objetivo, tareas, capacidad y seguimiento",
+      "horas_linea_base": 0.5,
+      "horas_revisadas": 1
+    },
+    {
+      "id": "I02-GE02-T02",
+      "nombre": "Revisar el incremento y preparar informe, vídeo y planificación siguiente",
+      "horas_linea_base": 1.5,
+      "horas_revisadas": 3
+    },
+    {
+      "id": "I02-ET02-T01",
+      "nombre": "Modelar entidades, relaciones y cobertura de los veinticinco CRUD",
+      "horas_linea_base": 1.5,
+      "horas_revisadas": 4
+    },
+    {
+      "id": "I02-ET02-T02",
+      "nombre": "Completar diccionario y justificación de normalización",
+      "horas_linea_base": 1.5,
+      "horas_revisadas": 3
+    },
+    {
+      "id": "I02-ET02-T03",
+      "nombre": "Definir restricciones y migración del esquema del prototipo",
+      "horas_linea_base": 1,
+      "horas_revisadas": 2
+    },
+    {
+      "id": "I02-ET05-T01",
+      "nombre": "Preparar organización, personas, equipos y espacios ficticios",
+      "horas_linea_base": 0.75,
+      "horas_revisadas": 1.5
+    },
+    {
+      "id": "I02-ET05-T02",
+      "nombre": "Crear escenarios relativos de reserva, espera y vencimiento y su restablecimiento",
+      "horas_linea_base": 0.75,
+      "horas_revisadas": 1.5
+    },
+    {
+      "id": "I02-ET05-T03",
+      "nombre": "Probar inicialización idempotente y conservación de operaciones",
+      "horas_linea_base": 0.5,
+      "horas_revisadas": 1
+    },
+    {
+      "id": "I02-HU01-T01",
+      "nombre": "Comprobar conservación de cambios de organización y empleados tras reiniciar",
+      "horas_linea_base": 0.25,
+      "horas_revisadas": 0.5
+    },
+    {
+      "id": "I02-HU01-T02",
+      "nombre": "Revisar el paquete y sus recursos locales tras incorporar los catálogos",
+      "horas_linea_base": 0.25,
+      "horas_revisadas": 1
+    },
+    {
+      "id": "I02-HU03-T01",
+      "nombre": "Contrastar perfiles, tareas y relaciones parametrizables con el modelo completo",
+      "horas_linea_base": 0.5,
+      "horas_revisadas": 0.5
+    },
+    {
+      "id": "I02-HU03-T02",
+      "nombre": "Aplicar permisos en servidor a los nuevos mantenimientos",
+      "horas_linea_base": 0.5,
+      "horas_revisadas": 1
+    },
+    {
+      "id": "I02-HU03-T03",
+      "nombre": "Probar acceso directo y rechazo de operaciones con el perfil empleado",
+      "horas_linea_base": 0.5,
+      "horas_revisadas": 1
+    },
+    {
+      "id": "I02-HU04-T01",
+      "nombre": "Construir alta, lista, detalle, modificación y baja lógica",
+      "horas_linea_base": 0.75,
+      "horas_revisadas": 2
+    },
+    {
+      "id": "I02-HU04-T02",
+      "nombre": "Validar organización activa y bloqueo de bajas con relaciones",
+      "horas_linea_base": 0.75,
+      "horas_revisadas": 1.5
+    },
+    {
+      "id": "I02-HU04-T03",
+      "nombre": "Probar datos inválidos, nombre persistido y reinicio",
+      "horas_linea_base": 0.5,
+      "horas_revisadas": 1.5
+    },
+    {
+      "id": "I02-HU05-T01",
+      "nombre": "Construir alta, lista, detalle, modificación y baja lógica",
+      "horas_linea_base": 0.75,
+      "horas_revisadas": 2
+    },
+    {
+      "id": "I02-HU05-T02",
+      "nombre": "Validar obligatorios, duplicados y relaciones activas",
+      "horas_linea_base": 0.75,
+      "horas_revisadas": 2
+    },
+    {
+      "id": "I02-HU05-T03",
+      "nombre": "Probar historial, persistencia y separación entre empleado y cuenta",
+      "horas_linea_base": 0.5,
+      "horas_revisadas": 2
+    }
+  ],
+  "bloques": [
+    {
+      "id": "GE02",
+      "horas_linea_base": 2.0,
+      "horas_revisadas": 4,
+      "fundamento": "1 h para revisar compromiso, capacidad y seguimiento; 3 h para revisión, informe, vídeo y planificación siguiente."
+    },
+    {
+      "id": "ET02",
+      "horas_linea_base": 4.0,
+      "horas_revisadas": 9,
+      "fundamento": "4 h para entidades y relaciones de 25 mantenimientos; 3 h para diccionario y normalización; 2 h para restricciones y migración."
+    },
+    {
+      "id": "ET05",
+      "horas_linea_base": 2.0,
+      "horas_revisadas": 4.0,
+      "fundamento": "1,5 h para datos de oficina; 1,5 h para escenarios y restablecimiento; 1 h para comprobar idempotencia y conservación."
+    },
+    {
+      "id": "HU01",
+      "horas_linea_base": 0.5,
+      "horas_revisadas": 1.5,
+      "fundamento": "0,5 h para reinicio con cambios persistidos; 1 h para empaquetado y revisión de recursos. Se reutiliza el lanzador existente."
+    },
+    {
+      "id": "HU03",
+      "horas_linea_base": 1.5,
+      "horas_revisadas": 2.5,
+      "fundamento": "0,5 h para matriz de permisos; 1 h para autorización de catálogos; 1 h para peticiones directas y comprobación de ausencia de escrituras."
+    },
+    {
+      "id": "HU04",
+      "horas_linea_base": 2.0,
+      "horas_revisadas": 5.0,
+      "fundamento": "2 h para pantallas; 1,5 h para reglas de organización activa y bajas; 1,5 h para errores, relaciones y persistencia, incluido A09."
+    },
+    {
+      "id": "HU05",
+      "horas_linea_base": 2.0,
+      "horas_revisadas": 6,
+      "fundamento": "2 h para pantallas; 2 h para obligatorios, duplicados y relaciones; 2 h para historial, concurrencia, persistencia y separación de cuenta."
+    }
+  ]
+}

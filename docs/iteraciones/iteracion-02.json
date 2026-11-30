@@ -1,11 +1,11 @@
 {
-  "version": "0.4",
+  "version": "0.5",
   "fecha": "2026-11-27",
   "inicio": "2026-12-01",
   "fin": "2026-12-10",
   "estado": "Planificada; pendiente de inicio",
   "objetivo": "Completar el modelo de dominio y los escenarios de demostración, e incorporar los mantenimientos de organización y empleados con persistencia, validaciones y autorización en servidor.",
-  "horas_estimadas": 14,
+  "horas_estimadas": 32,
   "elementos": [
     {
       "id": "GE02",
@@ -15,12 +15,12 @@
         {
           "id": "I02-GE02-T01",
           "nombre": "Confirmar objetivo, tareas, capacidad y seguimiento",
-          "horas": 0.5
+          "horas": 1
         },
         {
           "id": "I02-GE02-T02",
           "nombre": "Revisar el incremento y preparar informe, vídeo y planificación siguiente",
-          "horas": 1.5
+          "horas": 3
         }
       ],
       "validacion": "Capacidad y estimación contrastadas antes del desarrollo; controles, registro de tiempo, informe, vídeo y plan siguiente coherentes."
@@ -33,17 +33,17 @@
         {
           "id": "I02-ET02-T01",
           "nombre": "Modelar entidades, relaciones y cobertura de los veinticinco CRUD",
-          "horas": 1.5
+          "horas": 4
         },
         {
           "id": "I02-ET02-T02",
           "nombre": "Completar diccionario y justificación de normalización",
-          "horas": 1.5
+          "horas": 3
         },
         {
           "id": "I02-ET02-T03",
           "nombre": "Definir restricciones y migración del esquema del prototipo",
-          "horas": 1
+          "horas": 2
         }
       ],
       "validacion": "A08: matriz de 25 mantenimientos, claves candidatas y dependencias funcionales justificadas hasta 3FN; migración reproducible del prototipo."
@@ -56,20 +56,20 @@
         {
           "id": "I02-ET05-T01",
           "nombre": "Preparar organización, personas, equipos y espacios ficticios",
-          "horas": 0.75
+          "horas": 1.5
         },
         {
           "id": "I02-ET05-T02",
           "nombre": "Crear escenarios relativos de reserva, espera y vencimiento y su restablecimiento",
-          "horas": 0.75
+          "horas": 1.5
         },
         {
           "id": "I02-ET05-T03",
           "nombre": "Probar inicialización idempotente y conservación de operaciones",
-          "horas": 0.5
+          "horas": 1
         }
       ],
-      "validacion": "A04 y A07: datos de prueba con sede, planta, cuatro zonas y dieciséis puestos; escenarios relativos, reinicio idempotente y restablecimiento explícito. Su existencia no acredita operaciones de reserva."
+      "validacion": "A04, A07 y A09: datos relativos, inicialización idempotente y restablecimiento explícito; escenarios aislados de baja con y sin relaciones. No acreditan operaciones del circuito de reservas."
     },
     {
       "id": "HU01",
@@ -79,12 +79,12 @@
         {
           "id": "I02-HU01-T01",
           "nombre": "Comprobar conservación de cambios de organización y empleados tras reiniciar",
-          "horas": 0.25
+          "horas": 0.5
         },
         {
           "id": "I02-HU01-T02",
           "nombre": "Revisar el paquete y sus recursos locales tras incorporar los catálogos",
-          "horas": 0.25
+          "horas": 1
         }
       ],
       "validacion": "A06: cambios de catálogos conservados con los mismos identificadores tras reiniciar el ZIP. El plano sin Internet conserva su remanente."
@@ -102,12 +102,12 @@
         {
           "id": "I02-HU03-T02",
           "nombre": "Aplicar permisos en servidor a los nuevos mantenimientos",
-          "horas": 0.5
+          "horas": 1
         },
         {
           "id": "I02-HU03-T03",
           "nombre": "Probar acceso directo y rechazo de operaciones con el perfil empleado",
-          "horas": 0.5
+          "horas": 1
         }
       ],
       "validacion": "A05: servidor deniega a Carlos consulta y escritura directa sin datos ni cambios; Ana ejecuta operaciones autorizadas. Reservas e informes conservan sus remanentes."
@@ -120,20 +120,20 @@
         {
           "id": "I02-HU04-T01",
           "nombre": "Construir alta, lista, detalle, modificación y baja lógica",
-          "horas": 0.75
+          "horas": 2
         },
         {
           "id": "I02-HU04-T02",
           "nombre": "Validar organización activa y bloqueo de bajas con relaciones",
-          "horas": 0.75
+          "horas": 1.5
         },
         {
           "id": "I02-HU04-T03",
           "nombre": "Probar datos inválidos, nombre persistido y reinicio",
-          "horas": 0.5
+          "horas": 1.5
         }
       ],
-      "validacion": "A01, A02 y A06: organización activa única, entrada inválida sin escrituras y nombre persistido tras reiniciar; baja con relaciones bloqueada."
+      "validacion": "A01, A02, A06 y A09: organización activa única, entrada inválida sin escritura, persistencia y baja de organización bloqueada por relaciones activas; en escenario aislado sin dependencias, baja lógica con historial."
     },
     {
       "id": "HU05",
@@ -143,17 +143,17 @@
         {
           "id": "I02-HU05-T01",
           "nombre": "Construir alta, lista, detalle, modificación y baja lógica",
-          "horas": 0.75
+          "horas": 2
         },
         {
           "id": "I02-HU05-T02",
           "nombre": "Validar obligatorios, duplicados y relaciones activas",
-          "horas": 0.75
+          "horas": 2
         },
         {
           "id": "I02-HU05-T03",
           "nombre": "Probar historial, persistencia y separación entre empleado y cuenta",
-          "horas": 0.5
+          "horas": 2
         }
       ],
       "validacion": "A02, A03, A04 y A06: obligatorios, duplicados, baja con solicitud activa precargada, historial y reinicio. El alta de empleado no crea una cuenta."
@@ -163,7 +163,6 @@
   "limites": "Se incorporan dos de los cinco CRUD programados aprobados. Los veinte CRUD de diseño siguen sin programarse; no se añaden servicios cloud, registro de usuarios ni funcionalidades nuevas.",
   "fecha_revision": "2026-11-30",
   "plazo_aula": "2026-12-13",
-  "motivo_replanificacion": "Se adelanta el cierre previsto del 13 al 10 de diciembre para disponer de una tercera iteración de siete días, del 11 al 17, y respetar el parón del 18/12 al 6/1. No cambia la selección, las tareas ni las catorce horas estimadas.",
   "hoja_de_ruta": "../entregas/cierre-20261130.md#calendario-vigente",
   "puntos_control": [
     {
@@ -179,7 +178,7 @@
         "I02-ET05-T02",
         "I02-ET05-T03"
       ],
-      "horas_estimadas": 6.5,
+      "horas_estimadas": 14.0,
       "resultado_esperado": "Modelo trazado, diccionario y dependencias funcionales, migración y escenarios de prueba; riesgos y previsión revisados.",
       "estado": "Previsto; pendiente de ejecución"
     },
@@ -198,7 +197,7 @@
         "I02-HU05-T02",
         "I02-HU05-T03"
       ],
-      "horas_estimadas": 5.5,
+      "horas_estimadas": 13.5,
       "resultado_esperado": "Organización y empleados con validaciones y permisos probados.",
       "estado": "Previsto; pendiente de ejecución"
     },
@@ -211,20 +210,20 @@
         "I02-HU01-T02",
         "I02-GE02-T02"
       ],
-      "horas_estimadas": 2.0,
+      "horas_estimadas": 4.5,
       "resultado_esperado": "Persistencia y paquete revisados; informe, vídeo y planificación tercera preparados.",
       "estado": "Previsto; pendiente de ejecución"
     }
   ],
   "nota_puntos_control": "Los controles organizan las diecinueve tareas existentes; no añaden trabajo ni horas. Son revisiones previstas dentro del 1–10/12, no jornadas diarias ni resultados ejecutados. La validación acompaña al desarrollo; el último control confirma el conjunto.",
-  "capacidad_y_estimacion": "La estimación nominal de la segunda iteración es de 14 horas; no acredita una disponibilidad personal confirmada. Antes de comenzar el desarrollo, I02-GE02-T01 contrastará disponibilidad, trabajo reutilizable y esfuerzo por tarea. La construcción de cada CRUD en 0,75 h y el modelo con diccionario en 3 h son hipótesis exigentes que deben revisarse, no rendimientos demostrados. Si la previsión revisada supera la capacidad disponible, se ajustarán el compromiso de cierre y la estimación con fecha, motivo y efecto registrados. Se conservará la línea base de 14 h y no se reducirán los criterios de aceptación para sostenerla.",
+  "capacidad_y_estimacion": "La segunda iteración se reestima de 14 a 32 horas de esfuerzo previsto mediante el desglose de sus diecinueve tareas. Se mantienen fechas, objetivo y criterios. El modelo y diccionario pasan de 3 a 7 h, más 2 h para restricciones y migración; la construcción de cada CRUD pasa de 0,75 a 2 h y se amplía su validación. Se reutilizan la estructura Razor Pages, el estilo, Identity y la infraestructura de pruebas existentes; el dominio y sus reglas todavía requieren trabajo nuevo. Son estimaciones prospectivas, no horas realizadas ni una disponibilidad personal acreditada. La línea base de 14 h se conserva en el historial. Antes del desarrollo se contrastará la capacidad con las 32 h previstas; cualquier ajuste del compromiso registrará motivo y efecto, sin rebajar los criterios.",
   "registro_tiempo": "Desde el inicio de la segunda iteración se registrarán fecha, tarea, actividad, tiempo personal observado, resultado, impedimento y enlace a evidencia. La espera de herramientas y la duración de calendario se distinguirán del esfuerzo personal. Se revisará el registro al inicio y en C1, C2 y C3. El registro se crea vacío: no se asignan retrospectivamente horas a las tareas ni se anticipa trabajo futuro.",
   "riesgos": [
     {
       "id": "R1",
       "riesgo": "La estimación supera la capacidad disponible.",
       "deteccion": "Revisión inicial I02-GE02-T01, antes del desarrollo; seguimiento C1, C2 y C3.",
-      "respuesta": "Reestimar y ajustar el compromiso con motivo y efecto. Mantener la línea base y los criterios originales.",
+      "respuesta": "Contrastar las 32 h previstas con capacidad disponible y ajustar el compromiso con trazabilidad si no cabe. Mantener fechas de esta planificación y criterios; conservar la línea base anterior de 14 h.",
       "responsable": "Carlos"
     },
     {
@@ -311,7 +310,196 @@
       ],
       "escenario": "Revisar las tablas y relaciones del modelo completo y su matriz de cobertura.",
       "resultado": "Veinticinco mantenimientos trazados; claves candidatas y dependencias funcionales justifican 1FN, 2FN y 3FN. Migración reproducible del esquema del prototipo."
+    },
+    {
+      "id": "A09",
+      "elementos": [
+        "HU04",
+        "ET05"
+      ],
+      "escenario": "En escenarios aislados, Ana pide la baja de una organización con sede o empleados activos y de otra sin dependencias, desde la interfaz y por petición directa.",
+      "resultado": "Con relaciones activas, el servidor bloquea la baja y conserva estado y relaciones. Sin dependencias, permite la baja lógica y conserva el historial. El reinicio confirma ambos resultados."
     }
   ],
-  "capacidad_personal_confirmada_horas": null
+  "capacidad_personal_confirmada_horas": null,
+  "reestimacion": {
+    "fecha_revision": "2026-11-30",
+    "version_anterior": "0.4",
+    "version_revisada": "0.5",
+    "linea_base_horas": 14,
+    "estimacion_revisada_horas": 32,
+    "incremento_estimado_horas": 18,
+    "motivo": "La previsión anterior infravaloraba el modelo completo, la construcción de formularios y las pruebas de integridad, permisos, bajas y persistencia. Se revisa el esfuerzo antes de iniciar la segunda iteración.",
+    "metodo": "Estimación ascendente de las diecinueve tareas. Se contempla preparación, construcción, validación y documentación; no se convierten PH en horas ni se extrapola productividad del registro personal anterior.",
+    "reutilizacion": "Estructura Razor Pages, estilo, Identity, acceso SQLite y base de pruebas ya disponibles; entidades, reglas y pantallas de dominio todavía requieren implementación.",
+    "reserva": "No se añade una reserva de horas independiente; las tareas de validación y cierre están explicitadas. El riesgo de capacidad se revisa antes del desarrollo y en los tres controles.",
+    "periodo_conservado": [
+      "2026-12-01",
+      "2026-12-10"
+    ],
+    "fecha_horas_reales_confirmadas": "2026-11-29",
+    "horas_reales_confirmadas": 12,
+    "fuente_linea_base": "https://github.com/CarlosCorCha/nexo/blob/e65077594574f342d3448b84449efa07111b1837/docs/iteraciones/iteracion-02.json",
+    "tareas": [
+      {
+        "id": "I02-GE02-T01",
+        "nombre": "Confirmar objetivo, tareas, capacidad y seguimiento",
+        "horas_linea_base": 0.5,
+        "horas_revisadas": 1
+      },
+      {
+        "id": "I02-GE02-T02",
+        "nombre": "Revisar el incremento y preparar informe, vídeo y planificación siguiente",
+        "horas_linea_base": 1.5,
+        "horas_revisadas": 3
+      },
+      {
+        "id": "I02-ET02-T01",
+        "nombre": "Modelar entidades, relaciones y cobertura de los veinticinco CRUD",
+        "horas_linea_base": 1.5,
+        "horas_revisadas": 4
+      },
+      {
+        "id": "I02-ET02-T02",
+        "nombre": "Completar diccionario y justificación de normalización",
+        "horas_linea_base": 1.5,
+        "horas_revisadas": 3
+      },
+      {
+        "id": "I02-ET02-T03",
+        "nombre": "Definir restricciones y migración del esquema del prototipo",
+        "horas_linea_base": 1,
+        "horas_revisadas": 2
+      },
+      {
+        "id": "I02-ET05-T01",
+        "nombre": "Preparar organización, personas, equipos y espacios ficticios",
+        "horas_linea_base": 0.75,
+        "horas_revisadas": 1.5
+      },
+      {
+        "id": "I02-ET05-T02",
+        "nombre": "Crear escenarios relativos de reserva, espera y vencimiento y su restablecimiento",
+        "horas_linea_base": 0.75,
+        "horas_revisadas": 1.5
+      },
+      {
+        "id": "I02-ET05-T03",
+        "nombre": "Probar inicialización idempotente y conservación de operaciones",
+        "horas_linea_base": 0.5,
+        "horas_revisadas": 1
+      },
+      {
+        "id": "I02-HU01-T01",
+        "nombre": "Comprobar conservación de cambios de organización y empleados tras reiniciar",
+        "horas_linea_base": 0.25,
+        "horas_revisadas": 0.5
+      },
+      {
+        "id": "I02-HU01-T02",
+        "nombre": "Revisar el paquete y sus recursos locales tras incorporar los catálogos",
+        "horas_linea_base": 0.25,
+        "horas_revisadas": 1
+      },
+      {
+        "id": "I02-HU03-T01",
+        "nombre": "Contrastar perfiles, tareas y relaciones parametrizables con el modelo completo",
+        "horas_linea_base": 0.5,
+        "horas_revisadas": 0.5
+      },
+      {
+        "id": "I02-HU03-T02",
+        "nombre": "Aplicar permisos en servidor a los nuevos mantenimientos",
+        "horas_linea_base": 0.5,
+        "horas_revisadas": 1
+      },
+      {
+        "id": "I02-HU03-T03",
+        "nombre": "Probar acceso directo y rechazo de operaciones con el perfil empleado",
+        "horas_linea_base": 0.5,
+        "horas_revisadas": 1
+      },
+      {
+        "id": "I02-HU04-T01",
+        "nombre": "Construir alta, lista, detalle, modificación y baja lógica",
+        "horas_linea_base": 0.75,
+        "horas_revisadas": 2
+      },
+      {
+        "id": "I02-HU04-T02",
+        "nombre": "Validar organización activa y bloqueo de bajas con relaciones",
+        "horas_linea_base": 0.75,
+        "horas_revisadas": 1.5
+      },
+      {
+        "id": "I02-HU04-T03",
+        "nombre": "Probar datos inválidos, nombre persistido y reinicio",
+        "horas_linea_base": 0.5,
+        "horas_revisadas": 1.5
+      },
+      {
+        "id": "I02-HU05-T01",
+        "nombre": "Construir alta, lista, detalle, modificación y baja lógica",
+        "horas_linea_base": 0.75,
+        "horas_revisadas": 2
+      },
+      {
+        "id": "I02-HU05-T02",
+        "nombre": "Validar obligatorios, duplicados y relaciones activas",
+        "horas_linea_base": 0.75,
+        "horas_revisadas": 2
+      },
+      {
+        "id": "I02-HU05-T03",
+        "nombre": "Probar historial, persistencia y separación entre empleado y cuenta",
+        "horas_linea_base": 0.5,
+        "horas_revisadas": 2
+      }
+    ],
+    "bloques": [
+      {
+        "id": "GE02",
+        "horas_linea_base": 2.0,
+        "horas_revisadas": 4,
+        "fundamento": "1 h para revisar compromiso, capacidad y seguimiento; 3 h para revisión, informe, vídeo y planificación siguiente."
+      },
+      {
+        "id": "ET02",
+        "horas_linea_base": 4.0,
+        "horas_revisadas": 9,
+        "fundamento": "4 h para entidades y relaciones de 25 mantenimientos; 3 h para diccionario y normalización; 2 h para restricciones y migración."
+      },
+      {
+        "id": "ET05",
+        "horas_linea_base": 2.0,
+        "horas_revisadas": 4.0,
+        "fundamento": "1,5 h para datos de oficina; 1,5 h para escenarios y restablecimiento; 1 h para comprobar idempotencia y conservación."
+      },
+      {
+        "id": "HU01",
+        "horas_linea_base": 0.5,
+        "horas_revisadas": 1.5,
+        "fundamento": "0,5 h para reinicio con cambios persistidos; 1 h para empaquetado y revisión de recursos. Se reutiliza el lanzador existente."
+      },
+      {
+        "id": "HU03",
+        "horas_linea_base": 1.5,
+        "horas_revisadas": 2.5,
+        "fundamento": "0,5 h para matriz de permisos; 1 h para autorización de catálogos; 1 h para peticiones directas y comprobación de ausencia de escrituras."
+      },
+      {
+        "id": "HU04",
+        "horas_linea_base": 2.0,
+        "horas_revisadas": 5.0,
+        "fundamento": "2 h para pantallas; 1,5 h para reglas de organización activa y bajas; 1,5 h para errores, relaciones y persistencia, incluido A09."
+      },
+      {
+        "id": "HU05",
+        "horas_linea_base": 2.0,
+        "horas_revisadas": 6,
+        "fundamento": "2 h para pantallas; 2 h para obligatorios, duplicados y relaciones; 2 h para historial, concurrencia, persistencia y separación de cuenta."
+      }
+    ]
+  },
+  "revision_calendario_historica": "Se adelanta el cierre previsto del 13 al 10 de diciembre para disponer de una tercera iteración de siete días, del 11 al 17, y respetar el parón del 18/12 al 6/1. No cambia la selección, las tareas ni las catorce horas estimadas."
 }
