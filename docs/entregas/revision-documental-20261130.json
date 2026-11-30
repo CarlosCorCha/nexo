@@ -1,0 +1,125 @@
+{
+  "fecha_revision": "2026-11-30T19:08:04.311248+01:00",
+  "finalidad": "Mejora de claridad, trazabilidad, seguimiento y navegación; sin cambios de alcance ni del incremento técnico.",
+  "versiones": {
+    "planificacion_1": "1.5",
+    "informe_1_y_planificacion_2": "1.3",
+    "fuente_planificacion_2": "0.3"
+  },
+  "documentos": [
+    {
+      "documento": "CARLOS DANIEL CORDERO CHAPARRO - PLANIFICACIÓN 1 DE NEXO",
+      "paginas": 6,
+      "sha256_word": "a5fe9bfaaba66b955941ac7803574b6a14496f68a51430825d104fb0f1e9a5f9",
+      "sha256_pdf": "e4c8927bd384eaefc160e096957791b2f898005169a2d28b3a984deda8948f7a",
+      "destinos_indice": [
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        6,
+        6
+      ],
+      "marcadores_pdf": 4
+    },
+    {
+      "documento": "CARLOS DANIEL CORDERO CHAPARRO - INFORME 1 Y PLANIFICACIÓN 2 DE NEXO",
+      "paginas": 8,
+      "sha256_word": "b47d858a4a10039387c09c9b2d69e7b90f4a0105b26c08c407faaf6ba50deba1",
+      "sha256_pdf": "f87a08ff721fcfc002ab55da21e419d09122b3ab7ff70f5776b69ad9e863fc14",
+      "destinos_indice": [
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        7,
+        7,
+        8,
+        8
+      ],
+      "marcadores_pdf": 6
+    }
+  ],
+  "contenido_verificado": {
+    "backlog_version": "1.4",
+    "elementos": 40,
+    "PH": 121,
+    "criterios_y_estimaciones_conservados": true,
+    "avance_PH": 6,
+    "terminados": 3,
+    "parciales": 5,
+    "horas_estimadas": [
+      16,
+      14
+    ],
+    "horas_personales_confirmadas_el_29_11": 12
+  },
+  "navegacion": {
+    "enlaces_internos_word_y_pdf": 20,
+    "marcadores_pdf": 10,
+    "destinos_correctos": true
+  },
+  "puntos_control_segunda_iteracion": [
+    {
+      "id": "C1",
+      "fecha_prevista": "2026-12-04",
+      "nombre": "Modelo y datos",
+      "tareas": [
+        "I02-GE02-T01",
+        "I02-ET02-T01",
+        "I02-ET02-T02",
+        "I02-ET02-T03",
+        "I02-ET05-T01",
+        "I02-ET05-T02",
+        "I02-ET05-T03"
+      ],
+      "horas_estimadas": 6.5,
+      "resultado_esperado": "Modelo, diccionario, restricciones y datos de demostración revisados.",
+      "estado": "Previsto; pendiente de ejecución"
+    },
+    {
+      "id": "C2",
+      "fecha_prevista": "2026-12-09",
+      "nombre": "Catálogos y permisos",
+      "tareas": [
+        "I02-HU03-T01",
+        "I02-HU03-T02",
+        "I02-HU03-T03",
+        "I02-HU04-T01",
+        "I02-HU04-T02",
+        "I02-HU04-T03",
+        "I02-HU05-T01",
+        "I02-HU05-T02",
+        "I02-HU05-T03"
+      ],
+      "horas_estimadas": 5.5,
+      "resultado_esperado": "Organización y empleados con validaciones y permisos probados.",
+      "estado": "Previsto; pendiente de ejecución"
+    },
+    {
+      "id": "C3",
+      "fecha_prevista": "2026-12-10",
+      "nombre": "Validación y cierre",
+      "tareas": [
+        "I02-HU01-T01",
+        "I02-HU01-T02",
+        "I02-GE02-T02"
+      ],
+      "horas_estimadas": 2.0,
+      "resultado_esperado": "Persistencia y paquete revisados; informe, vídeo y planificación tercera preparados.",
+      "estado": "Previsto; pendiente de ejecución"
+    }
+  ],
+  "referencia_tecnica": "I01.1",
+  "referencia_resultados_reales": "../manual/verificacion-cierre-20261130.json",
+  "nota_evidencias": "Las comprobaciones técnicas conservan sus fechas originales. Esta revisión verifica documentos; no registra nuevas funcionalidades ni una nueva ejecución de pruebas de software.",
+  "fecha_cierre_conservada": "2026-11-30",
+  "envio_al_aula_realizado": false,
+  "excepcion_seis_dias_autorizada": false
+}

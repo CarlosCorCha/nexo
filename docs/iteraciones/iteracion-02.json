@@ -1,5 +1,5 @@
 {
-  "version": "0.2",
+  "version": "0.3",
   "fecha": "2026-11-27",
   "inicio": "2026-12-01",
   "fin": "2026-12-10",
@@ -164,5 +164,57 @@
   "fecha_revision": "2026-11-30",
   "plazo_aula": "2026-12-13",
   "motivo_replanificacion": "Se adelanta el cierre previsto del 13 al 10 de diciembre para disponer de una tercera iteración de siete días, del 11 al 17, y respetar el parón del 18/12 al 6/1. No cambia la selección, las tareas ni las catorce horas estimadas.",
-  "hoja_de_ruta": "../entregas/cierre-20261130.md#calendario-vigente"
+  "hoja_de_ruta": "../entregas/cierre-20261130.md#calendario-vigente",
+  "puntos_control": [
+    {
+      "id": "C1",
+      "fecha_prevista": "2026-12-04",
+      "nombre": "Modelo y datos",
+      "tareas": [
+        "I02-GE02-T01",
+        "I02-ET02-T01",
+        "I02-ET02-T02",
+        "I02-ET02-T03",
+        "I02-ET05-T01",
+        "I02-ET05-T02",
+        "I02-ET05-T03"
+      ],
+      "horas_estimadas": 6.5,
+      "resultado_esperado": "Modelo, diccionario, restricciones y datos de demostración revisados.",
+      "estado": "Previsto; pendiente de ejecución"
+    },
+    {
+      "id": "C2",
+      "fecha_prevista": "2026-12-09",
+      "nombre": "Catálogos y permisos",
+      "tareas": [
+        "I02-HU03-T01",
+        "I02-HU03-T02",
+        "I02-HU03-T03",
+        "I02-HU04-T01",
+        "I02-HU04-T02",
+        "I02-HU04-T03",
+        "I02-HU05-T01",
+        "I02-HU05-T02",
+        "I02-HU05-T03"
+      ],
+      "horas_estimadas": 5.5,
+      "resultado_esperado": "Organización y empleados con validaciones y permisos probados.",
+      "estado": "Previsto; pendiente de ejecución"
+    },
+    {
+      "id": "C3",
+      "fecha_prevista": "2026-12-10",
+      "nombre": "Validación y cierre",
+      "tareas": [
+        "I02-HU01-T01",
+        "I02-HU01-T02",
+        "I02-GE02-T02"
+      ],
+      "horas_estimadas": 2.0,
+      "resultado_esperado": "Persistencia y paquete revisados; informe, vídeo y planificación tercera preparados.",
+      "estado": "Previsto; pendiente de ejecución"
+    }
+  ],
+  "nota_puntos_control": "Los controles organizan las diecinueve tareas existentes; no añaden trabajo ni horas. Son revisiones previstas dentro del 1–10/12, no jornadas diarias ni resultados ejecutados. La validación acompaña al desarrollo; el último control confirma el conjunto."
 }

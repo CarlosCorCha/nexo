@@ -1,6 +1,6 @@
 # Planificación 1 de Nexo
 
-Versión documental 1.4 preparada para presentación el 30/11/2026. Plan inicial elaborado el 25/11/2026.
+Versión documental 1.5 preparada para presentación el 30/11/2026. Plan inicial elaborado el 25/11/2026.
 Periodo de trabajo: 25–30 de noviembre de 2026.
 
 Esta entrega formaliza la planificación elaborada el 25/11/2026 para la primera iteración de Nexo. Conservo su objetivo, selección de elementos y estimaciones. El periodo comprende del 25 al 30/11; los resultados y la planificación siguiente se presentan en la actividad de cierre correspondiente.
@@ -11,13 +11,13 @@ Responsable: Carlos Daniel Cordero Chaparro. Modalidad individual.
 
 Obtener y verificar un primer incremento ejecutable en Windows x64 que arranque desde una carpeta, cree y conserve su base SQLite y permita iniciar y cerrar sesión con los perfiles Empleado y Administrador.
 
-El incremento se centra en la estructura técnica, la persistencia inicial y el acceso. Se conserva el diseño del producto completo y la implementación prevista de cinco de sus veinticinco mantenimientos. El plano, las reservas y los catálogos se abordarán en las siguientes iteraciones.
+Este periodo cubre la base técnica y el acceso. El modelo completo, el plano, las reservas y los catálogos se abordarán después. El proyecto contempla el diseño de veinticinco mantenimientos y la programación de cinco.
 
 ## Fechas y estimación
 
 El periodo de la primera iteración técnica comprende del 25 al 30 de noviembre de 2026, seis días naturales, para ajustar el arranque al plazo de entrega. Solicito la aceptación excepcional de esta duración, inferior al intervalo requerido de siete a veintiún días. La segunda iteración se mantiene del 1 al 10 de diciembre.
 
-Las 21 tareas suman 16 horas estimadas. La referencia agregada pasa de 14 a 16 al explicitar dos tareas de gestión ya cubiertas por el backlog: preparar el informe con la planificación siguiente (1 h estimada), y revisar el incremento con retrospectiva y vídeo (1 h estimada). Son previsiones de esfuerzo; no registran horas trabajadas.
+La referencia agregada inicial de 14 horas se concreta en 16 al explicitar dos tareas de gestión ya previstas en el backlog: informe y próxima planificación (1 h estimada), y revisión, retrospectiva y vídeo (1 h estimada).
 
 Las horas son estimaciones del esfuerzo previsto para las tareas de esta iteración. No son un registro de horas trabajadas por mí. La dedicación real se documenta por separado en el informe de cierre.
 
@@ -34,7 +34,7 @@ Las horas son estimaciones del esfuerzo previsto para las tareas de esta iteraci
 | [HU02 · Inicio y cierre de sesión](https://github.com/CarlosCorCha/nexo/issues/7) | 94 | 3 | Cierre previsto tras aceptación |
 | [HU03 · Permisos según el perfil](https://github.com/CarlosCorCha/nexo/issues/8) | 93 | 3 | Aportación parcial a los permisos del circuito |
 
-Los 22 PH conservan la estimación relativa de los ocho elementos completos del backlog. Las 16 horas estimadas cubren solo las tareas seleccionadas para esta iteración, incluidas las aportaciones parciales. No se convierten puntos en horas ni se dan por terminados los elementos que mantengan criterios pendientes.
+Los ocho elementos seleccionados suman 22 PH en el backlog. Las 16 horas estimadas corresponden al subconjunto de tareas seleccionadas. Puntos y horas expresan magnitudes distintas; las aportaciones parciales conservan los criterios pendientes de sus elementos.
 
 Leyenda: HU = historia de usuario; ET = tarea técnica; GE = gestión; PH = puntos de historia; T = tarea de la iteración. La prioridad cien es la máxima.
 

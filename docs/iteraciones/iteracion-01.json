@@ -1,5 +1,5 @@
 {
-  "version": "1.4",
+  "version": "1.5",
   "fecha": "2026-11-25",
   "inicio": "2026-11-25",
   "fin": "2026-11-30",
@@ -190,13 +190,13 @@
     }
   ],
   "revision_documental": {
-    "version": "1.4",
+    "version": "1.5",
     "fecha_preparacion": "2026-11-30",
     "actividad": "Planificación #1",
     "fecha_plan_inicial": "2026-11-25",
     "fecha_cierre_prevista": "2026-11-30",
     "envio_al_aula_realizado": false,
-    "motivo": "Revisión final para entrega: fecha actual, solicitud de excepción y plan original conservado."
+    "motivo": "Presentación más concisa y navegación interna; objetivo, tareas, criterios, estimaciones y calendario originales conservados."
   },
   "ajuste_historico_25_11": "Se adelanta el cierre del 8 de diciembre al 30 de noviembre para respetar el plazo del aula. El inicio permanece en el 25 de noviembre, fecha real del arranque. Esta primera iteración tiene excepcionalmente seis días naturales; las siguientes recuperarán la duración ordinaria de siete a veintiún días. No existe autorización de prórroga.",
   "version_plan_inicial": "0.1",

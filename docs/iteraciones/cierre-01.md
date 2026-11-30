@@ -1,6 +1,6 @@
 # Informe 1 y planificación 2 de Nexo
 
-Versión documental 1.2 preparada el 30/11/2026. Cierre documental de la primera iteración, periodo 25–30/11/2026. Referencia técnica I01.1 verificada originalmente el 28/11.
+Versión documental 1.3 preparada el 30/11/2026. Cierre documental de la primera iteración, periodo 25–30/11/2026. Referencia técnica I01.1 verificada originalmente el 28/11.
 
 El incremento ejecuta Nexo desde una carpeta Windows x64, conserva los datos técnicos en SQLite y permite acceder y salir con Carlos como empleado y Ana como administradora.
 El plano, las reservas, los catálogos y los automatismos conservan sus criterios pendientes.
@@ -21,6 +21,21 @@ El plano, las reservas, los catálogos y los automatismos conservan sus criterio
 Avance general: 6 de 121 PH, 5,0 % redondeado; no se computan aportaciones parciales.
 Se conservan los diecinueve criterios originales y las veintiuna tareas, con las veintiuna tareas del subconjunto completadas al 29/11. Las dos tareas de informe y revisión con vídeo se completan en esta fecha; el corte técnico del 28/11 se conserva como histórico.
 [Matriz de criterios, tareas y actualización del cierre del 30/11](trazabilidad-01.md).
+
+## Lo previsto y lo conseguido
+
+La comparación se refiere al subconjunto previsto para esta iteración. Los elementos parciales conservan sus criterios originales pendientes.
+
+| Elemento y evidencia | Previsto | Resultado obtenido | Remanente |
+|---|---|---|---|
+| [GE01](https://github.com/users/CarlosCorCha/projects/1/views/3) | Repositorio y tablero | Fuentes versionadas y vista pública | Sin remanente |
+| [GE02](https://github.com/CarlosCorCha/nexo/blob/main/docs/entregas/cierre-20261130.md) | Gestionar la iteración | Plan, informe, retrospectiva y vídeo | Envío y gestión de próximas iteraciones |
+| [ET01](https://github.com/CarlosCorCha/nexo/blob/main/docs/iteraciones/trazabilidad-01.md#criterios-y-resultados) | Arquitectura y contratos | Diseño revisado del circuito | Sin remanente de diseño |
+| [ET02](https://github.com/CarlosCorCha/nexo/blob/main/docs/iteraciones/trazabilidad-01.md#criterios-y-resultados) | Base técnica SQLite | Migración inicial reproducible | Modelo completo y diccionario |
+| [ET05](https://github.com/CarlosCorCha/nexo/blob/main/docs/manual/verificacion-cierre-20261130.json) | Dos cuentas de demostración | Carlos y Ana, sin duplicados al reiniciar | Oficina y escenarios de reservas |
+| [HU01](https://github.com/CarlosCorCha/nexo/blob/main/docs/manual/verificacion-cierre-20261130.json) | Arranque y persistencia inicial | ZIP propio y datos conservados | Plano, reservas y prueba sin Internet |
+| [HU02](https://github.com/CarlosCorCha/nexo/blob/main/docs/iteraciones/trazabilidad-01.md#criterios-y-resultados) | Inicio y cierre de sesión | Ambos perfiles verificados | Sin remanente |
+| [HU03](https://github.com/CarlosCorCha/nexo/blob/main/docs/manual/verificacion-cierre-20261130.json) | Permisos del incremento | Administración rechazada a Carlos | Catálogos, solicitudes e informes |
 
 ## Evidencias de la versión
 
@@ -45,9 +60,15 @@ La revisión visual inicial no demostraba permisos ni reinicio; se completaron a
 El ZIP autocontenido y las dos cuentas ficticias facilitan evaluar el incremento.
 La siguiente iteración registrará desde el principio criterio, escenario, resultado y versión; los remanentes seguirán abiertos.
 
+## Mejoras para la segunda iteración
+
+Registraré cada validación con su criterio, escenario, resultado, versión y enlace a evidencia. Al cerrar, comprobaré que cada criterio declarado cubierto tenga evidencia enlazada y que los remanentes permanezcan abiertos.
+
+Revisaré los tres puntos de control y registraré los impedimentos o ajustes cuando aparezcan. Comprobaré que el seguimiento conserve la fecha y el resultado de cada revisión, o su reprogramación motivada.
+
 ## Próxima planificación
 
-La [segunda iteración](iteracion-02.md) se ejecutará del 1 al 10/12, antes del plazo del aula del 13/12.
+La [segunda iteración](iteracion-02.md) permanece planificada y se ejecutará del 1 al 10/12, antes del plazo del aula del 13/12.
 Incluye siete elementos originales, diecinueve tareas y catorce horas estimadas: modelo completo, datos de demostración y mantenimientos de organización y empleados, con validaciones, autorización y persistencia.
 Se programan dos de los cinco CRUD aprobados; no se amplía el alcance.
 El cierre permite la tercera iteración del 11 al 17/12 y mantiene el parón del 18/12 al 6/1.
@@ -64,6 +85,12 @@ El PDF conserva una selección de dos solicitudes técnicas reales; no constituy
 Vídeo aprobado por Carlos y publicado el 29/11/2026.
 Página pública y descarga verificadas sin iniciar sesión; el archivo coincide por SHA-256 con el aprobado.
 [Página de publicación y huella](https://github.com/CarlosCorCha/nexo/releases/tag/I01.1).
+
+## Revisión de la presentación del 30/11
+
+El Word y PDF de la planificación se revisan a 1.5 y este informe a 1.3; conservan seis y ocho páginas, respectivamente, e incorporan índices clicables.
+Los enlaces principales de evaluación se agrupan en el informe; los identificadores de la comparación enlazan a las evidencias.
+No cambia el estado del incremento ni se realizan nuevas funcionalidades.
 
 ## Presentación en el aula
 

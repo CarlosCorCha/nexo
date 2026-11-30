@@ -1,6 +1,6 @@
 # Iteración 2 · Modelo, datos y primeros catálogos
 
-Planificación 0.2 revisada el 30/11/2026. Periodo previsto: 1–10 de diciembre de 2026. Plazo del aula: 13/12/2026 a las 23:59 CET.
+Planificación 0.3 revisada el 30/11/2026. Periodo previsto: 1–10 de diciembre de 2026. Plazo del aula: 13/12/2026 a las 23:59 CET.
 Estado: planificada, pendiente de inicio. No se declaran tareas realizadas en el futuro.
 Vista de seguimiento: https://github.com/users/CarlosCorCha/projects/1/views/4
 
@@ -108,6 +108,46 @@ Prioridad: 91. Estimación original: 3 PH.
 
 Cierre previsto del mantenimiento de empleados.
 Las operaciones persisten, se rechazan duplicados y bajas con solicitudes activas, y se conserva el historial. Dar de alta un empleado no crea una cuenta de acceso.
+
+## Controles de avance previstos
+
+Los controles organizan las diecinueve tareas existentes; no añaden trabajo ni horas. Son revisiones previstas dentro del 1–10/12, no jornadas diarias ni resultados ejecutados. La validación acompaña al desarrollo; el último control confirma el conjunto.
+
+| Control | Fecha prevista | Bloque | Horas estimadas | Resultado a revisar |
+|---|---|---|---:|---|
+| C1 | 04/12/2026 | Modelo y datos | 6,5 | Modelo, diccionario, restricciones y datos de demostración revisados. |
+| C2 | 09/12/2026 | Catálogos y permisos | 5,5 | Organización y empleados con validaciones y permisos probados. |
+| C3 | 10/12/2026 | Validación y cierre | 2 | Persistencia y paquete revisados; informe, vídeo y planificación tercera preparados. |
+
+C = control de avance. Las fechas son previsiones de revisión; cada control está pendiente de ejecución.
+
+| Tarea existente | Control | Horas estimadas |
+|---|---|---:|
+| I02-GE02-T01 | C1 | 0,5 |
+| I02-ET02-T01 | C1 | 1,5 |
+| I02-ET02-T02 | C1 | 1,5 |
+| I02-ET02-T03 | C1 | 1 |
+| I02-ET05-T01 | C1 | 0,75 |
+| I02-ET05-T02 | C1 | 0,75 |
+| I02-ET05-T03 | C1 | 0,5 |
+| I02-HU03-T01 | C2 | 0,5 |
+| I02-HU03-T02 | C2 | 0,5 |
+| I02-HU03-T03 | C2 | 0,5 |
+| I02-HU04-T01 | C2 | 0,75 |
+| I02-HU04-T02 | C2 | 0,75 |
+| I02-HU04-T03 | C2 | 0,5 |
+| I02-HU05-T01 | C2 | 0,75 |
+| I02-HU05-T02 | C2 | 0,75 |
+| I02-HU05-T03 | C2 | 0,5 |
+| I02-HU01-T01 | C3 | 0,25 |
+| I02-HU01-T02 | C3 | 0,25 |
+| I02-GE02-T02 | C3 | 1,5 |
+
+Total: diecinueve tareas únicas y catorce horas estimadas. Cada tarea figura en un único control.
+
+Al revisar cada control registraré su fecha y resultado, los impedimentos y cualquier reprogramación motivada.
+
+Al cierre comprobaré que cada criterio declarado cubierto tenga un escenario, resultado, versión y enlace a evidencia, y que los remanentes sigan abiertos.
 
 ## Criterios de cierre
 

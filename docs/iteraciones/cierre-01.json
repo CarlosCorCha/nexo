@@ -1,5 +1,5 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "fecha_preparacion": "2026-11-30",
   "fecha_corte": "2026-11-30",
   "inicio": "2026-11-25",
@@ -138,6 +138,76 @@
       "resultado": "Se exige de nuevo autenticación mediante /Acceso/Entrar?ReturnUrl=%2FPerfil.",
       "fecha": "2026-11-30",
       "estado": "Correcto"
+    }
+  ],
+  "comparacion_previsto_obtenido": [
+    {
+      "id": "GE01",
+      "previsto": "Repositorio y tablero",
+      "obtenido": "Fuentes versionadas y vista pública",
+      "remanente": "Sin remanente",
+      "evidencia": "https://github.com/users/CarlosCorCha/projects/1/views/3"
+    },
+    {
+      "id": "GE02",
+      "previsto": "Gestionar la iteración",
+      "obtenido": "Plan, informe, retrospectiva y vídeo",
+      "remanente": "Envío y gestión de próximas iteraciones",
+      "evidencia": "https://github.com/CarlosCorCha/nexo/blob/main/docs/entregas/cierre-20261130.md"
+    },
+    {
+      "id": "ET01",
+      "previsto": "Arquitectura y contratos",
+      "obtenido": "Diseño revisado del circuito",
+      "remanente": "Sin remanente de diseño",
+      "evidencia": "https://github.com/CarlosCorCha/nexo/blob/main/docs/iteraciones/trazabilidad-01.md#criterios-y-resultados"
+    },
+    {
+      "id": "ET02",
+      "previsto": "Base técnica SQLite",
+      "obtenido": "Migración inicial reproducible",
+      "remanente": "Modelo completo y diccionario",
+      "evidencia": "https://github.com/CarlosCorCha/nexo/blob/main/docs/iteraciones/trazabilidad-01.md#criterios-y-resultados"
+    },
+    {
+      "id": "ET05",
+      "previsto": "Dos cuentas de demostración",
+      "obtenido": "Carlos y Ana, sin duplicados al reiniciar",
+      "remanente": "Oficina y escenarios de reservas",
+      "evidencia": "https://github.com/CarlosCorCha/nexo/blob/main/docs/manual/verificacion-cierre-20261130.json"
+    },
+    {
+      "id": "HU01",
+      "previsto": "Arranque y persistencia inicial",
+      "obtenido": "ZIP propio y datos conservados",
+      "remanente": "Plano, reservas y prueba sin Internet",
+      "evidencia": "https://github.com/CarlosCorCha/nexo/blob/main/docs/manual/verificacion-cierre-20261130.json"
+    },
+    {
+      "id": "HU02",
+      "previsto": "Inicio y cierre de sesión",
+      "obtenido": "Ambos perfiles verificados",
+      "remanente": "Sin remanente",
+      "evidencia": "https://github.com/CarlosCorCha/nexo/blob/main/docs/iteraciones/trazabilidad-01.md#criterios-y-resultados"
+    },
+    {
+      "id": "HU03",
+      "previsto": "Permisos del incremento",
+      "obtenido": "Administración rechazada a Carlos",
+      "remanente": "Catálogos, solicitudes e informes",
+      "evidencia": "https://github.com/CarlosCorCha/nexo/blob/main/docs/manual/verificacion-cierre-20261130.json"
+    }
+  ],
+  "mejoras_siguiente_iteracion": [
+    {
+      "accion": "Registraré cada validación con su criterio, escenario, resultado, versión y enlace a evidencia.",
+      "verificacion": "Al cerrar, comprobaré que cada criterio declarado cubierto tenga evidencia enlazada y que los remanentes permanezcan abiertos.",
+      "control": "10/12/2026"
+    },
+    {
+      "accion": "Revisaré los tres puntos de control y registraré los impedimentos o ajustes cuando aparezcan.",
+      "verificacion": "Comprobaré que el seguimiento conserve la fecha y el resultado de cada revisión, o su reprogramación motivada.",
+      "control": "4, 9 y 10/12/2026"
     }
   ]
 }
