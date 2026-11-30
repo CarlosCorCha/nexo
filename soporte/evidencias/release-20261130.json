@@ -1,0 +1,37 @@
+{
+  "fecha": "2026-11-30",
+  "commit": "4be06bb400ce54d16bfb13c7661f0b73197f1a2d",
+  "release": "https://github.com/CarlosCorCha/nexo/releases/tag/I01.1",
+  "tag": "I01.1",
+  "commit_tecnico": "d3cd4f3576354fd0f5496f30299214242a5e278e",
+  "assets": [
+    {
+      "name": "Nexo-I01-informe-1-actualizado.mp4",
+      "sha256": "05ab259e905f5b7f4bb9ab5cce5560c28a6575cfafc4b3a3a521695380d42a74",
+      "bytes": 13095330,
+      "url": "https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1-actualizado.mp4",
+      "state": "uploaded"
+    },
+    {
+      "name": "Nexo-I01.1-win-x64.zip",
+      "sha256": "e6a88a3ac21e983d9225499f15a8c799d5deef2024481f85f6cefe89e5f3ccbc",
+      "bytes": 53430371,
+      "url": "https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01.1-win-x64.zip",
+      "state": "uploaded"
+    },
+    {
+      "name": "Nexo-informe-1-planificacion-2.pdf",
+      "sha256": "c1e424ca010bce0e9db56e2e37e61dd09fada1de225b898df72f78cc71f712bb",
+      "bytes": 445977,
+      "url": "https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-informe-1-planificacion-2.pdf",
+      "state": "uploaded"
+    },
+    {
+      "name": "Nexo-planificacion-1.pdf",
+      "sha256": "943bc63a46c365c0645e7b710f748fa9d65bb2d05cda4c1027c899247dbe345f",
+      "bytes": 316402,
+      "url": "https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-planificacion-1.pdf",
+      "state": "uploaded"
+    }
+  ]
+}

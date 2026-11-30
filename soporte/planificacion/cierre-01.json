@@ -93,7 +93,7 @@
   "fecha_evidencia_tecnica": "2026-11-28",
   "declaracion_ia": "He utilizado Codex para generar y revisar propuestas de código, interfaz, pruebas y documentación, y para ejecutar comprobaciones automatizadas. He fijado el alcance y las prioridades y he realizado un recorrido de uso con los dos perfiles de demostración. Distingo las verificaciones automatizadas de mi comprobación de uso y asumo la responsabilidad del contenido entregado.",
   "comprobacion_paquete_29": "artifacts/prueba-paquete-70c91c590a1f452389c36ecb9d6e3344/resultado.json",
-  "video_duracion_segundos": 222.52,
+  "video_duracion_segundos": 220.88,
   "nota_duracion": "La primera iteración comprende del 25 al 30/11/2026, seis días naturales. Esta duración es inferior al intervalo de siete a veintiún días recogido en GE02 del backlog aprobado. Se solicita su aceptación excepcional para ajustar el arranque al plazo del aula; a la fecha de corte no consta autorización expresa. Se conservan las fechas reales. La segunda iteración se mantiene del 1 al 10/12.",
   "revision_previa_cierre": {
     "fecha_real": "2026-11-29",
@@ -231,5 +231,6 @@
   "reestimacion_siguiente_iteracion": {
     "ruta": "reestimacion-02.json",
     "sha256": "e7d50f5ecc7b46a7916c7c96640eeb7b98411cbf06fcd64a1478498f8c1371d9"
-  }
+  },
+  "video_duracion_actualizada": "Duración de la edición final del 30/11, comprobada con ffprobe; se conserva el historial de la edición anterior."
 }
