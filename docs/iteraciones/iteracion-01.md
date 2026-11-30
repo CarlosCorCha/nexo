@@ -163,10 +163,11 @@ El informe de la primera iteración y la planificación de la segunda se present
 Esta planificación contiene el trabajo previsto. El estado de ejecución se conserva en el tablero y en los registros fechados; no se presenta como parte del informe de cierre.
 
 [Vista de la primera iteración](https://github.com/users/CarlosCorCha/projects/1/views/3)
-[Código del incremento de referencia](https://github.com/CarlosCorCha/nexo/tree/d3cd4f3576354fd0f5496f30299214242a5e278e)
+[Código del incremento de referencia](https://github.com/CarlosCorCha/nexo/tree/main/src/Nexo.Web)
 
 Referencia académica: Sobre la planificación y cierre de las iteraciones, disponible en Materiales de la práctica.
 
 ## Uso de herramientas
 
 He utilizado Codex como apoyo para estructurar y revisar esta planificación y su documentación. He dirigido la selección y las prioridades; las horas indicadas siguen siendo estimaciones del trabajo previsto.
+

@@ -324,7 +324,7 @@
   "capacidad_personal_confirmada_horas": null,
   "reestimacion": {
     "ruta": "reestimacion-02.json",
-    "sha256": "5797ec711e1b80ecb1a65332a074acc9ca567fc0c83e0f4555db272edae97631"
+    "sha256": "efbaa9ea48e26ee07ef7d825dd4ed3dcd2f39a75d34cbae6efc1f4bd5eb6eca7"
   },
   "revision_calendario_historica": "Se adelanta el cierre previsto del 13 al 10 de diciembre para disponer de una tercera iteración de siete días, del 11 al 17, y respetar el parón del 18/12 al 6/1. No cambia la selección, las tareas ni las catorce horas estimadas."
 }

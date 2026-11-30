@@ -63,7 +63,7 @@
     "Tres riesgos y nueve casos de aceptación",
     "Índice público vigente y reproducción del ZIP",
     "Reestimación ascendente de 14 a 32 h y caso A09 de baja de organización",
-    "Manual vigente separado del histórico; enlaces históricos fijados a commits.",
+    "Manual vigente separado del histórico; enlaces dirigidos a los registros vigentes.",
     "Diez incidencias consolidadas con criterios intactos e historial exacto archivado.",
     "Generador con entradas explícitas, procedencia de fuentes y verificación de huellas.",
     "Una fuente canónica de reestimación, referenciada por ruta y SHA-256."
@@ -75,8 +75,8 @@
       "documento": "CARLOS DANIEL CORDERO CHAPARRO - PLANIFICACIÓN 1 DE NEXO",
       "version": "1.9",
       "paginas": 7,
-      "sha256_word": "7545c7e450b2384beeb2ade4f4a7c8a85328a2a3c78b35b0086395323bd48ab3",
-      "sha256_pdf": "b7d2557169c15f09434d9908a0f0e47a145e6b6100f459b6e2c9ff3057b04877",
+      "sha256_word": "30c7b30fe2c1c456e78512c3956b64c0da061b52bf3bae836145ab3c1530fb28",
+      "sha256_pdf": "8f3661b791c211c7c314e4ae03feede541dda92372d60ed5683789c91ccc6eed",
       "destinos_indice": [
         3,
         3,
@@ -95,8 +95,8 @@
       "documento": "CARLOS DANIEL CORDERO CHAPARRO - INFORME 1 Y PLANIFICACIÓN 2 DE NEXO",
       "version": "1.7",
       "paginas": 11,
-      "sha256_word": "5975c00a0ae637c139591704cd8136c85d4b7e488543c563ba6cab4fd4be6612",
-      "sha256_pdf": "5461f9892da7f55193316bc792b7b57394737a2e7476edf3fadff365050ceb40",
+      "sha256_word": "b6ac48384ed63d07bbc87b90400c666c738de099bc69c62a39922fdc7f27b328",
+      "sha256_pdf": "0e9f91771a463d882f29a857406e1bfaeb021acee12d91f24efd47177964ea24",
       "destinos_indice": [
         3,
         3,
@@ -125,7 +125,7 @@
   "indices_y_plantilla_verificados": true,
   "reestimacion": {
     "ruta": "../iteraciones/reestimacion-02.json",
-    "sha256": "5797ec711e1b80ecb1a65332a074acc9ca567fc0c83e0f4555db272edae97631"
+    "sha256": "efbaa9ea48e26ee07ef7d825dd4ed3dcd2f39a75d34cbae6efc1f4bd5eb6eca7"
   },
   "casos_aceptacion_previstos": 9,
   "verificacion_automatizacion": "docs/manual/verificacion-contrato-20261130.json",

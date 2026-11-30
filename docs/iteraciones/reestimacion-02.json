@@ -15,7 +15,6 @@
   ],
   "fecha_horas_reales_confirmadas": "2026-11-29",
   "horas_reales_confirmadas": 12,
-  "fuente_linea_base": "https://github.com/CarlosCorCha/nexo/blob/e65077594574f342d3448b84449efa07111b1837/docs/iteraciones/iteracion-02.json",
   "tareas": [
     {
       "id": "I02-GE02-T01",
@@ -175,5 +174,7 @@
       "horas_revisadas": 6,
       "fundamento": "2 h para pantallas; 2 h para obligatorios, duplicados y relaciones; 2 h para historial, concurrencia, persistencia y separación de cuenta."
     }
-  ]
+  ],
+  "fuente_comparacion_linea_base": "https://github.com/CarlosCorCha/nexo/blob/main/docs/iteraciones/reestimacion-02.md#comparación-por-tarea",
+  "commit_linea_base": "e65077594574f342d3448b84449efa07111b1837"
 }

@@ -52,4 +52,5 @@ No se añade una reserva de horas independiente; las tareas de validación y cie
 
 A09 concreta el criterio existente de HU04: servidor rechaza la baja con relaciones activas, conserva estado e integridad y permite baja lógica sin dependencias en un escenario aislado. No añade un mantenimiento nuevo ni acredita una prueba ejecutada.
 
-[Línea base versionada anterior](https://github.com/CarlosCorCha/nexo/blob/e65077594574f342d3448b84449efa07111b1837/docs/iteraciones/iteracion-02.json).
+[Comparación de la línea base con la estimación vigente](https://github.com/CarlosCorCha/nexo/blob/main/docs/iteraciones/reestimacion-02.md#comparación-por-tarea).
+
