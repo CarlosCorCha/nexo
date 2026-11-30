@@ -1,5 +1,5 @@
 {
-  "version": "1.7",
+  "version": "1.8",
   "fecha": "2026-11-25",
   "inicio": "2026-11-25",
   "fin": "2026-11-30",
@@ -190,7 +190,7 @@
     }
   ],
   "revision_documental": {
-    "version": "1.7",
+    "version": "1.8",
     "fecha_preparacion": "2026-11-30",
     "actividad": "Planificación #1",
     "fecha_plan_inicial": "2026-11-25",

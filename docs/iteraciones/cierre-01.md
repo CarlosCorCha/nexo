@@ -1,6 +1,6 @@
 # Informe 1 y planificación 2 de Nexo
 
-Versión documental 1.5, 30/11/2026. Primera iteración: 25–30/11. Referencia técnica I01.1 del 28/11.
+Versión documental 1.6, 30/11/2026. Primera iteración: 25–30/11. Referencia técnica I01.1 del 28/11.
 
 El incremento arranca en Windows x64, conserva los datos técnicos en SQLite y permite iniciar y cerrar sesión con Empleado y Administrador. Plano, reservas, catálogos y automatismos mantienen sus criterios pendientes.
 
@@ -90,3 +90,9 @@ Informe y planificación siguiente se presentan en un único PDF; la Planificaci
 
 [Estado documental anterior a esta corrección](https://github.com/CarlosCorCha/nexo/blob/fe2f4f53db88a471c980a72f4e43df62fbb6dcf2/docs/iteraciones/cierre-01.md).
 Los registros técnicos del 27, 28, 29 y 30/11 mantienen sus fechas; el manifiesto del 28/11 conserva su estado histórico sobre vídeo y declaración de herramientas.
+
+
+## Control documental y de evidencias
+
+El manual y las incidencias se consolidan; el histórico queda enlazado por commit. Las nuevas evidencias exigen versión y huellas coincidentes. La reestimación tiene una fuente canónica. Se mantiene la declaración de IA y la revisión crítica de sus resultados.
+[Protocolo de verificación](../verificacion.md) · [Histórico](../historico/revisiones-25-30-noviembre.md).

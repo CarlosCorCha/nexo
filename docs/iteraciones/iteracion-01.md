@@ -1,6 +1,6 @@
 # Planificación 1 de Nexo
 
-Versión documental 1.7 preparada para presentación el 30/11/2026. Plan inicial elaborado el 25/11/2026.
+Versión documental 1.8 preparada para presentación el 30/11/2026. Plan inicial elaborado el 25/11/2026.
 Periodo de trabajo: 25–30 de noviembre de 2026.
 
 Esta entrega formaliza la planificación elaborada el 25/11/2026 para la primera iteración de Nexo. Conservo su objetivo, selección de elementos y estimaciones. El periodo comprende del 25 al 30/11; los resultados y la planificación siguiente se presentan en la actividad de cierre correspondiente.

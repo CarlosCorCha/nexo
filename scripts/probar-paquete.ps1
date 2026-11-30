@@ -1,6 +1,15 @@
 param([string]$Package = (Join-Path $PSScriptRoot '..\artifacts\Nexo-iteracion-01-win-x64.zip'))
 $ErrorActionPreference = 'Stop'
 $repo = Split-Path $PSScriptRoot -Parent
+. (Join-Path $PSScriptRoot 'evidencias.ps1')
+$proof = $null
+if (Test-Path -LiteralPath "$Package.evidencia.json") {
+    $proof = Get-Content -LiteralPath "$Package.evidencia.json" -Raw | ConvertFrom-Json
+    if ($proof.esquema -ne 1) { throw 'Contrato de paquete desconocido.' }
+    Assert-NexoHash $Package $proof.paquete_sha256
+    Assert-NexoIdentity $proof.fuentes (Get-NexoIdentity $repo)
+}
+$packageHash = (Get-FileHash -LiteralPath $Package -Algorithm SHA256).Hash.ToLowerInvariant()
 $run = Join-Path $repo ('artifacts\prueba-paquete-' + [Guid]::NewGuid().ToString('N'))
 New-Item -ItemType Directory -Path $run | Out-Null
 Expand-Archive -LiteralPath $Package -DestinationPath $run
@@ -76,7 +85,9 @@ try {
 } finally {
     foreach ($process in $processes) { if (-not $process.HasExited) { Stop-Process -Id $process.Id; $process.WaitForExit() } }
     $client.Dispose(); $handler.Dispose()
-    [pscustomobject]@{ fechaUtc = [DateTimeOffset]::UtcNow.ToString('o'); paquete = (Resolve-Path -LiteralPath $Package).Path; comprobaciones = $results } | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath (Join-Path $run 'resultado.json') -Encoding utf8
+    Assert-NexoHash $Package $packageHash
+    if ($proof) { Assert-NexoIdentity $proof.fuentes (Get-NexoIdentity $repo) }
+    [pscustomobject]@{ esquema=1; vinculada=($null -ne $proof); fuentes=$proof.fuentes; paquete_sha256=$packageHash; fechaUtc = [DateTimeOffset]::UtcNow.ToString('o'); paquete = (Resolve-Path -LiteralPath $Package).Path; comprobaciones = $results } | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath (Join-Path $run 'resultado.json') -Encoding utf8
     $results | Format-Table
     Write-Output "Evidencia conservada en $run"
 }

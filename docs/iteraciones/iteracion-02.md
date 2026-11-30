@@ -1,6 +1,6 @@
 # Iteración 2 · Modelo, datos y primeros catálogos
 
-Planificación 0.5 revisada el 30/11/2026. Periodo: 1–10/12/2026. Plazo del aula: 13/12/2026, 23:59 CET.
+Planificación 0.6 revisada el 30/11/2026. Periodo: 1–10/12/2026. Plazo del aula: 13/12/2026, 23:59 CET.
 Estado: planificada; pendiente de inicio.
 
 Completar el modelo de dominio y los escenarios de demostración, e incorporar los mantenimientos de organización y empleados con persistencia, validaciones y autorización en servidor.
@@ -178,3 +178,4 @@ Informe, vídeo accesible de hasta cinco minutos y planificación tercera se pre
 [Vista de la segunda iteración](https://github.com/users/CarlosCorCha/projects/1/views/4).
 
 [Calendario vigente](../entregas/cierre-20261130.md#calendario-vigente).
+

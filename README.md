@@ -7,8 +7,8 @@ Se implementan arranque local, persistencia técnica y acceso con Empleado y Adm
 Plano, reservas, catálogos y automatismos mantienen sus criterios pendientes.
 
 - [Índice de entrega, paquete y resultados vigentes](docs/entregas/final-20261130.md).
-- [Planificación 1 · versión 1.7](docs/iteraciones/iteracion-01.md).
-- [Informe 1 y Planificación 2 · versión 1.5](docs/iteraciones/cierre-01.md).
+- [Planificación 1 · versión 1.8](docs/iteraciones/iteracion-01.md).
+- [Informe 1 y Planificación 2 · versión 1.6](docs/iteraciones/cierre-01.md).
 - [Matriz de criterios y remanentes](docs/iteraciones/trazabilidad-01.md).
 - [Primera iteración](https://github.com/users/CarlosCorCha/projects/1/views/3) · [Segunda iteración](https://github.com/users/CarlosCorCha/projects/1/views/4).
 - [Vídeo aprobado del 29/11 · 3 min 43 s](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4).
@@ -48,7 +48,7 @@ dotnet run --project src/Nexo.Web --no-launch-profile
 ```
 
 ```powershell
-./scripts/validar.ps1
+./scripts/validar.ps1 -Resultados ./artifacts/pruebas-nuevas
 dotnet tool restore
 dotnet ef migrations list --project src/Nexo.Web
 ./scripts/publicar.ps1
@@ -95,3 +95,6 @@ El [registro público de la repetición del ZIP](docs/manual/verificacion-202611
 La declaración breve de uso de herramientas está incorporada al informe. El envío al aula sigue pendiente.
 Las notas y resultados del 27 y 28/11 se conservan como registros históricos.
 
+
+
+Para vincular nuevas pruebas y paquetes a una misma versión, seguir el [protocolo de evidencias](docs/verificacion.md). El manual vigente y el histórico fechado están separados; la declaración de uso de IA se conserva en el informe.

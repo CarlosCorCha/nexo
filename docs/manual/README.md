@@ -1,17 +1,11 @@
-# Manual de implementación · Primer incremento
+# Manual del primer incremento de Nexo
 
-## Estado vigente al 30/11/2026
+Referencia vigente al 30/11/2026: I01.1, consolidado el 28/11.
+El incremento permite arranque local, persistencia técnica, acceso con ambos perfiles y autorización de Administración.
+Los catálogos, el plano y las reservas mantienen sus criterios pendientes.
+El vídeo aprobado el 29/11 está publicado; el envío al campus continúa pendiente.
 
-El informe de la primera iteración tiene corte del 30/11 y conserva I01.1 como versión técnica. El vídeo del 29/11 está publicado y la declaración breve de herramientas está incorporada.
-El cierre documental y sus doce comprobaciones finales están registrados; el envío al aula sigue pendiente.
-Los apartados que siguen conservan los registros históricos de las revisiones del 25 al 29/11.
-[Resultados de cierre](verificacion-cierre-20261130.json) · [Cronología de la entrega](../entregas/cierre-20261130.md).
-
-
-Nexo · Oficinas híbridas.
-Referencia técnica consolidada el 28 de noviembre de 2026: incremento I01.1.
-Los apartados históricos conservan expresamente sus fechas y paquetes originales.
-Este manual se ampliará a medida que se implemente el backlog.
+[Índice de entrega](../entregas/final-20261130.md) · [Informe vigente](../iteraciones/cierre-01.md) · [Histórico fechado](../historico/revisiones-25-30-noviembre.md).
 
 ## Creación de la aplicación y de SQLite paso a paso
 
@@ -130,17 +124,10 @@ La revisión móvil no sustituye a los futuros criterios de accesibilidad del pl
 
 ## 8. Reproducir las verificaciones
 
-Desde una copia de las fuentes con el SDK .NET 10:
-
-```powershell
-./scripts/validar.ps1
-./scripts/publicar.ps1
-./scripts/probar-paquete.ps1
-./scripts/generar-informe.ps1
-```
-
-La publicación rechaza sobreescribir una carpeta existente; para otro paquete se usa, por ejemplo, `./scripts/publicar.ps1 -Version iteracion-01-r2`.
-La prueba del paquete extrae una copia aislada, conserva los logs y termina únicamente los procesos que ella misma ha creado.
+Las comprobaciones históricas de I01.1 se conservan con sus fechas originales.
+Para nuevas ejecuciones, el [protocolo de evidencias](../verificacion.md) exige rutas explícitas, identidad de fuentes, commit y huellas SHA-256.
+Las pruebas de integración y del paquete deben proceder de la misma versión; una entrada ausente, alterada o incompatible impide generar el informe.
+El script no sobrescribe resultados anteriores ni acredita una aceptación humana.
 
 | Verificación ejecutada | Resultado |
 |---|---|
@@ -157,78 +144,9 @@ Las primeras pruebas detectaron un problema en la limpieza de las conexiones SQL
 No se ha desconectado la red del equipo: se ha verificado que las referencias y los recursos de las páginas actuales son locales.
 La prueba sin Internet del circuito completo, incluido el plano, queda pendiente.
 
-## Seguimiento y acceso del evaluador
+## Seguimiento y uso de herramientas
 
-Se ha abierto la vista de la iteración y este manual en un navegador sin sesión de GitHub.
-Ambos son accesibles para consulta pública.
-El tablero conserva ocho elementos seleccionados: tres En revisión y cinco En curso; ninguno figura como Hecho.
-El repositorio mantiene las cuarenta incidencias originales y añade una PR de implementación, sin ampliar el backlog.
-
-![Vista pública del avance tras la implementación](capturas/08-tablero-publico.jpg)
-
-## Revisión complementaria del 27 de noviembre
-
-Carlos aportó una grabación de su recorrido con ambas cuentas, sin incidencias visibles.
-Se completó la revisión autorizada con la URL directa de Administración como Carlos y con un reinicio del ejecutable publicado.
-La URL termina en acceso denegado 403; los registros, identificadores, roles, relaciones, migración, claves y último acceso permanecen tras reiniciar.
-La sesión sobrevive al reinicio; después de salir, una petición a Perfil exige autenticación.
-El DLL, el ejecutable, el CSS y la configuración coinciden con el ZIP validado; no se ha modificado código funcional.
-
-Los [resultados nuevos](verificacion-20261127.json) se distinguen de las diecisiete pruebas de integración y doce comprobaciones del paquete del 25/11.
-Las cuatro capturas nuevas y el vídeo base se conservan localmente; su publicación está pendiente de autorización.
-No se ha publicado la grabación original de Carlos ni su audio.
-
-## Preparación del primer cierre con corte del 27 de noviembre
-
-Repositorio y seguimiento, arquitectura y contratos, e inicio y cierre de sesión tienen sus criterios cubiertos.
-Los otros cinco elementos seleccionados siguen abiertos por sus remanentes o por las formalidades del cierre.
-El [informe preparado](../iteraciones/cierre-01.md) tiene fecha de corte 27/11 y mantiene la entrega del 30/11.
-La [segunda iteración](../iteraciones/iteracion-02.md) se planifica del 1 al 13 de diciembre, sin declararla iniciada.
-
-- [x] Recorrido de Carlos con ambas cuentas, perfil y salida.
-- [x] Verificación del acceso directo rechazado y de la persistencia tras reiniciar.
-- [ ] Revisión del PDF combinado y del vídeo base antes de entregar.
-- [x] Dedicación personal confirmada por Carlos: 2 horas de planificación y 1 hora de pruebas.
-- [ ] Publicación autorizada de las evidencias y comprobación del enlace del vídeo.
-- [ ] Completar los apartados finales de la entrega y enviarla al campus.
-
-Solo se registra la dedicación confirmada por Carlos y no se declara una entrega realizada.
-Las historias parciales conservan sus criterios pendientes.
-
-## Primera revisión local de interfaz del 28 de noviembre
-
-Se ha preparado una vista previa independiente con una navegación que identifica la página actual, instrucciones de acceso más claras y nuevas tarjetas de perfil y administración.
-Se conserva la identidad visual de Nexo y las funciones futuras se distinguen de las disponibles.
-La aplicación evita presentar sus fases de desarrollo como instrucciones para la persona que la utiliza.
-La explicación técnica permanece en este manual.
-
-La compilación Release terminó sin errores ni advertencias y las diecisiete pruebas de integración existentes fueron correctas.
-Se recorrieron el acceso incorrecto, las dos cuentas, el perfil, el rechazo de Administración para Carlos, la consulta permitida para Ana y la salida.
-Las mediciones del navegador a 390 píxeles no mostraron desbordamiento horizontal de la página.
-La tabla tiene desplazamiento propio y admite teclado; el foco del formulario es visible.
-
-La captura de acceso sí se obtuvo y revisó.
-La revisión visual de inicio, perfil, administración y móvil sigue pendiente: el navegador permite navegar y consultar el DOM, pero agota el tiempo al devolver sus capturas.
-Una comprobación del DOM no se presenta como revisión visual de esas pantallas.
-Los [resultados de esta revisión](interfaz-20261128.json) conservan esa distinción.
-
-El paquete anterior, su vídeo y el informe mantienen la versión que ya fue validada.
-Esta vista previa utiliza su propia carpeta de datos y se prepara para recibir feedback antes de incorporarla a esos entregables.
-No se han publicado las nuevas capturas ni el vídeo base.
-
-## Resolución de la revisión y versión de referencia
-
-La revisión posterior de I01.1 del 28/11 resuelve el pendiente de capturas de la primera sesión.
-Se revisaron visualmente acceso, inicio, perfil, administración y móvil en el navegador, sobre el ejecutable publicado y con datos ficticios separados.
-El manifiesto vigente identifica sus capturas por nombre y SHA-256; los medios permanecen locales.
-En el corte del 28/11, el informe identificaba el mismo ZIP I01.1 que las pruebas de esa fecha.
-El vídeo definitivo y la declaración de herramientas seguían pendientes en ese corte; su resolución del 29/11 y el cierre del 30/11 se identifican por separado.
-Los apartados anteriores se conservan como registros fechados de las revisiones previas.
-
-## Preparación de la entrega del 29 de noviembre
-
-Los registros anteriores conservan los cortes del 27 y 28 de noviembre.
-El [informe revisado](../iteraciones/cierre-01.md) actualiza la dedicación personal acumulada a doce horas confirmadas por Carlos, manteniendo las dieciséis horas estimadas de la planificación.
-La [segunda planificación](../iteraciones/iteracion-02.md) fija el periodo vigente del 1 al 10 de diciembre; el plazo del aula es el 13/12.
-El mismo ZIP I01.1 supera una repetición de sus doce comprobaciones el 29/11.
-La declaración breve de uso de herramientas está incorporada al informe. El vídeo definitivo está aprobado por Carlos y publicado: [MP4 de 3 min 43 s](https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4). El acceso público y la huella de la descarga están comprobados; el envío al aula sigue pendiente.
+GE01, ET01 y HU02 están terminados; los otros cinco elementos seleccionados conservan remanentes.
+Las 21 tareas del subconjunto están completadas; no equivalen a completar el producto.
+La declaración de uso de IA y dos solicitudes técnicas reales seleccionadas permanecen en el [informe](../iteraciones/cierre-01.md#uso-de-herramientas).
+Las limitaciones de las revisiones anteriores se conservan en sus versiones fechadas, sin presentarlas como instrucciones de uso actuales.

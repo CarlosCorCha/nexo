@@ -1,0 +1,207 @@
+{
+  "fecha": "2026-11-30",
+  "naturaleza": "Validación nueva de automatización; no reemplaza el paquete histórico I01.1 ni refecha sus evidencias. Los casos negativos son fixtures sintéticos de regresión.",
+  "fuentes": {
+    "commit": "d3cd4f3576354fd0f5496f30299214242a5e278e",
+    "fuentes_sha256": "3eefd8041e70c20ee46dc7d6074c770993ef757b38b117e9e4fc18ed814808d7",
+    "archivos": 44
+  },
+  "compilacion": {
+    "errores": 0,
+    "advertencias": 0
+  },
+  "integracion": [
+    {
+      "prueba": "Nexo.Web.Tests.AccessTests.Valid_account_gets_its_profile(user: \"ana\", password: \"Nexo.Ana2026!\", role: \"Administrador\")",
+      "resultado": "Passed",
+      "duracion": "00:00:00.3120884"
+    },
+    {
+      "prueba": "Nexo.Web.Tests.AccessTests.Employee_direct_admin_url_is_denied_without_restricted_data",
+      "resultado": "Passed",
+      "duracion": "00:00:00.3277773"
+    },
+    {
+      "prueba": "Nexo.Web.Tests.AccessTests.Login_and_logout_require_antiforgery_and_get_does_not_log_out",
+      "resultado": "Passed",
+      "duracion": "00:00:02.8020741"
+    },
+    {
+      "prueba": "Nexo.Web.Tests.AccessTests.Anonymous_requires_login(path: \"/Perfil\")",
+      "resultado": "Passed",
+      "duracion": "00:00:00.2272474"
+    },
+    {
+      "prueba": "Nexo.Web.Tests.AccessTests.Valid_account_gets_its_profile(user: \"carlos\", password: \"Nexo.Carlos2026!\", role: \"Empleado\")",
+      "resultado": "Passed",
+      "duracion": "00:00:00.3181857"
+    },
+    {
+      "prueba": "Nexo.Web.Tests.AccessTests.Anonymous_requires_login(path: \"/\")",
+      "resultado": "Passed",
+      "duracion": "00:00:00.2006421"
+    },
+    {
+      "prueba": "Nexo.Web.Tests.AccessTests.Return_destination_must_be_local(destination: \"https://example.org/\", expected: \"/\")",
+      "resultado": "Passed",
+      "duracion": "00:00:00.3237479"
+    },
+    {
+      "prueba": "Nexo.Web.Tests.AccessTests.Return_destination_must_be_local(destination: \"/Perfil\", expected: \"/Perfil\")",
+      "resultado": "Passed",
+      "duracion": "00:00:00.3135548"
+    },
+    {
+      "prueba": "Nexo.Web.Tests.AccessTests.Administrator_can_read_preloaded_accounts",
+      "resultado": "Passed",
+      "duracion": "00:00:00.3254232"
+    },
+    {
+      "prueba": "Nexo.Web.Tests.AccessTests.Anonymous_requires_login(path: \"/Administracion\")",
+      "resultado": "Passed",
+      "duracion": "00:00:00.2102382"
+    },
+    {
+      "prueba": "Nexo.Web.Tests.AccessTests.Profile_ignores_another_account_identifier",
+      "resultado": "Passed",
+      "duracion": "00:00:00.3110897"
+    },
+    {
+      "prueba": "Nexo.Web.Tests.AccessTests.Restart_preserves_identity_access_time_and_does_not_reset_password_or_duplicate_seed",
+      "resultado": "Passed",
+      "duracion": "00:00:00.7234850"
+    },
+    {
+      "prueba": "Nexo.Web.Tests.AccessTests.Login_resources_are_local_and_security_headers_present",
+      "resultado": "Passed",
+      "duracion": "00:00:00.2499952"
+    },
+    {
+      "prueba": "Nexo.Web.Tests.AccessTests.Return_destination_must_be_local(destination: \"//example.org/\", expected: \"/\")",
+      "resultado": "Passed",
+      "duracion": "00:00:00.3567443"
+    },
+    {
+      "prueba": "Nexo.Web.Tests.AccessTests.Unknown_and_wrong_password_show_same_error_without_session",
+      "resultado": "Passed",
+      "duracion": "00:00:00.3036321"
+    },
+    {
+      "prueba": "Nexo.Web.Tests.AccessTests.Five_wrong_passwords_temporarily_lock_account",
+      "resultado": "Passed",
+      "duracion": "00:00:00.5447904"
+    },
+    {
+      "prueba": "Nexo.Web.Tests.AccessTests.Valid_account_gets_its_profile(user: \"carlos@nexo.local\", password: \"Nexo.Carlos2026!\", role: \"Empleado\")",
+      "resultado": "Passed",
+      "duracion": "00:00:00.3100778"
+    }
+  ],
+  "comprobaciones_paquete_reconstruido": [
+    {
+      "comprobacion": "El ZIP extraído arranca con su propio runtime y crea SQLite",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Solo escucha en 127.0.0.1",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Una página protegida exige autenticación",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Acceso de Carlos en el ejecutable publicado",
+      "correcta": true
+    },
+    {
+      "comprobacion": "El perfil propio se consulta tras acceder",
+      "correcta": true
+    },
+    {
+      "comprobacion": "El ejecutable rechaza administración para el empleado",
+      "correcta": true
+    },
+    {
+      "comprobacion": "CSS y marca se sirven desde la carpeta publicada",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Una segunda instancia sobre los mismos datos falla de forma controlada",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Puerto ocupado: error comprensible sin cerrar el proceso existente",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Una ubicación de datos no válida presenta un error de arranque",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Reinicio: se conservan la sesión y la información del perfil",
+      "correcta": true
+    },
+    {
+      "comprobacion": "El último acceso guardado permanece sin un nuevo login",
+      "correcta": true
+    }
+  ],
+  "paquete_reconstruido_sha256": "708da8b833560e6d3cbdad6a810ff5770149b305c106c4bfbc4be90601c7e03f",
+  "contrato": [
+    {
+      "caso": "Entradas reales compatibles",
+      "correcto": true
+    },
+    {
+      "caso": "Identidad incompatible: commit",
+      "correcto": true
+    },
+    {
+      "caso": "Identidad incompatible: fuentes_sha256",
+      "correcto": true
+    },
+    {
+      "caso": "TRX alterado",
+      "correcto": true
+    },
+    {
+      "caso": "Contrato ausente",
+      "correcto": true
+    },
+    {
+      "caso": "Paquete histórico sin vínculo nuevo",
+      "correcto": true
+    },
+    {
+      "caso": "ZIP alterado",
+      "correcto": true
+    },
+    {
+      "caso": "Comprobación de paquete incompleta",
+      "correcto": true
+    },
+    {
+      "caso": "Comprobación de paquete fallida",
+      "correcto": true
+    },
+    {
+      "caso": "Prueba Failed",
+      "correcto": true
+    },
+    {
+      "caso": "Prueba NotExecuted",
+      "correcto": true
+    },
+    {
+      "caso": "Salida existente",
+      "correcto": true
+    }
+  ],
+  "archivos_originales": {
+    "trx_sha256": "7a645e1e63978db7a06fecd4dde5eb24485e4463551247373ca60a6b62c8cfd3",
+    "resultado_paquete_sha256": "d756a82302fbc198f20c3706de68fd642a804578f75c2554bba4132c1c2b8217",
+    "resultado_contrato_sha256": "5e4413cf050ef4e7cfae5be85989b2c219a2f60c3d2ff5d4c9b02a7406337c1d"
+  },
+  "paquete_entrega_historico_sha256": "e6a88a3ac21e983d9225499f15a8c799d5deef2024481f85f6cefe89e5f3ccbc"
+}
