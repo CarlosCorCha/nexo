@@ -215,7 +215,7 @@
       "estado": "Previsto; pendiente de ejecución"
     }
   ],
-  "nota_puntos_control": "Los controles organizan las diecinueve tareas existentes; no añaden trabajo ni horas. Son revisiones previstas dentro del 1–10/12, no jornadas diarias ni resultados ejecutados. La validación acompaña al desarrollo; el último control confirma el conjunto.",
+  "nota_puntos_control": "Los controles organizan las diecinueve tareas y sus 32 h previstas. Modelo y datos: 4/12; catálogos y permisos: 9/12; revisión personal: 11/12; cierre previsto: 14/12. Son controles previstos, no resultados ejecutados ni dedicación personal real.",
   "capacidad_y_estimacion": "Se mantienen las 19 tareas y 32 h estimadas revisadas el 30/11. La revisión del 2/12 amplía el cierre previsto al 14/12 y reserva la revisión personal para el 11. La disponibilidad de revisión es reducida del 3 al 10. Los controles técnicos pueden prepararse sin declarar aceptación personal anticipada. Las 14 h anteriores son la línea base histórica de estimación; las 32 h no equivalen a dedicación personal confirmada.",
   "registro_tiempo": "Desde el inicio de la segunda iteración se registrarán fecha, tarea, actividad, tiempo personal observado, resultado, impedimento y enlace a evidencia. La espera de herramientas y la duración de calendario se distinguirán del esfuerzo personal. Se revisará el registro al inicio y en C1, C2 y C3. El registro se crea vacío: no se asignan retrospectivamente horas a las tareas ni se anticipa trabajo futuro.",
   "riesgos": [

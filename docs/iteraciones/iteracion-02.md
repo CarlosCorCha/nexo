@@ -84,4 +84,4 @@ El registro personal conserva campos vacíos mientras no se confirme dedicación
 
 Utilizo Codex para generar y revisar propuestas de implementación, pruebas y documentación y para ejecutar las comprobaciones automatizadas. La revisión de uso personal sigue prevista para el 11/12.
 
-[Código de la segunda iteración en desarrollo](https://github.com/CarlosCorCha/nexo/tree/codex/iteracion-02-modelo). La referencia publicada I01.1 permanece separada.
+Código de la segunda iteración preparado en local; publicación en GitHub pendiente de autorización expresa para las cuentas ficticias de demostración. La referencia publicada I01.1 permanece separada.
