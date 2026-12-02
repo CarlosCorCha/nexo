@@ -1,3 +1,4 @@
 fecha,tarea,actividad,tiempo_personal_horas,espera_herramientas_horas,resultado,impedimento,evidencia
 2026-12-02,I02-GE02-T01,Confirmación del calendario y desglose de seguimiento,,,Revisión prevista 11/12 y cierre previsto 14/12; 19 tareas y 32 h estimadas,,https://github.com/CarlosCorCha/nexo/issues/42
 2026-12-02,I02-ET02-T01/T02/T03; I02-ET05-T01,"Primer avance técnico asistido: esquema, migración, datos y comprobaciones",,,91 pruebas correctas; revisión personal pendiente,,soporte/evidencias/I02/inicio-20261202.json
+2026-12-02,I02-ET05; I02-HU01; I02-HU03; I02-HU04; I02-HU05,Implementación asistida de catálogos y restablecimiento; pruebas y revisión visual del ZIP,,,141 pruebas y doce controles de paquete correctos; revisión personal pendiente,,soporte/evidencias/I02/catalogos/avance.json

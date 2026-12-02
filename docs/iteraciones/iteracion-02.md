@@ -28,19 +28,19 @@ Cada incidencia se vincula al elemento aprobado y corresponde solo a esta iterac
 | [I02-ET02-T02](https://github.com/CarlosCorCha/nexo/issues/45) | Completar diccionario y justificación de normalización | ET02 | 97 | 3 | En revisión |
 | [I02-ET02-T03](https://github.com/CarlosCorCha/nexo/issues/46) | Definir restricciones y migración del esquema del prototipo | ET02 | 97 | 2 | En revisión |
 | [I02-ET05-T01](https://github.com/CarlosCorCha/nexo/issues/47) | Preparar organización, personas, equipos y espacios ficticios | ET05 | 96 | 1.5 | En revisión |
-| [I02-ET05-T02](https://github.com/CarlosCorCha/nexo/issues/48) | Crear escenarios relativos de reserva, espera y vencimiento y su restablecimiento | ET05 | 96 | 1.5 | Por hacer |
-| [I02-ET05-T03](https://github.com/CarlosCorCha/nexo/issues/49) | Probar inicialización idempotente y conservación de operaciones | ET05 | 96 | 1 | Por hacer |
-| [I02-HU01-T01](https://github.com/CarlosCorCha/nexo/issues/50) | Comprobar conservación de cambios de organización y empleados tras reiniciar | HU01 | 95 | 0.5 | Por hacer |
-| [I02-HU01-T02](https://github.com/CarlosCorCha/nexo/issues/51) | Revisar el paquete y sus recursos locales tras incorporar los catálogos | HU01 | 95 | 1 | Por hacer |
-| [I02-HU03-T01](https://github.com/CarlosCorCha/nexo/issues/52) | Contrastar perfiles, tareas y relaciones parametrizables con el modelo completo | HU03 | 93 | 0.5 | Por hacer |
-| [I02-HU03-T02](https://github.com/CarlosCorCha/nexo/issues/53) | Aplicar permisos en servidor a los nuevos mantenimientos | HU03 | 93 | 1 | Por hacer |
-| [I02-HU03-T03](https://github.com/CarlosCorCha/nexo/issues/54) | Probar acceso directo y rechazo de operaciones con el perfil empleado | HU03 | 93 | 1 | Por hacer |
-| [I02-HU04-T01](https://github.com/CarlosCorCha/nexo/issues/55) | Construir alta, lista, detalle, modificación y baja lógica | HU04 | 92 | 2 | Por hacer |
-| [I02-HU04-T02](https://github.com/CarlosCorCha/nexo/issues/56) | Validar organización activa y bloqueo de bajas con relaciones | HU04 | 92 | 1.5 | Por hacer |
-| [I02-HU04-T03](https://github.com/CarlosCorCha/nexo/issues/57) | Probar datos inválidos, nombre persistido y reinicio | HU04 | 92 | 1.5 | Por hacer |
-| [I02-HU05-T01](https://github.com/CarlosCorCha/nexo/issues/58) | Construir alta, lista, detalle, modificación y baja lógica | HU05 | 91 | 2 | Por hacer |
-| [I02-HU05-T02](https://github.com/CarlosCorCha/nexo/issues/59) | Validar obligatorios, duplicados y relaciones activas | HU05 | 91 | 2 | Por hacer |
-| [I02-HU05-T03](https://github.com/CarlosCorCha/nexo/issues/60) | Probar historial, persistencia y separación entre empleado y cuenta | HU05 | 91 | 2 | Por hacer |
+| [I02-ET05-T02](https://github.com/CarlosCorCha/nexo/issues/48) | Crear escenarios relativos de reserva, espera y vencimiento y su restablecimiento | ET05 | 96 | 1.5 | En revisión |
+| [I02-ET05-T03](https://github.com/CarlosCorCha/nexo/issues/49) | Probar inicialización idempotente y conservación de operaciones | ET05 | 96 | 1 | En revisión |
+| [I02-HU01-T01](https://github.com/CarlosCorCha/nexo/issues/50) | Comprobar conservación de cambios de organización y empleados tras reiniciar | HU01 | 95 | 0.5 | En revisión |
+| [I02-HU01-T02](https://github.com/CarlosCorCha/nexo/issues/51) | Revisar el paquete y sus recursos locales tras incorporar los catálogos | HU01 | 95 | 1 | En revisión |
+| [I02-HU03-T01](https://github.com/CarlosCorCha/nexo/issues/52) | Contrastar perfiles, tareas y relaciones parametrizables con el modelo completo | HU03 | 93 | 0.5 | En revisión |
+| [I02-HU03-T02](https://github.com/CarlosCorCha/nexo/issues/53) | Aplicar permisos en servidor a los nuevos mantenimientos | HU03 | 93 | 1 | En revisión |
+| [I02-HU03-T03](https://github.com/CarlosCorCha/nexo/issues/54) | Probar acceso directo y rechazo de operaciones con el perfil empleado | HU03 | 93 | 1 | En revisión |
+| [I02-HU04-T01](https://github.com/CarlosCorCha/nexo/issues/55) | Construir alta, lista, detalle, modificación y baja lógica | HU04 | 92 | 2 | En revisión |
+| [I02-HU04-T02](https://github.com/CarlosCorCha/nexo/issues/56) | Validar organización activa y bloqueo de bajas con relaciones | HU04 | 92 | 1.5 | En revisión |
+| [I02-HU04-T03](https://github.com/CarlosCorCha/nexo/issues/57) | Probar datos inválidos, nombre persistido y reinicio | HU04 | 92 | 1.5 | En revisión |
+| [I02-HU05-T01](https://github.com/CarlosCorCha/nexo/issues/58) | Construir alta, lista, detalle, modificación y baja lógica | HU05 | 91 | 2 | En revisión |
+| [I02-HU05-T02](https://github.com/CarlosCorCha/nexo/issues/59) | Validar obligatorios, duplicados y relaciones activas | HU05 | 91 | 2 | En revisión |
+| [I02-HU05-T03](https://github.com/CarlosCorCha/nexo/issues/60) | Probar historial, persistencia y separación entre empleado y cuenta | HU05 | 91 | 2 | En revisión |
 
 ## Controles y aceptación
 
