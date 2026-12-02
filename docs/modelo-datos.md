@@ -2,7 +2,7 @@
 
 Versión inicial del 2/12/2026, pendiente de revisión personal. Fuentes preparadas en local; publicación del código pendiente de autorización expresa para las cuentas ficticias de demostración.
 
-El diseño cubre los 25 mantenimientos aprobados. Se crea el esquema del prototipo y sus datos de prueba; las pantallas de organización y empleados y el circuito de reservas siguen pendientes. Las tablas auxiliares o de apoyo no incorporan nuevos mantenimientos programados.
+El diseño cubre los 25 mantenimientos aprobados. Se conserva el esquema del prototipo y sus datos de prueba. En el avance posterior del 2/12, las pantallas de organización y empleados están preparadas para revisión; el circuito de reservas sigue pendiente. Las tablas auxiliares o de apoyo no incorporan nuevos mantenimientos programados.
 
 ## Responsabilidades y contratos
 

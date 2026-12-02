@@ -35,7 +35,7 @@ Utilizo Codex para generar y revisar propuestas de implementación, pruebas y do
 
 ## Iteración en curso
 
-[Segunda iteración, revisión del 2/12](docs/iteraciones/iteracion-02.md): inicio real 2/12, revisión personal prevista 11/12 y cierre previsto 14/12. Se mantienen 19 tareas y 32 h estimadas. El [modelo de datos](docs/modelo-datos.md) y sus pruebas constituyen un avance inicial; los catálogos y el circuito conservan su trabajo pendiente.
+[Segunda iteración, revisión del 2/12](docs/iteraciones/iteracion-02.md): inicio real 2/12, revisión personal prevista 11/12 y cierre previsto 14/12. Se mantienen 19 tareas y 32 h estimadas. El [modelo de datos](docs/modelo-datos.md) sirve de base al [avance de catálogos preparado para revisión](docs/iteraciones/catalogos-02.md). El circuito de reservas conserva su trabajo pendiente.
 
 Código de la segunda iteración preparado en local; publicación en GitHub pendiente de autorización expresa para las cuentas ficticias de demostración. La referencia publicada I01.1 permanece separada.
 
