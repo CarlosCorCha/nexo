@@ -1,0 +1,61 @@
+{
+  "esquema": 1,
+  "vinculada": true,
+  "fuentes": {
+    "commit": "58c7eb1bb213878a4054a5293e5df4ae6ed65f98",
+    "fuentes_sha256": "943a2358010da90934f062261dfe7b8565bdde8467a784f5bb9093d557d872ca",
+    "archivos": 82
+  },
+  "paquete_sha256": "201ff47e76961d918bac8e5a6088cbc9b64564c37de5e31e62e1783fd4567f40",
+  "fechaUtc": "2026-12-02T09:35:32.2315551+00:00",
+  "comprobaciones": [
+    {
+      "comprobacion": "El ZIP extraído arranca con su propio runtime y crea SQLite",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Solo escucha en 127.0.0.1",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Una página protegida exige autenticación",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Acceso de Carlos en el ejecutable publicado",
+      "correcta": true
+    },
+    {
+      "comprobacion": "El perfil propio se consulta tras acceder",
+      "correcta": true
+    },
+    {
+      "comprobacion": "El ejecutable rechaza administración para el empleado",
+      "correcta": true
+    },
+    {
+      "comprobacion": "CSS y marca se sirven desde la carpeta publicada",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Una segunda instancia sobre los mismos datos falla de forma controlada",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Puerto ocupado: error comprensible sin cerrar el proceso existente",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Una ubicación de datos no válida presenta un error de arranque",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Reinicio: se conservan la sesión y la información del perfil",
+      "correcta": true
+    },
+    {
+      "comprobacion": "El último acceso guardado permanece sin un nuevo login",
+      "correcta": true
+    }
+  ]
+}

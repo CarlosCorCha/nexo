@@ -113,7 +113,7 @@
         "Los escenarios incluyen Carlos y Ana, zona llena, espera y pendiente vencida con fechas relativas.",
         "El restablecimiento es explícito y se prueba en copia desechable; los escenarios no acreditan el circuito de reservas."
       ],
-      "estado": "Por hacer",
+      "estado": "En revisión",
       "issue": 48,
       "url": "https://github.com/CarlosCorCha/nexo/issues/48"
     },
@@ -129,7 +129,7 @@
         "Arranques repetidos no duplican entidades ni desplazan fechas ni deshacen modificaciones.",
         "Se conserva la evidencia de inicialización y reinicio del paquete de esta iteración."
       ],
-      "estado": "Por hacer",
+      "estado": "En revisión",
       "issue": 49,
       "url": "https://github.com/CarlosCorCha/nexo/issues/49"
     },
@@ -145,7 +145,7 @@
         "Los cambios de organización y empleados permanecen tras detener y reiniciar el paquete.",
         "Los identificadores y las relaciones se conservan sin duplicados."
       ],
-      "estado": "Por hacer",
+      "estado": "En revisión",
       "issue": 50,
       "url": "https://github.com/CarlosCorCha/nexo/issues/50"
     },
@@ -161,7 +161,7 @@
         "El paquete incluye sus recursos y dependencias de ejecución y arranca desde una carpeta con escritura.",
         "Los límites de la prueba, la versión y los pasos se registran; la prueba en Windows limpio no se declara superada mientras siga pendiente."
       ],
-      "estado": "Por hacer",
+      "estado": "En revisión",
       "issue": 51,
       "url": "https://github.com/CarlosCorCha/nexo/issues/51"
     },
@@ -177,7 +177,7 @@
         "La matriz distingue cuenta, empleado, rol y relaciones previstas del modelo completo.",
         "Los veinte mantenimientos de diseño no incorporan interfaces de administración programadas."
       ],
-      "estado": "Por hacer",
+      "estado": "En revisión",
       "issue": 52,
       "url": "https://github.com/CarlosCorCha/nexo/issues/52"
     },
@@ -193,7 +193,7 @@
         "El servidor restringe a administración las consultas y escrituras de organización y empleados.",
         "Una petición con el perfil empleado no obtiene datos restringidos ni cambia la base."
       ],
-      "estado": "Por hacer",
+      "estado": "En revisión",
       "issue": 53,
       "url": "https://github.com/CarlosCorCha/nexo/issues/53"
     },
@@ -209,7 +209,7 @@
         "Se prueban peticiones directas con sesión y token de formulario válidos para ambos perfiles.",
         "Los rechazos se verifican también en persistencia."
       ],
-      "estado": "Por hacer",
+      "estado": "En revisión",
       "issue": 54,
       "url": "https://github.com/CarlosCorCha/nexo/issues/54"
     },
@@ -225,7 +225,7 @@
         "Alta, lista, detalle, modificación y baja lógica de organización disponibles para Ana.",
         "El nombre procede de la persistencia y se conserva tras reiniciar."
       ],
-      "estado": "Por hacer",
+      "estado": "En revisión",
       "issue": 55,
       "url": "https://github.com/CarlosCorCha/nexo/issues/55"
     },
@@ -241,7 +241,7 @@
         "Se impide una segunda organización activa y se validan los obligatorios.",
         "La baja con relaciones activas se bloquea; sin dependencias, la baja lógica conserva el historial."
       ],
-      "estado": "Por hacer",
+      "estado": "En revisión",
       "issue": 56,
       "url": "https://github.com/CarlosCorCha/nexo/issues/56"
     },
@@ -257,7 +257,7 @@
         "Datos inválidos conservan el estado anterior y muestran errores comprensibles.",
         "El reinicio conserva nombre, identificador y resultado de la baja."
       ],
-      "estado": "Por hacer",
+      "estado": "En revisión",
       "issue": 57,
       "url": "https://github.com/CarlosCorCha/nexo/issues/57"
     },
@@ -273,7 +273,7 @@
         "Alta, lista, detalle, modificación y baja lógica de empleados disponibles para Ana.",
         "El empleado se guarda independientemente de las dos cuentas precargadas."
       ],
-      "estado": "Por hacer",
+      "estado": "En revisión",
       "issue": 58,
       "url": "https://github.com/CarlosCorCha/nexo/issues/58"
     },
@@ -289,7 +289,7 @@
         "Se rechazan obligatorios ausentes e identificadores duplicados, también frente a conflictos simultáneos.",
         "Una solicitud activa bloquea la baja y una persona sin dependencias sirve de control."
       ],
-      "estado": "Por hacer",
+      "estado": "En revisión",
       "issue": 59,
       "url": "https://github.com/CarlosCorCha/nexo/issues/59"
     },
@@ -305,7 +305,7 @@
         "El historial y la persistencia mantienen las referencias después de las operaciones y del reinicio.",
         "El alta de empleado no crea credenciales; se conserva el rechazo de acceso de Carlos."
       ],
-      "estado": "Por hacer",
+      "estado": "En revisión",
       "issue": 60,
       "url": "https://github.com/CarlosCorCha/nexo/issues/60"
     },

@@ -1,0 +1,480 @@
+{
+  "fecha": "2026-12-02T10:39:43.083490+01:00",
+  "estado": "Avance técnico preparado; revisión personal y cierre pendientes",
+  "commit_codigo": "df5cda5bb7073c32435c7fb036bda201f31f0a94",
+  "commit_paquete": "58c7eb1bb213878a4054a5293e5df4ae6ed65f98",
+  "cambio_posterior_a_pruebas": "Seis reglas CSS para botones, mensajes y espaciado; sin cambios posteriores en C#, Razor o pruebas.",
+  "pruebas": {
+    "fechaUtc": "2026-12-02T09:29:33.8950984+00:00",
+    "estado": "Correcto",
+    "ambitoEstado": "Pruebas y cobertura; no incluye la evaluación de mutación ni la aceptación visual.",
+    "origen": "Tres ejecuciones reales de dotnet test con Coverlet; unión de líneas y ramas por archivo y método, sin promediar porcentajes.",
+    "politicaSha256": "81bbf81f005f199f2d15f9dec37151fc8fd9f79c8fb372995a2fd71a65db9eab",
+    "suites": [
+      {
+        "suite": "unitarias",
+        "total": 45,
+        "correctas": 45,
+        "fallidas": 0,
+        "sinSuperar": 0,
+        "fechaUtc": "2026-12-02T09:29:01.3110958+00:00"
+      },
+      {
+        "suite": "integracion",
+        "total": 86,
+        "correctas": 86,
+        "fallidas": 0,
+        "sinSuperar": 0,
+        "fechaUtc": "2026-12-02T09:29:25.1992898+00:00"
+      },
+      {
+        "suite": "aceptacion",
+        "total": 10,
+        "correctas": 10,
+        "fallidas": 0,
+        "sinSuperar": 0,
+        "fechaUtc": "2026-12-02T09:29:33.2467935+00:00"
+      }
+    ],
+    "cobertura": {
+      "lineas": 716.0,
+      "lineasCubiertas": 667.0,
+      "ramas": 460.0,
+      "ramasCubiertas": 378.0,
+      "porcentajeLineas": 93.16,
+      "porcentajeRamas": 82.17,
+      "archivos": [
+        {
+          "archivo": "src/Nexo.Web/Data/ApplicationDbContext.cs",
+          "lineas": 27,
+          "lineasCubiertas": 25,
+          "ramas": 4,
+          "ramasCubiertas": 4,
+          "porcentajeLineas": 92.59,
+          "porcentajeRamas": 100.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Data/DemoAccounts.cs",
+          "lineas": 22,
+          "lineasCubiertas": 21,
+          "ramas": 10,
+          "ramasCubiertas": 9,
+          "porcentajeLineas": 95.45,
+          "porcentajeRamas": 90.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Data/DesignTimeDbContextFactory.cs",
+          "lineas": 2,
+          "lineasCubiertas": 0,
+          "ramas": 0,
+          "ramasCubiertas": 0,
+          "porcentajeLineas": 0.0,
+          "porcentajeRamas": null
+        },
+        {
+          "archivo": "src/Nexo.Web/Data/NexoUser.cs",
+          "lineas": 2,
+          "lineasCubiertas": 2,
+          "ramas": 0,
+          "ramasCubiertas": 0,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": null
+        },
+        {
+          "archivo": "src/Nexo.Web/Data/OfficeDemoData.cs",
+          "lineas": 50,
+          "lineasCubiertas": 49,
+          "ramas": 32,
+          "ramasCubiertas": 28,
+          "porcentajeLineas": 98.0,
+          "porcentajeRamas": 87.5
+        },
+        {
+          "archivo": "src/Nexo.Web/Data/OfficeModelConfiguration.cs",
+          "lineas": 100,
+          "lineasCubiertas": 100,
+          "ramas": 0,
+          "ramasCubiertas": 0,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": null
+        },
+        {
+          "archivo": "src/Nexo.Web/Domain/OfficeModel.cs",
+          "lineas": 81,
+          "lineasCubiertas": 66,
+          "ramas": 0,
+          "ramasCubiertas": 0,
+          "porcentajeLineas": 81.48,
+          "porcentajeRamas": null
+        },
+        {
+          "archivo": "src/Nexo.Web/Infrastructure/DataDirectory.cs",
+          "lineas": 17,
+          "lineasCubiertas": 16,
+          "ramas": 4,
+          "ramasCubiertas": 2,
+          "porcentajeLineas": 94.12,
+          "porcentajeRamas": 50.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Infrastructure/LocalStartupConfiguration.cs",
+          "lineas": 6,
+          "lineasCubiertas": 6,
+          "ramas": 16,
+          "ramasCubiertas": 16,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 100.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Infrastructure/OfficeTime.cs",
+          "lineas": 3,
+          "lineasCubiertas": 3,
+          "ramas": 2,
+          "ramasCubiertas": 2,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 100.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/_ViewStart.cshtml",
+          "lineas": 1,
+          "lineasCubiertas": 1,
+          "ramas": 0,
+          "ramasCubiertas": 0,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": null
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Acceso/Denegado.cshtml",
+          "lineas": 1,
+          "lineasCubiertas": 1,
+          "ramas": 2,
+          "ramasCubiertas": 2,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 100.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Acceso/Denegado.cshtml.cs",
+          "lineas": 1,
+          "lineasCubiertas": 1,
+          "ramas": 0,
+          "ramasCubiertas": 0,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": null
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Acceso/Entrar.cshtml",
+          "lineas": 1,
+          "lineasCubiertas": 1,
+          "ramas": 2,
+          "ramasCubiertas": 2,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 100.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Acceso/Entrar.cshtml.cs",
+          "lineas": 21,
+          "lineasCubiertas": 21,
+          "ramas": 18,
+          "ramasCubiertas": 17,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 94.44
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Acceso/Salir.cshtml.cs",
+          "lineas": 5,
+          "lineasCubiertas": 5,
+          "ramas": 0,
+          "ramasCubiertas": 0,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": null
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Administracion/CatalogPageModel.cs",
+          "lineas": 5,
+          "lineasCubiertas": 5,
+          "ramas": 8,
+          "ramasCubiertas": 8,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 100.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Administracion/Demostracion.cshtml",
+          "lineas": 2,
+          "lineasCubiertas": 2,
+          "ramas": 24,
+          "ramasCubiertas": 20,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 83.33
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Administracion/Demostracion.cshtml.cs",
+          "lineas": 20,
+          "lineasCubiertas": 20,
+          "ramas": 6,
+          "ramasCubiertas": 4,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 66.67
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Administracion/Empleados/Detalle.cshtml",
+          "lineas": 5,
+          "lineasCubiertas": 5,
+          "ramas": 20,
+          "ramasCubiertas": 18,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 90.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Administracion/Empleados/Detalle.cshtml.cs",
+          "lineas": 21,
+          "lineasCubiertas": 21,
+          "ramas": 16,
+          "ramasCubiertas": 9,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 56.25
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Administracion/Empleados/Editar.cshtml",
+          "lineas": 4,
+          "lineasCubiertas": 4,
+          "ramas": 18,
+          "ramasCubiertas": 18,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 100.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Administracion/Empleados/Editar.cshtml.cs",
+          "lineas": 25,
+          "lineasCubiertas": 21,
+          "ramas": 14,
+          "ramasCubiertas": 9,
+          "porcentajeLineas": 84.0,
+          "porcentajeRamas": 64.29
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Administracion/Empleados/Index.cshtml",
+          "lineas": 4,
+          "lineasCubiertas": 4,
+          "ramas": 16,
+          "ramasCubiertas": 12,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 75.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Administracion/Empleados/Index.cshtml.cs",
+          "lineas": 8,
+          "lineasCubiertas": 8,
+          "ramas": 0,
+          "ramasCubiertas": 0,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": null
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Administracion/Index.cshtml",
+          "lineas": 3,
+          "lineasCubiertas": 3,
+          "ramas": 10,
+          "ramasCubiertas": 10,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 100.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Administracion/Index.cshtml.cs",
+          "lineas": 9,
+          "lineasCubiertas": 9,
+          "ramas": 0,
+          "ramasCubiertas": 0,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": null
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Administracion/Organizaciones/Detalle.cshtml",
+          "lineas": 5,
+          "lineasCubiertas": 5,
+          "ramas": 20,
+          "ramasCubiertas": 16,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 80.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Administracion/Organizaciones/Detalle.cshtml.cs",
+          "lineas": 14,
+          "lineasCubiertas": 14,
+          "ramas": 14,
+          "ramasCubiertas": 7,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 50.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Administracion/Organizaciones/Editar.cshtml",
+          "lineas": 2,
+          "lineasCubiertas": 2,
+          "ramas": 6,
+          "ramasCubiertas": 6,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 100.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Administracion/Organizaciones/Editar.cshtml.cs",
+          "lineas": 15,
+          "lineasCubiertas": 10,
+          "ramas": 14,
+          "ramasCubiertas": 9,
+          "porcentajeLineas": 66.67,
+          "porcentajeRamas": 64.29
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Administracion/Organizaciones/Index.cshtml",
+          "lineas": 4,
+          "lineasCubiertas": 4,
+          "ramas": 16,
+          "ramasCubiertas": 12,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 75.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Administracion/Organizaciones/Index.cshtml.cs",
+          "lineas": 3,
+          "lineasCubiertas": 3,
+          "ramas": 0,
+          "ramasCubiertas": 0,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": null
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Error.cshtml",
+          "lineas": 1,
+          "lineasCubiertas": 0,
+          "ramas": 2,
+          "ramasCubiertas": 0,
+          "porcentajeLineas": 0.0,
+          "porcentajeRamas": 0.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Error.cshtml.cs",
+          "lineas": 2,
+          "lineasCubiertas": 0,
+          "ramas": 0,
+          "ramasCubiertas": 0,
+          "porcentajeLineas": 0.0,
+          "porcentajeRamas": null
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Index.cshtml",
+          "lineas": 3,
+          "lineasCubiertas": 3,
+          "ramas": 8,
+          "ramasCubiertas": 4,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 50.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Index.cshtml.cs",
+          "lineas": 4,
+          "lineasCubiertas": 4,
+          "ramas": 0,
+          "ramasCubiertas": 0,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": null
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Perfil.cshtml",
+          "lineas": 3,
+          "lineasCubiertas": 3,
+          "ramas": 2,
+          "ramasCubiertas": 2,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 100.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Perfil.cshtml.cs",
+          "lineas": 6,
+          "lineasCubiertas": 6,
+          "ramas": 0,
+          "ramasCubiertas": 0,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": null
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Shared/_CatalogMessage.cshtml",
+          "lineas": 1,
+          "lineasCubiertas": 1,
+          "ramas": 2,
+          "ramasCubiertas": 2,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 100.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Pages/Shared/_Layout.cshtml",
+          "lineas": 5,
+          "lineasCubiertas": 5,
+          "ramas": 46,
+          "ramasCubiertas": 43,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 93.48
+        },
+        {
+          "archivo": "src/Nexo.Web/Program.cs",
+          "lineas": 70,
+          "lineasCubiertas": 64,
+          "ramas": 4,
+          "ramasCubiertas": 3,
+          "porcentajeLineas": 91.43,
+          "porcentajeRamas": 75.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Services/CatalogInputs.cs",
+          "lineas": 15,
+          "lineasCubiertas": 15,
+          "ramas": 2,
+          "ramasCubiertas": 2,
+          "porcentajeLineas": 100.0,
+          "porcentajeRamas": 100.0
+        },
+        {
+          "archivo": "src/Nexo.Web/Services/CatalogService.cs",
+          "lineas": 87,
+          "lineasCubiertas": 79,
+          "ramas": 86,
+          "ramasCubiertas": 69,
+          "porcentajeLineas": 90.8,
+          "porcentajeRamas": 80.23
+        },
+        {
+          "archivo": "src/Nexo.Web/Services/DemoResetService.cs",
+          "lineas": 30,
+          "lineasCubiertas": 29,
+          "ramas": 16,
+          "ramasCubiertas": 13,
+          "porcentajeLineas": 96.67,
+          "porcentajeRamas": 81.25
+        }
+      ]
+    },
+    "errores": [],
+    "limites": [
+      "La cobertura global es informativa y no equivale a cobertura del backlog.",
+      "Los escenarios Gherkin utilizan HTTP y SQLite, sin navegador gráfico.",
+      "La mutación se ejecuta por separado y afecta solo a los archivos seleccionados.",
+      "Los contratos futuros de reservas y automatismos siguen sin implementarse."
+    ],
+    "exclusiones": "Migraciones y snapshots de EF generados, archivos .g.cs/.g.i.cs y obj, tipos marcados GeneratedCodeAttribute. Se conserva el código async y las páginas/controladores escritos a mano."
+  },
+  "paquete_sha256": "201ff47e76961d918bac8e5a6088cbc9b64564c37de5e31e62e1783fd4567f40",
+  "recorrido_visual": [
+    "Ana: navegación a catálogos, alta de Carlos de prueba REV020 sin cuenta, modificación y baja lógica.",
+    "Rechazo de un código duplicado EMP001 sin alta; Carlos conserva estado activo al bloquear su baja.",
+    "Nombre de organización Nexo Sevilla · revisión y empleado REV020 de baja conservados tras detener el ejecutable y arrancar el ZIP final con la misma carpeta.",
+    "Formulario a 390 px: 375 px de contenido y 375 px de desplazamiento horizontal; campos en una columna.",
+    "Selección del escenario de restablecimiento e inspección de la confirmación; no se ejecutó el restablecimiento desde la interfaz de la copia visual.",
+    "Carlos: acceso directo a Empleados termina en 403, sin navegación de administración."
+  ],
+  "datos_de_la_copia_visual": "19 empleados iniciales más un alta de prueba, posteriormente de baja; 20 solicitudes ficticias. El ZIP distribuible no contiene esta carpeta de datos.",
+  "limites": [
+    "Las pruebas del restablecimiento real y de escenarios aislados son HTTP/SQLite automatizadas.",
+    "La prueba del ZIP se ejecuta en este equipo; la validación adicional en Windows limpio continúa pendiente.",
+    "La cobertura no mide el porcentaje de backlog terminado. No se repite mutación de las reglas anteriores, que no han cambiado.",
+    "No se registran horas personales nuevas ni se anticipa la revisión personal prevista el 11 y el cierre previsto el 14.",
+    "La publicación del código en GitHub sigue pendiente de autorización expresa para las cuentas ficticias de demostración."
+  ]
+}

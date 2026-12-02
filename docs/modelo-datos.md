@@ -75,7 +75,7 @@ El código de empleado se canoniza al guardar y se conserva en una sola columna,
 
 Se verifican organización activa única, códigos de empleado normalizados, una solicitud activa por persona y fecha, una asignación activa por puesto y fecha, espera sin puesto y pertenencia del puesto a la zona solicitada. Una versión numérica detecta modificaciones concurrentes en los catálogos preparados.
 
-La matriz de coherencia entre organización, departamentos y equipos y las reglas de baja lógica se implementarán y probarán con los servicios de sus mantenimientos. La validación de formularios, la autorización de las operaciones nuevas, el restablecimiento explícito y las transiciones de reserva siguen pendientes.
+En el avance posterior del 2/12, los dos servicios programados validan organización y departamento activos, código único, versiones y bajas con relaciones activas. Se comprueban formularios, autorización y restablecimiento explícito. Los otros mantenimientos de diseño y las transiciones de reserva conservan su trabajo pendiente. [Guía del avance](iteraciones/catalogos-02.md).
 
 [Fuente estructurada del modelo](../soporte/diseno/modelo-datos.json) · [Planificación vigente](iteraciones/iteracion-02.md).
 

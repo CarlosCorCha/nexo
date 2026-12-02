@@ -57,7 +57,7 @@ Los controles siguen previstos hasta que sus resultados estén registrados. El 2
 
 ## Límites y trabajo pendiente
 
-Se implementan los dos mantenimientos ya seleccionados; los veinte mantenimientos de diseño no incorporan interfaces programadas. La existencia de datos de reservas no acredita el circuito de negocio. Se mantienen pendientes los catálogos, el restablecimiento explícito, las validaciones de las operaciones nuevas, la prueba del paquete y la revisión personal.
+Se implementan los dos mantenimientos ya seleccionados; los veinte mantenimientos de diseño no incorporan interfaces programadas. La existencia de datos de reservas no acredita el circuito de negocio. El avance posterior del 2/12 incorpora catálogos, restablecimiento explícito, validaciones y prueba del paquete. La revisión personal, el vídeo operativo y el cierre siguen pendientes. [Guía del incremento](catalogos-02.md).
 
 ## Casos de aceptación de la iteración
 
@@ -85,3 +85,9 @@ El registro personal conserva campos vacíos mientras no se confirme dedicación
 Utilizo Codex para generar y revisar propuestas de implementación, pruebas y documentación y para ejecutar las comprobaciones automatizadas. La revisión de uso personal sigue prevista para el 11/12.
 
 Código de la segunda iteración preparado en local; publicación en GitHub pendiente de autorización expresa para las cuentas ficticias de demostración. La referencia publicada I01.1 permanece separada.
+
+## Avance técnico posterior del 2/12
+
+Organización y empleados incorporan lista, detalle, alta, cambio y baja lógica, con autorización, duplicados y concurrencia. Se prepara el restablecimiento explícito sin eliminar cuentas. Pasan 141 pruebas y las doce comprobaciones del ZIP final. El código continúa preparado en local, pendiente de autorización para publicarlo con las cuentas ficticias.
+
+[Guía de revisión y reproducción](catalogos-02.md) · [Evidencias](../../soporte/evidencias/I02/catalogos/avance.json). La revisión personal del 11 y el cierre del 14 siguen previstos.

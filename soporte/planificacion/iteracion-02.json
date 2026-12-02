@@ -351,5 +351,12 @@
     "estado": "Pendiente",
     "recorrido": "Organización y empleados con ambos perfiles, validaciones, bajas, duplicados y reinicio; preparar una demostración real del incremento."
   },
-  "nota_granularidad": "Cada una de las 19 tareas tiene su incidencia de iteración, vinculada al elemento aprobado. El elemento general no se asigna simultáneamente a varios sprints. Cerrar una aportación parcial no cierra el elemento padre ni añade PH al total."
+  "nota_granularidad": "Cada una de las 19 tareas tiene su incidencia de iteración, vinculada al elemento aprobado. El elemento general no se asigna simultáneamente a varios sprints. Cerrar una aportación parcial no cierra el elemento padre ni añade PH al total.",
+  "avance_catalogos_20261202": {
+    "evidencia": "../evidencias/I02/catalogos/avance.json",
+    "pruebas": 141,
+    "estado": "Catálogos, restablecimiento y paquete preparados técnicamente; aceptación personal pendiente",
+    "alcance_modificado": false,
+    "horas_personales_confirmadas": null
+  }
 }
