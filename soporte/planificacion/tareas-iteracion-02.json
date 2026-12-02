@@ -1,0 +1,398 @@
+{
+  "fecha": "2026-12-02",
+  "plan_version": "0.8",
+  "horas_estimadas": 32,
+  "elementos_originales": 40,
+  "ph_originales": 121,
+  "tareas": [
+    {
+      "id": "I02-GE02-T01",
+      "parent": "GE02",
+      "parent_issue": 2,
+      "nombre": "Confirmar objetivo, tareas, capacidad y seguimiento",
+      "horas": 1,
+      "prioridad": 99,
+      "iteracion": 2,
+      "criterios": [
+        "Objetivo, 19 tareas y 32 h previstas confirmados; revisión personal el 11 y cierre el 14 registrados.",
+        "La línea base del 30/11, las horas reales y el alcance permanecen identificados."
+      ],
+      "estado": "Hecho",
+      "issue": 42,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/42"
+    },
+    {
+      "id": "I02-GE02-T02",
+      "parent": "GE02",
+      "parent_issue": 2,
+      "nombre": "Revisar el incremento y preparar informe, vídeo y planificación siguiente",
+      "horas": 3,
+      "prioridad": 99,
+      "iteracion": 2,
+      "criterios": [
+        "Informe de resultados, retrospectiva, vídeo operativo y siguiente planificación correspondientes únicamente a esta iteración.",
+        "Cada cierre tiene versión, evidencia y remanente; la revisión personal y el envío se registran cuando ocurran."
+      ],
+      "estado": "Por hacer",
+      "issue": 43,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/43"
+    },
+    {
+      "id": "I02-ET02-T01",
+      "parent": "ET02",
+      "parent_issue": 4,
+      "nombre": "Modelar entidades, relaciones y cobertura de los veinticinco CRUD",
+      "horas": 4,
+      "prioridad": 97,
+      "iteracion": 2,
+      "criterios": [
+        "Los 25 mantenimientos están trazados a entidades, claves, relaciones y cardinalidades.",
+        "Se distingue el diseño completo del esquema ejecutable del prototipo y de las pantallas aún pendientes."
+      ],
+      "estado": "En revisión",
+      "issue": 44,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/44"
+    },
+    {
+      "id": "I02-ET02-T02",
+      "parent": "ET02",
+      "parent_issue": 4,
+      "nombre": "Completar diccionario y justificación de normalización",
+      "horas": 3,
+      "prioridad": 97,
+      "iteracion": 2,
+      "criterios": [
+        "El diccionario describe campos, claves candidatas y dependencias funcionales hasta 3FN.",
+        "Se identifican las relaciones auxiliares y las decisiones que requieren validación del diseño."
+      ],
+      "estado": "En revisión",
+      "issue": 45,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/45"
+    },
+    {
+      "id": "I02-ET02-T03",
+      "parent": "ET02",
+      "parent_issue": 4,
+      "nombre": "Definir restricciones y migración del esquema del prototipo",
+      "horas": 2,
+      "prioridad": 97,
+      "iteracion": 2,
+      "criterios": [
+        "Una migración nueva crea el esquema del prototipo y conserva las cuentas de la versión I01.1.",
+        "Pruebas con SQLite cubren unicidad, referencias, solicitudes activas, espera y ediciones concurrentes."
+      ],
+      "estado": "En revisión",
+      "issue": 46,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/46"
+    },
+    {
+      "id": "I02-ET05-T01",
+      "parent": "ET05",
+      "parent_issue": 5,
+      "nombre": "Preparar organización, personas, equipos y espacios ficticios",
+      "horas": 1.5,
+      "prioridad": 96,
+      "iteracion": 2,
+      "criterios": [
+        "Se preparan organización, personas, equipos, pertenencias y espacios ficticios sin crear cuentas al crear empleados.",
+        "El arranque normal mantiene las modificaciones y las bajas existentes."
+      ],
+      "estado": "En revisión",
+      "issue": 47,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/47"
+    },
+    {
+      "id": "I02-ET05-T02",
+      "parent": "ET05",
+      "parent_issue": 5,
+      "nombre": "Crear escenarios relativos de reserva, espera y vencimiento y su restablecimiento",
+      "horas": 1.5,
+      "prioridad": 96,
+      "iteracion": 2,
+      "criterios": [
+        "Los escenarios incluyen Carlos y Ana, zona llena, espera y pendiente vencida con fechas relativas.",
+        "El restablecimiento es explícito y se prueba en copia desechable; los escenarios no acreditan el circuito de reservas."
+      ],
+      "estado": "Por hacer",
+      "issue": 48,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/48"
+    },
+    {
+      "id": "I02-ET05-T03",
+      "parent": "ET05",
+      "parent_issue": 5,
+      "nombre": "Probar inicialización idempotente y conservación de operaciones",
+      "horas": 1,
+      "prioridad": 96,
+      "iteracion": 2,
+      "criterios": [
+        "Arranques repetidos no duplican entidades ni desplazan fechas ni deshacen modificaciones.",
+        "Se conserva la evidencia de inicialización y reinicio del paquete de esta iteración."
+      ],
+      "estado": "Por hacer",
+      "issue": 49,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/49"
+    },
+    {
+      "id": "I02-HU01-T01",
+      "parent": "HU01",
+      "parent_issue": 6,
+      "nombre": "Comprobar conservación de cambios de organización y empleados tras reiniciar",
+      "horas": 0.5,
+      "prioridad": 95,
+      "iteracion": 2,
+      "criterios": [
+        "Los cambios de organización y empleados permanecen tras detener y reiniciar el paquete.",
+        "Los identificadores y las relaciones se conservan sin duplicados."
+      ],
+      "estado": "Por hacer",
+      "issue": 50,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/50"
+    },
+    {
+      "id": "I02-HU01-T02",
+      "parent": "HU01",
+      "parent_issue": 6,
+      "nombre": "Revisar el paquete y sus recursos locales tras incorporar los catálogos",
+      "horas": 1,
+      "prioridad": 95,
+      "iteracion": 2,
+      "criterios": [
+        "El paquete incluye sus recursos y dependencias de ejecución y arranca desde una carpeta con escritura.",
+        "Los límites de la prueba, la versión y los pasos se registran; la prueba en Windows limpio no se declara superada mientras siga pendiente."
+      ],
+      "estado": "Por hacer",
+      "issue": 51,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/51"
+    },
+    {
+      "id": "I02-HU03-T01",
+      "parent": "HU03",
+      "parent_issue": 8,
+      "nombre": "Contrastar perfiles, tareas y relaciones parametrizables con el modelo completo",
+      "horas": 0.5,
+      "prioridad": 93,
+      "iteracion": 2,
+      "criterios": [
+        "La matriz distingue cuenta, empleado, rol y relaciones previstas del modelo completo.",
+        "Los veinte mantenimientos de diseño no incorporan interfaces de administración programadas."
+      ],
+      "estado": "Por hacer",
+      "issue": 52,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/52"
+    },
+    {
+      "id": "I02-HU03-T02",
+      "parent": "HU03",
+      "parent_issue": 8,
+      "nombre": "Aplicar permisos en servidor a los nuevos mantenimientos",
+      "horas": 1,
+      "prioridad": 93,
+      "iteracion": 2,
+      "criterios": [
+        "El servidor restringe a administración las consultas y escrituras de organización y empleados.",
+        "Una petición con el perfil empleado no obtiene datos restringidos ni cambia la base."
+      ],
+      "estado": "Por hacer",
+      "issue": 53,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/53"
+    },
+    {
+      "id": "I02-HU03-T03",
+      "parent": "HU03",
+      "parent_issue": 8,
+      "nombre": "Probar acceso directo y rechazo de operaciones con el perfil empleado",
+      "horas": 1,
+      "prioridad": 93,
+      "iteracion": 2,
+      "criterios": [
+        "Se prueban peticiones directas con sesión y token de formulario válidos para ambos perfiles.",
+        "Los rechazos se verifican también en persistencia."
+      ],
+      "estado": "Por hacer",
+      "issue": 54,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/54"
+    },
+    {
+      "id": "I02-HU04-T01",
+      "parent": "HU04",
+      "parent_issue": 9,
+      "nombre": "Construir alta, lista, detalle, modificación y baja lógica",
+      "horas": 2,
+      "prioridad": 92,
+      "iteracion": 2,
+      "criterios": [
+        "Alta, lista, detalle, modificación y baja lógica de organización disponibles para Ana.",
+        "El nombre procede de la persistencia y se conserva tras reiniciar."
+      ],
+      "estado": "Por hacer",
+      "issue": 55,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/55"
+    },
+    {
+      "id": "I02-HU04-T02",
+      "parent": "HU04",
+      "parent_issue": 9,
+      "nombre": "Validar organización activa y bloqueo de bajas con relaciones",
+      "horas": 1.5,
+      "prioridad": 92,
+      "iteracion": 2,
+      "criterios": [
+        "Se impide una segunda organización activa y se validan los obligatorios.",
+        "La baja con relaciones activas se bloquea; sin dependencias, la baja lógica conserva el historial."
+      ],
+      "estado": "Por hacer",
+      "issue": 56,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/56"
+    },
+    {
+      "id": "I02-HU04-T03",
+      "parent": "HU04",
+      "parent_issue": 9,
+      "nombre": "Probar datos inválidos, nombre persistido y reinicio",
+      "horas": 1.5,
+      "prioridad": 92,
+      "iteracion": 2,
+      "criterios": [
+        "Datos inválidos conservan el estado anterior y muestran errores comprensibles.",
+        "El reinicio conserva nombre, identificador y resultado de la baja."
+      ],
+      "estado": "Por hacer",
+      "issue": 57,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/57"
+    },
+    {
+      "id": "I02-HU05-T01",
+      "parent": "HU05",
+      "parent_issue": 10,
+      "nombre": "Construir alta, lista, detalle, modificación y baja lógica",
+      "horas": 2,
+      "prioridad": 91,
+      "iteracion": 2,
+      "criterios": [
+        "Alta, lista, detalle, modificación y baja lógica de empleados disponibles para Ana.",
+        "El empleado se guarda independientemente de las dos cuentas precargadas."
+      ],
+      "estado": "Por hacer",
+      "issue": 58,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/58"
+    },
+    {
+      "id": "I02-HU05-T02",
+      "parent": "HU05",
+      "parent_issue": 10,
+      "nombre": "Validar obligatorios, duplicados y relaciones activas",
+      "horas": 2,
+      "prioridad": 91,
+      "iteracion": 2,
+      "criterios": [
+        "Se rechazan obligatorios ausentes e identificadores duplicados, también frente a conflictos simultáneos.",
+        "Una solicitud activa bloquea la baja y una persona sin dependencias sirve de control."
+      ],
+      "estado": "Por hacer",
+      "issue": 59,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/59"
+    },
+    {
+      "id": "I02-HU05-T03",
+      "parent": "HU05",
+      "parent_issue": 10,
+      "nombre": "Probar historial, persistencia y separación entre empleado y cuenta",
+      "horas": 2,
+      "prioridad": 91,
+      "iteracion": 2,
+      "criterios": [
+        "El historial y la persistencia mantienen las referencias después de las operaciones y del reinicio.",
+        "El alta de empleado no crea credenciales; se conserva el rechazo de acceso de Carlos."
+      ],
+      "estado": "Por hacer",
+      "issue": 60,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/60"
+    },
+    {
+      "id": "I01-GE02-APORTE",
+      "parent": "GE02",
+      "parent_issue": 2,
+      "nombre": "Trabajo de gestión de esta iteración — primera iteración",
+      "horas": 3,
+      "prioridad": 99,
+      "iteracion": 1,
+      "criterios": [
+        "Aportación del 25–30/11 ya documentada en el cierre I01.1; se vinculan únicamente las evidencias existentes.",
+        "El elemento general mantiene los criterios pendientes y sus PH sin duplicarlos."
+      ],
+      "estado": "Hecho",
+      "registro_retrospectivo": "Incidencia creada el 2/12 para individualizar la aportación histórica; no representa desarrollo nuevo ni modifica las fechas de las pruebas o de los PDF enviados.",
+      "issue": 61,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/61"
+    },
+    {
+      "id": "I01-ET02-APORTE",
+      "parent": "ET02",
+      "parent_issue": 4,
+      "nombre": "Aportación parcial al modelo completo — primera iteración",
+      "horas": 0.75,
+      "prioridad": 97,
+      "iteracion": 1,
+      "criterios": [
+        "Aportación del 25–30/11 ya documentada en el cierre I01.1; se vinculan únicamente las evidencias existentes.",
+        "El elemento general mantiene los criterios pendientes y sus PH sin duplicarlos."
+      ],
+      "estado": "Hecho",
+      "registro_retrospectivo": "Incidencia creada el 2/12 para individualizar la aportación histórica; no representa desarrollo nuevo ni modifica las fechas de las pruebas o de los PDF enviados.",
+      "issue": 62,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/62"
+    },
+    {
+      "id": "I01-ET05-APORTE",
+      "parent": "ET05",
+      "parent_issue": 5,
+      "nombre": "Aportación parcial a los datos de demostración — primera iteración",
+      "horas": 0.75,
+      "prioridad": 96,
+      "iteracion": 1,
+      "criterios": [
+        "Aportación del 25–30/11 ya documentada en el cierre I01.1; se vinculan únicamente las evidencias existentes.",
+        "El elemento general mantiene los criterios pendientes y sus PH sin duplicarlos."
+      ],
+      "estado": "Hecho",
+      "registro_retrospectivo": "Incidencia creada el 2/12 para individualizar la aportación histórica; no representa desarrollo nuevo ni modifica las fechas de las pruebas o de los PDF enviados.",
+      "issue": 63,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/63"
+    },
+    {
+      "id": "I01-HU01-APORTE",
+      "parent": "HU01",
+      "parent_issue": 6,
+      "nombre": "Aportación parcial al arranque y persistencia — primera iteración",
+      "horas": 3.25,
+      "prioridad": 95,
+      "iteracion": 1,
+      "criterios": [
+        "Aportación del 25–30/11 ya documentada en el cierre I01.1; se vinculan únicamente las evidencias existentes.",
+        "El elemento general mantiene los criterios pendientes y sus PH sin duplicarlos."
+      ],
+      "estado": "Hecho",
+      "registro_retrospectivo": "Incidencia creada el 2/12 para individualizar la aportación histórica; no representa desarrollo nuevo ni modifica las fechas de las pruebas o de los PDF enviados.",
+      "issue": 64,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/64"
+    },
+    {
+      "id": "I01-HU03-APORTE",
+      "parent": "HU03",
+      "parent_issue": 8,
+      "nombre": "Aportación parcial a los permisos del circuito — primera iteración",
+      "horas": 2.5,
+      "prioridad": 93,
+      "iteracion": 1,
+      "criterios": [
+        "Aportación del 25–30/11 ya documentada en el cierre I01.1; se vinculan únicamente las evidencias existentes.",
+        "El elemento general mantiene los criterios pendientes y sus PH sin duplicarlos."
+      ],
+      "estado": "Hecho",
+      "registro_retrospectivo": "Incidencia creada el 2/12 para individualizar la aportación histórica; no representa desarrollo nuevo ni modifica las fechas de las pruebas o de los PDF enviados.",
+      "issue": 65,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/65"
+    }
+  ]
+}

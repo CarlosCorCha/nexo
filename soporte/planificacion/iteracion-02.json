@@ -1,9 +1,9 @@
 {
-  "version": "0.7",
+  "version": "0.8",
   "fecha": "2026-11-27",
   "inicio": "2026-12-01",
-  "fin": "2026-12-10",
-  "estado": "Planificada; pendiente de inicio",
+  "fin": "2026-12-14",
+  "estado": "En curso; revisión personal prevista el 11 y cierre el 14/12",
   "objetivo": "Completar el modelo de dominio y los escenarios de demostración, e incorporar los mantenimientos de organización y empleados con persistencia, validaciones y autorización en servidor.",
   "horas_estimadas": 32,
   "elementos": [
@@ -161,9 +161,9 @@
   ],
   "dependencias": "ET02 debe aportar primero las entidades, relaciones, estados y restricciones persistentes necesarias. Los escenarios de reserva, espera y vencimiento de ET05 serán datos de prueba: permiten revisar inicialización, relaciones y bajas, pero no acreditan operaciones de reserva, confirmación, caducidad o asignación todavía sin implementar. La prueba de baja de empleado necesita una solicitud activa precargada; otra persona sin dependencias sirve de control. Después se implementa organización antes que empleados, con autorización en servidor. Si falta esa infraestructura, el criterio afectado conserva su remanente y se revisa su cierre previsto.",
   "limites": "Se incorporan dos de los cinco CRUD programados aprobados. Los veinte CRUD de diseño siguen sin programarse; no se añaden servicios cloud, registro de usuarios ni funcionalidades nuevas.",
-  "fecha_revision": "2026-11-30",
-  "plazo_aula": "2026-12-13",
-  "hoja_de_ruta": "../../docs/entregas/final-20261130.md#calendario-vigente",
+  "fecha_revision": "2026-12-02",
+  "plazo_aula": "2027-01-14",
+  "hoja_de_ruta": "../../docs/iteraciones/hoja-de-ruta.md",
   "puntos_control": [
     {
       "id": "C1",
@@ -203,7 +203,7 @@
     },
     {
       "id": "C3",
-      "fecha_prevista": "2026-12-10",
+      "fecha_prevista": "2026-12-14",
       "nombre": "Validación y cierre",
       "tareas": [
         "I02-HU01-T01",
@@ -211,19 +211,19 @@
         "I02-GE02-T02"
       ],
       "horas_estimadas": 4.5,
-      "resultado_esperado": "Persistencia y paquete revisados; informe, vídeo y planificación tercera preparados.",
+      "resultado_esperado": "Revisión personal desde el 11, correcciones, persistencia, paquete, vídeo operativo e informe; planificación siguiente presentada antes de su cierre.",
       "estado": "Previsto; pendiente de ejecución"
     }
   ],
   "nota_puntos_control": "Los controles organizan las diecinueve tareas existentes; no añaden trabajo ni horas. Son revisiones previstas dentro del 1–10/12, no jornadas diarias ni resultados ejecutados. La validación acompaña al desarrollo; el último control confirma el conjunto.",
-  "capacidad_y_estimacion": "La segunda iteración se reestima de 14 a 32 horas de esfuerzo previsto mediante el desglose de sus diecinueve tareas. Se mantienen fechas, objetivo y criterios. El modelo y diccionario pasan de 3 a 7 h, más 2 h para restricciones y migración; la construcción de cada CRUD pasa de 0,75 a 2 h y se amplía su validación. Se reutilizan la estructura Razor Pages, el estilo, Identity y la infraestructura de pruebas existentes; el dominio y sus reglas todavía requieren trabajo nuevo. Son estimaciones prospectivas, no horas realizadas ni una disponibilidad personal acreditada. La línea base de 14 h se conserva en el historial. Antes del desarrollo se contrastará la capacidad con las 32 h previstas; cualquier ajuste del compromiso registrará motivo y efecto, sin rebajar los criterios.",
+  "capacidad_y_estimacion": "Se mantienen las 19 tareas y 32 h estimadas revisadas el 30/11. La revisión del 2/12 amplía el cierre previsto al 14/12 y reserva la revisión personal para el 11. La disponibilidad de revisión es reducida del 3 al 10. Los controles técnicos pueden prepararse sin declarar aceptación personal anticipada. Las 14 h anteriores son la línea base histórica de estimación; las 32 h no equivalen a dedicación personal confirmada.",
   "registro_tiempo": "Desde el inicio de la segunda iteración se registrarán fecha, tarea, actividad, tiempo personal observado, resultado, impedimento y enlace a evidencia. La espera de herramientas y la duración de calendario se distinguirán del esfuerzo personal. Se revisará el registro al inicio y en C1, C2 y C3. El registro se crea vacío: no se asignan retrospectivamente horas a las tareas ni se anticipa trabajo futuro.",
   "riesgos": [
     {
       "id": "R1",
       "riesgo": "La estimación supera la capacidad disponible.",
       "deteccion": "Revisión inicial I02-GE02-T01, antes del desarrollo; seguimiento C1, C2 y C3.",
-      "respuesta": "Contrastar las 32 h previstas con capacidad disponible y ajustar el compromiso con trazabilidad si no cabe. Mantener fechas de esta planificación y criterios; conservar la línea base anterior de 14 h.",
+      "respuesta": "Mantener el esfuerzo previsto separado de la disponibilidad personal; comprobar progreso y capacidad antes de comprometer cierres. El cierre se revisa al 14/12 sin modificar los criterios ni atribuir horas retrospectivas.",
       "responsable": "Yo, como responsable del proyecto"
     },
     {
@@ -326,5 +326,30 @@
     "ruta": "reestimacion-02.json",
     "sha256": "e7d50f5ecc7b46a7916c7c96640eeb7b98411cbf06fcd64a1478498f8c1371d9"
   },
-  "revision_calendario_historica": "Se adelanta el cierre previsto del 13 al 10 de diciembre para disponer de una tercera iteración de siete días, del 11 al 17, y respetar el parón del 18/12 al 6/1. No cambia la selección, las tareas ni las catorce horas estimadas."
+  "revision_calendario_historica": "Se adelanta el cierre previsto del 13 al 10 de diciembre para disponer de una tercera iteración de siete días, del 11 al 17, y respetar el parón del 18/12 al 6/1. No cambia la selección, las tareas ni las catorce horas estimadas.",
+  "inicio_real": "2026-12-02",
+  "linea_base_presentada": {
+    "fecha_presentacion": "2026-11-30",
+    "version": "0.7",
+    "inicio": "2026-12-01",
+    "fin": "2026-12-10",
+    "horas_estimadas": 32,
+    "tareas": 19,
+    "archivo_historico": "../evidencias/I01.1/historico/iteracion-02-presentada-20261130.json"
+  },
+  "ajuste_20261202": {
+    "motivo": "Adaptación de la capacidad de revisión y aplicación del feedback metodológico.",
+    "confirmacion_usuario": "Revisar el 11 y cerrar el 14",
+    "revision_personal_prevista": "2026-12-11",
+    "cierre_previsto": "2026-12-14",
+    "estimaciones_y_criterios_sin_cambios": true,
+    "duracion": "La duración se define para el proyecto; no hay un intervalo obligatorio impuesto por la asignatura.",
+    "registro_horas": "Las 32 h son estimaciones. La dedicación personal de esta iteración se registrará cuando se confirme; no se atribuyen horas personales a la automatización."
+  },
+  "revision_personal": {
+    "fecha_prevista": "2026-12-11",
+    "estado": "Pendiente",
+    "recorrido": "Organización y empleados con ambos perfiles, validaciones, bajas, duplicados y reinicio; preparar una demostración real del incremento."
+  },
+  "nota_granularidad": "Cada una de las 19 tareas tiene su incidencia de iteración, vinculada al elemento aprobado. El elemento general no se asigna simultáneamente a varios sprints. Cerrar una aportación parcial no cierra el elemento padre ni añade PH al total."
 }

@@ -1,0 +1,288 @@
+{
+  "version": "0.1",
+  "fecha": "2026-12-02",
+  "estado": "Modelo inicial para revisión; implementación de los mantenimientos y reglas del circuito pendiente",
+  "mantenimientos": [
+    {
+      "codigo": "C01",
+      "mantenimiento": "Organización",
+      "alcance_crud": "Programa",
+      "historia": "HU04",
+      "tablas": "Organizations",
+      "claves_candidatas": "Id",
+      "dependencias_funcionales": "Id → Name, IsActive, Revision",
+      "decision": "Una organización activa como máximo; nombre obligatorio.",
+      "persistencia_prototipo": true
+    },
+    {
+      "codigo": "C02",
+      "mantenimiento": "Sedes",
+      "alcance_crud": "Diseño",
+      "historia": "HU25",
+      "tablas": "Sites",
+      "claves_candidatas": "Id; (OrganizationId, Code)",
+      "dependencias_funcionales": "Id → OrganizationId, Code, Name, TimeZoneId, IsActive",
+      "decision": "Pertenece a una organización; no repite sus datos.",
+      "persistencia_prototipo": true
+    },
+    {
+      "codigo": "C03",
+      "mantenimiento": "Plantas",
+      "alcance_crud": "Diseño",
+      "historia": "HU25",
+      "tablas": "Floors",
+      "claves_candidatas": "Id; (SiteId, Code)",
+      "dependencias_funcionales": "Id → SiteId, Code, Name, IsActive",
+      "decision": "La organización se obtiene por la sede.",
+      "persistencia_prototipo": true
+    },
+    {
+      "codigo": "C04",
+      "mantenimiento": "Zonas",
+      "alcance_crud": "Diseño",
+      "historia": "HU25",
+      "tablas": "Zones",
+      "claves_candidatas": "Id; (FloorId, Code)",
+      "dependencias_funcionales": "Id → FloorId, Code, Name, IsActive",
+      "decision": "La sede se obtiene por la planta.",
+      "persistencia_prototipo": true
+    },
+    {
+      "codigo": "C05",
+      "mantenimiento": "Departamentos",
+      "alcance_crud": "Diseño",
+      "historia": "HU25",
+      "tablas": "Departments",
+      "claves_candidatas": "Id; (OrganizationId, Code)",
+      "dependencias_funcionales": "Id → OrganizationId, Code, Name, IsActive",
+      "decision": "La pertenencia a organización se valida también al asignar empleados.",
+      "persistencia_prototipo": true
+    },
+    {
+      "codigo": "C06",
+      "mantenimiento": "Empleados",
+      "alcance_crud": "Programa",
+      "historia": "HU05",
+      "tablas": "Employees",
+      "claves_candidatas": "Id; (OrganizationId, Code); UserAccountId cuando existe",
+      "dependencias_funcionales": "Id → OrganizationId, DepartmentId?, Code, DisplayName, Email, UserAccountId?, IsActive, Revision",
+      "decision": "Code se guarda en una única forma canónica: sin espacios extremos y en mayúsculas invariantes. La cuenta es opcional; el alta de empleado no crea credenciales.",
+      "persistencia_prototipo": true
+    },
+    {
+      "codigo": "C07",
+      "mantenimiento": "Equipos",
+      "alcance_crud": "Programa",
+      "historia": "HU06",
+      "tablas": "Teams",
+      "claves_candidatas": "Id; (OrganizationId, Code)",
+      "dependencias_funcionales": "Id → OrganizationId, Code, Name, IsActive, Revision",
+      "decision": "Sin listas de miembros dentro de un campo.",
+      "persistencia_prototipo": true
+    },
+    {
+      "codigo": "C08",
+      "mantenimiento": "Miembros de equipo",
+      "alcance_crud": "Diseño",
+      "historia": "HU26",
+      "tablas": "TeamMemberships",
+      "claves_candidatas": "Id; (TeamId, EmployeeId)",
+      "dependencias_funcionales": "Id → TeamId, EmployeeId, IsActive",
+      "decision": "Relación entre equipo y empleado; la coherencia organizativa corresponde al servicio de aplicación.",
+      "persistencia_prototipo": true
+    },
+    {
+      "codigo": "C09",
+      "mantenimiento": "Calendarios",
+      "alcance_crud": "Diseño",
+      "historia": "HU26",
+      "tablas": "Calendars / CalendarDays",
+      "claves_candidatas": "Id; (SiteId, Code)",
+      "dependencias_funcionales": "Id → SiteId, Code, Name, IsActive; (CalendarId, Weekday) → StartMinutes, EndMinutes",
+      "decision": "Diseño: días del calendario en filas auxiliares, no listas de valores.",
+      "persistencia_prototipo": false
+    },
+    {
+      "codigo": "C10",
+      "mantenimiento": "Disponibilidades",
+      "alcance_crud": "Diseño",
+      "historia": "HU26",
+      "tablas": "Availabilities",
+      "claves_candidatas": "Id; (EmployeeId, Day)",
+      "dependencias_funcionales": "Id → EmployeeId, Day, IsAvailable, StartMinutes?, EndMinutes?, Reason?",
+      "decision": "Diseño: excepciones diarias; el calendario ordinario se consulta por relación.",
+      "persistencia_prototipo": false
+    },
+    {
+      "codigo": "C11",
+      "mantenimiento": "Puestos",
+      "alcance_crud": "Programa",
+      "historia": "HU07",
+      "tablas": "Desks",
+      "claves_candidatas": "Id; Code; PositionKey",
+      "dependencias_funcionales": "Id → ZoneId, Code, PositionKey, IsEnabled, IsActive, Revision",
+      "decision": "La posición corresponde al SVG preparado; no almacena geometría editable.",
+      "persistencia_prototipo": true
+    },
+    {
+      "codigo": "C12",
+      "mantenimiento": "Salas",
+      "alcance_crud": "Diseño",
+      "historia": "HU27",
+      "tablas": "Rooms",
+      "claves_candidatas": "Id; (ZoneId, Code)",
+      "dependencias_funcionales": "Id → ZoneId, Code, Name, Capacity, IsActive",
+      "decision": "Diseño: capacidad positiva y pertenencia a una zona.",
+      "persistencia_prototipo": false
+    },
+    {
+      "codigo": "C13",
+      "mantenimiento": "Tipos de equipamiento",
+      "alcance_crud": "Diseño",
+      "historia": "HU27",
+      "tablas": "EquipmentTypes",
+      "claves_candidatas": "Id; (OrganizationId, Code)",
+      "dependencias_funcionales": "Id → OrganizationId, Code, Name, IsActive",
+      "decision": "Diseño: separa tipo y unidad de equipamiento.",
+      "persistencia_prototipo": false
+    },
+    {
+      "codigo": "C14",
+      "mantenimiento": "Elementos de equipamiento",
+      "alcance_crud": "Diseño",
+      "historia": "HU27",
+      "tablas": "EquipmentElements",
+      "claves_candidatas": "Id; SerialNumber",
+      "dependencias_funcionales": "Id → TypeId, SerialNumber, Name, IsActive",
+      "decision": "Diseño: una unidad referencia su tipo.",
+      "persistencia_prototipo": false
+    },
+    {
+      "codigo": "C15",
+      "mantenimiento": "Dotaciones",
+      "alcance_crud": "Diseño",
+      "historia": "HU27",
+      "tablas": "Endowments",
+      "claves_candidatas": "Id; ElementId para una dotación activa",
+      "dependencias_funcionales": "Id → ElementId, DeskId?, RoomId?, StartDate, EndDate?",
+      "decision": "Diseño: una dotación tiene exactamente un destino, puesto o sala; conserva su periodo.",
+      "persistencia_prototipo": false
+    },
+    {
+      "codigo": "C16",
+      "mantenimiento": "Solicitudes de reserva",
+      "alcance_crud": "Programa",
+      "historia": "HU10 HU11 HU12 HU13 HU14",
+      "tablas": "ReservationRequests",
+      "claves_candidatas": "Id; (EmployeeId, Day) activa; (DeskId, Day) asignada activa",
+      "dependencias_funcionales": "Id → EmployeeId, ZoneId, DeskId?, Day, Status, CreatedUtc, AssignedUtc?, ExpiresUtc?, Revision",
+      "decision": "Índices parciales conservan historial. La espera no ocupa puesto; la zona del puesto coincide con la solicitud.",
+      "persistencia_prototipo": true
+    },
+    {
+      "codigo": "C17",
+      "mantenimiento": "Series recurrentes",
+      "alcance_crud": "Diseño",
+      "historia": "HU28",
+      "tablas": "RecurringSeries / SeriesDays",
+      "claves_candidatas": "Id",
+      "dependencias_funcionales": "Id → EmployeeId, ZoneId, StartDate, EndDate, IsActive; (SeriesId, Weekday) → pertenencia",
+      "decision": "Diseño: días en relación auxiliar; las reservas generadas referencian su serie.",
+      "persistencia_prototipo": false
+    },
+    {
+      "codigo": "C18",
+      "mantenimiento": "Políticas de reserva",
+      "alcance_crud": "Diseño",
+      "historia": "HU28",
+      "tablas": "ReservationPolicies",
+      "claves_candidatas": "Id; (OrganizationId, Code)",
+      "dependencias_funcionales": "Id → OrganizationId, Code, Name, LeadDays, IsActive",
+      "decision": "Diseño: la asociación a sedes o zonas se resuelve por relación, sin duplicar la política.",
+      "persistencia_prototipo": false
+    },
+    {
+      "codigo": "C19",
+      "mantenimiento": "Jornadas",
+      "alcance_crud": "Diseño",
+      "historia": "HU29",
+      "tablas": "Workdays",
+      "claves_candidatas": "Id; (SiteId, Day)",
+      "dependencias_funcionales": "Id → SiteId, Day, StartMinutes, EndMinutes, IsActive",
+      "decision": "Diseño: jornada identificada por sede y fecha.",
+      "persistencia_prototipo": false
+    },
+    {
+      "codigo": "C20",
+      "mantenimiento": "Convocatorias",
+      "alcance_crud": "Diseño",
+      "historia": "HU29",
+      "tablas": "Invitations",
+      "claves_candidatas": "Id",
+      "dependencias_funcionales": "Id → WorkdayId, TeamId, Title, CreatedByUserId, IsActive",
+      "decision": "Diseño: vincula jornada y equipo.",
+      "persistencia_prototipo": false
+    },
+    {
+      "codigo": "C21",
+      "mantenimiento": "Participaciones",
+      "alcance_crud": "Diseño",
+      "historia": "HU29",
+      "tablas": "Participations",
+      "claves_candidatas": "Id; (InvitationId, EmployeeId)",
+      "dependencias_funcionales": "Id → InvitationId, EmployeeId, AttendanceStatus",
+      "decision": "Diseño: participación individual, sin lista de asistentes en la convocatoria.",
+      "persistencia_prototipo": false
+    },
+    {
+      "codigo": "C22",
+      "mantenimiento": "Reglas de asignación",
+      "alcance_crud": "Diseño",
+      "historia": "HU30",
+      "tablas": "AssignmentRules",
+      "claves_candidatas": "Id; (OrganizationId, Code)",
+      "dependencias_funcionales": "Id → OrganizationId, Code, Priority, Criterion, IsActive",
+      "decision": "Diseño: criterio y prioridad; el prototipo aplicará el orden aprobado, sin editor de reglas.",
+      "persistencia_prototipo": false
+    },
+    {
+      "codigo": "C23",
+      "mantenimiento": "Plantillas de avisos",
+      "alcance_crud": "Diseño",
+      "historia": "HU30",
+      "tablas": "NoticeTemplates",
+      "claves_candidatas": "Id; (OrganizationId, Code)",
+      "dependencias_funcionales": "Id → OrganizationId, Code, Kind, Subject, Body, IsActive",
+      "decision": "Diseño: texto de plantilla atómico; no sustituye a los avisos ya emitidos.",
+      "persistencia_prototipo": false
+    },
+    {
+      "codigo": "C24",
+      "mantenimiento": "Usuarios",
+      "alcance_crud": "Diseño",
+      "historia": "HU31",
+      "tablas": "AspNetUsers",
+      "claves_candidatas": "Id; NormalizedUserName",
+      "dependencias_funcionales": "Id → UserName, NormalizedUserName, DisplayName, Email, PasswordHash, SecurityStamp, LastAccessUtc, ...",
+      "decision": "Identity conserva credenciales; los datos laborales están en Employees. No se programa mantenimiento de usuarios.",
+      "persistencia_prototipo": true
+    },
+    {
+      "codigo": "C25",
+      "mantenimiento": "Perfiles funcionales",
+      "alcance_crud": "Diseño",
+      "historia": "HU31",
+      "tablas": "AspNetRoles / privilegios funcionales de diseño",
+      "claves_candidatas": "Id; NormalizedName",
+      "dependencias_funcionales": "Id → Name, NormalizedName, ConcurrencyStamp; (RoleId, ResourceId) → Permissions",
+      "decision": "Identity precarga Empleado y Administrador; las relaciones de permisos configurables pertenecen al diseño completo.",
+      "persistencia_prototipo": true
+    }
+  ],
+  "registros_auxiliares": [
+    "ReservationEvents",
+    "InternalNotices",
+    "ApplicationParameters"
+  ],
+  "normalizacion": "Las entidades con claves simples tienen atributos dependientes de su identificador; las claves naturales se restringen por unicidad. Las relaciones de muchos a muchos y las colecciones se separan. Los nombres de entidades referenciadas se obtienen mediante relaciones. El código de empleado tiene una sola representación canónica guardada; se evitan dependencias entre dos copias del mismo identificador."
+}

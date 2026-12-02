@@ -32,3 +32,9 @@ Las [fuentes documentales y evidencias](soporte/README.md) permiten profundizar 
 
 Priorizo el trabajo y contrasto el incremento con sus criterios de aceptación.
 Utilizo Codex para generar y revisar propuestas de implementación, pruebas y documentación y para ejecutar comprobaciones automatizadas.
+
+## Iteración en curso
+
+[Segunda iteración, revisión del 2/12](docs/iteraciones/iteracion-02.md): inicio real 2/12, revisión personal prevista 11/12 y cierre previsto 14/12. Se mantienen 19 tareas y 32 h estimadas. El [modelo de datos](docs/modelo-datos.md) y sus pruebas constituyen un avance inicial; los catálogos y el circuito conservan su trabajo pendiente.
+
+[Código de la segunda iteración en desarrollo](https://github.com/CarlosCorCha/nexo/tree/codex/iteracion-02-modelo). La referencia publicada I01.1 permanece separada.

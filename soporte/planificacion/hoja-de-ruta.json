@@ -1,0 +1,1872 @@
+{
+  "version": "1.1",
+  "prepared": "2026-11-28",
+  "scope_version": "1.4",
+  "items_total": 40,
+  "points_total": 121,
+  "verified_done_items": [
+    "ET01",
+    "GE01",
+    "HU02"
+  ],
+  "verified_done_points": 6,
+  "pause": {
+    "start": "2026-12-18",
+    "end": "2027-01-06",
+    "inclusive": true,
+    "planned_development": false,
+    "planned_submissions": false
+  },
+  "functional_freeze": "2027-01-20",
+  "internal_delivery_target": "2027-01-27",
+  "correction_reserve": {
+    "start": "2027-01-28",
+    "end": "2027-02-02",
+    "purpose": "Correcciones y feedback; sin nuevas funcionalidades previstas."
+  },
+  "official_final_deadline": null,
+  "official_final_deadline_note": "El plazo del informe final está pendiente de confirmación. La fecha del 2/12 mostrada en el aula no se trata como confirmada. Los informes intermedios constan con plazo general del 14/01/2027 en la captura aportada el 1/12.",
+  "capacity": {
+    "personal_hours_per_week_reference": [
+      6,
+      8
+    ],
+    "status": "Referencia provisional de mi propuesta; contrastaré la capacidad disponible al inicio de cada periodo.",
+    "meaning": "Disponibilidad para dirección, revisión y pruebas; no son horas personales registradas ni una equivalencia con el esfuerzo asistido."
+  },
+  "estimated_effort_hours": [
+    90,
+    114
+  ],
+  "estimation_rule": "Las dos primeras iteraciones conservan estimaciones por tarea. Las restantes usan rangos orientativos por paquetes, que se detallan al planificar cada iteración. No se convierten PH en horas ni se atribuyen a dedicación personal real.",
+  "iterations": [
+    {
+      "n": 1,
+      "name": "Base local y acceso",
+      "start": "2026-11-25",
+      "end": "2026-11-30",
+      "deadline": "2026-11-30",
+      "delivery": "Informe 1 y planificación 2",
+      "hours": [
+        16,
+        16
+      ],
+      "status": "Cerrada y presentada el 30/11",
+      "outcome": "Aplicación local con SQLite y dos perfiles; arranque, permisos y reinicio comprobados.",
+      "gate": "ZIP ejecutable y criterios de acceso comprobados; informe, revisión y vídeo del cierre.",
+      "packages": [
+        [
+          "Trabajo detallado de la primera planificación",
+          16,
+          16
+        ]
+      ],
+      "duration_days": 6,
+      "contributions": [
+        "GE01",
+        "GE02",
+        "ET01",
+        "ET02",
+        "ET05",
+        "HU01",
+        "HU02",
+        "HU03"
+      ],
+      "target_closures": [
+        "GE01",
+        "ET01",
+        "HU02"
+      ],
+      "points_target_closure": 6
+    },
+    {
+      "n": 2,
+      "name": "Modelo y primeros catálogos",
+      "start": "2026-12-01",
+      "end": "2026-12-14",
+      "deadline": "2027-01-14",
+      "delivery": "Informe 2 y planificación 3",
+      "hours": [
+        32,
+        32
+      ],
+      "status": "En curso",
+      "outcome": "Modelo completo, diccionario, datos de demostración y mantenimientos de organización y empleados.",
+      "gate": "Modelo de veinticinco mantenimientos y dos CRUD comprobados con permisos, errores y reinicio.",
+      "packages": [
+        [
+          "Trabajo detallado de la segunda planificación",
+          32,
+          32
+        ]
+      ],
+      "duration_days": 14,
+      "contributions": [
+        "GE02",
+        "ET02",
+        "ET05",
+        "HU01",
+        "HU03",
+        "HU04",
+        "HU05"
+      ],
+      "target_closures": [
+        "ET02",
+        "ET05",
+        "HU04",
+        "HU05"
+      ],
+      "points_target_closure": 13,
+      "actual_start": "2026-12-02"
+    },
+    {
+      "n": 3,
+      "name": "Primer circuito visual de reservas",
+      "start": null,
+      "end": null,
+      "deadline": "2027-01-14",
+      "delivery": "Informe 3 y planificación 4",
+      "hours": [
+        18,
+        24
+      ],
+      "status": "Previsión funcional pendiente de calendarizar tras el cierre de la segunda iteración",
+      "outcome": "Equipos y puestos; primera reserva persistida y confirmación; plano y compañeros; primeros modelos de interfaces.",
+      "gate": "Carlos y Ana reservan sobre datos reales; el plano coincide con las consultas, hay control de conflictos y prueba local sin Internet.",
+      "packages": [
+        [
+          "Catálogos de equipos y puestos",
+          3,
+          4
+        ],
+        [
+          "Reserva, confirmación e integridad",
+          5,
+          7
+        ],
+        [
+          "Plano y consulta de compañeros",
+          4,
+          6
+        ],
+        [
+          "Diseño de los módulos e inventario de interfaces",
+          3,
+          4
+        ],
+        [
+          "Pruebas y preparación del cierre",
+          3,
+          3
+        ]
+      ],
+      "duration_days": null,
+      "contributions": [
+        "GE02",
+        "HU01",
+        "HU03",
+        "HU17",
+        "HU10",
+        "HU23",
+        "HU06",
+        "HU07",
+        "HU08",
+        "HU09",
+        "HU14",
+        "HU22",
+        "HU25",
+        "HU26",
+        "HU27",
+        "ET03",
+        "ET06"
+      ],
+      "target_closures": [
+        "HU01",
+        "HU06",
+        "HU07",
+        "HU08",
+        "HU09",
+        "HU10",
+        "HU14",
+        "HU23",
+        "HU25",
+        "HU26",
+        "HU27"
+      ],
+      "points_target_closure": 32
+    },
+    {
+      "n": 4,
+      "name": "Ciclo completo y automatismos",
+      "start": null,
+      "end": null,
+      "deadline": "2027-01-14",
+      "delivery": "Informe de la cuarta iteración y planificación siguiente; actividad pendiente de publicación",
+      "hours": [
+        20,
+        28
+      ],
+      "status": "Previsión funcional pendiente de calendarizar tras el cierre de la segunda iteración",
+      "outcome": "Edición, cancelación, espera, caducidad y asignación automática; eventos, resguardo y diseño de informes.",
+      "gate": "Reloj controlado, reinicio, orden de espera, transacciones e idempotencia comprobados; cinco CRUD completos.",
+      "packages": [
+        [
+          "Edición, cancelación y espera",
+          5,
+          7
+        ],
+        [
+          "Plazos y caducidad",
+          3,
+          4
+        ],
+        [
+          "Asignación y concurrencia",
+          5,
+          7
+        ],
+        [
+          "Eventos y recuperación",
+          2,
+          3
+        ],
+        [
+          "Diseño del circuito y de informes",
+          2,
+          3
+        ],
+        [
+          "Pruebas y cierre",
+          3,
+          4
+        ]
+      ],
+      "duration_days": null,
+      "contributions": [
+        "GE02",
+        "HU03",
+        "HU17",
+        "HU11",
+        "HU12",
+        "HU13",
+        "HU15",
+        "HU16",
+        "ET04",
+        "HU21",
+        "HU22",
+        "HU28",
+        "HU29",
+        "HU30",
+        "HU31",
+        "ET03",
+        "ET06"
+      ],
+      "target_closures": [
+        "HU11",
+        "HU12",
+        "HU13",
+        "HU15",
+        "HU16",
+        "HU17",
+        "HU21",
+        "HU28",
+        "HU30",
+        "ET04"
+      ],
+      "points_target_closure": 31
+    },
+    {
+      "n": 5,
+      "name": "Informes y diseño completo",
+      "start": null,
+      "end": null,
+      "deadline": "2027-01-14",
+      "delivery": "Informe de la quinta iteración y planificación siguiente; actividad pendiente de publicación",
+      "hours": [
+        14,
+        20
+      ],
+      "status": "Previsión funcional pendiente de calendarizar tras el cierre de la segunda iteración",
+      "outcome": "Dos informes y dos indicadores; diseño de los veinte CRUD restantes y cobertura de interfaces; candidato de evaluación.",
+      "gate": "Totales y ejemplo del 50 % verificados; modelo, permisos y accesibilidad contrastados; interfaces modeladas iguales o superiores al 50 %.",
+      "packages": [
+        [
+          "Informes e indicadores",
+          5,
+          7
+        ],
+        [
+          "Diseño pendiente y cobertura de interfaces",
+          4,
+          6
+        ],
+        [
+          "Permisos, accesibilidad y paquete",
+          3,
+          4
+        ],
+        [
+          "Pruebas y cierre",
+          2,
+          3
+        ]
+      ],
+      "duration_days": null,
+      "contributions": [
+        "GE02",
+        "HU03",
+        "HU18",
+        "HU19",
+        "HU20",
+        "HU22",
+        "HU24",
+        "HU29",
+        "HU31",
+        "ET03",
+        "ET06"
+      ],
+      "target_closures": [
+        "HU03",
+        "HU18",
+        "HU19",
+        "HU20",
+        "HU22",
+        "HU24",
+        "HU29",
+        "HU31",
+        "ET03"
+      ],
+      "points_target_closure": 28
+    },
+    {
+      "n": 6,
+      "name": "Validación y entrega",
+      "start": null,
+      "end": null,
+      "deadline": "2027-01-14",
+      "delivery": "Cierre de la sexta iteración y entrega final; canal y plazo del aula pendientes de publicación",
+      "hours": [
+        8,
+        12
+      ],
+      "status": "Previsión funcional pendiente de calendarizar tras el cierre de la segunda iteración",
+      "outcome": "Pruebas integradas, trazabilidad final, manuales, vídeo y ZIP con fuentes y documentación.",
+      "gate": "Guion completo sobre un ZIP limpio, fuentes reproducibles y evidencia de todos los criterios antes de presentar.",
+      "packages": [
+        [
+          "Validación integrada",
+          3,
+          5
+        ],
+        [
+          "Documentación y montaje final",
+          2,
+          3
+        ],
+        [
+          "Vídeo, demostración y revisión",
+          3,
+          4
+        ]
+      ],
+      "duration_days": null,
+      "contributions": [
+        "GE02",
+        "ET06",
+        "GE03"
+      ],
+      "target_closures": [
+        "GE02",
+        "ET06",
+        "GE03"
+      ],
+      "points_target_closure": 11
+    }
+  ],
+  "assignments": [
+    {
+      "id": "GE01",
+      "title": "Repositorio y tablero de seguimiento",
+      "priority": 100,
+      "points": 1,
+      "kind": "Gestión",
+      "scope": "Soporte",
+      "dependencies": [],
+      "criteria": [
+        "El repositorio contiene las fuentes y las instrucciones; el tablero registra identificador, prioridad, estimación, criterio de aceptación, responsable y estado de cada elemento.",
+        "Se dispone de columnas Por hacer, En curso, En revisión y Hecho; las tareas se vinculan a su historia y los enlaces reales se incorporan cuando estén creados."
+      ],
+      "contributions": [
+        1
+      ],
+      "target_iteration": 1,
+      "target_date": "2026-11-30",
+      "issue": 1,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/1",
+      "verified_done_at_cutoff": true
+    },
+    {
+      "id": "GE02",
+      "title": "Planificación y revisión de iteraciones",
+      "priority": 99,
+      "points": 3,
+      "kind": "Gestión",
+      "scope": "Soporte",
+      "dependencies": [
+        "GE01"
+      ],
+      "criteria": [
+        "Cada planificación fija objetivo, fechas, historias seleccionadas, tareas estimadas en horas y dedicación real; se mantiene un registro breve del trabajo y los impedimentos.",
+        "Cada cierre incluye informe, vídeo de cinco minutos, revisión, retrospectiva y próxima iteración. Un cambio de alcance registra motivo, efecto y aprobación cuando corresponda."
+      ],
+      "contributions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "target_iteration": 6,
+      "target_date": "2027-01-27",
+      "issue": 2,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/2",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "ET01",
+      "title": "Arquitectura y contratos internos",
+      "priority": 98,
+      "points": 2,
+      "kind": "Técnica",
+      "scope": "Soporte",
+      "dependencies": [
+        "GE01"
+      ],
+      "criteria": [
+        "Existe un diagrama con navegador, servidor local, SQLite y procesos periódicos, indicando responsabilidades y llamadas.",
+        "Se documentan entradas, resultados y errores de reserva, confirmación, cancelación y asignación, así como sus límites transaccionales."
+      ],
+      "contributions": [
+        1
+      ],
+      "target_iteration": 1,
+      "target_date": "2026-11-30",
+      "issue": 3,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/3",
+      "verified_done_at_cutoff": true
+    },
+    {
+      "id": "ET02",
+      "title": "Modelo completo y restricciones de datos",
+      "priority": 97,
+      "points": 5,
+      "kind": "Técnica",
+      "scope": "Soporte",
+      "dependencies": [
+        "ET01"
+      ],
+      "criteria": [
+        "El modelo cubre los veinticinco mantenimientos, relaciones, estados, eventos y asignaciones, con claves, cardinalidades y justificación de las tres primeras formas normales.",
+        "El diccionario de datos y las restricciones explican unicidad activa por empleado y puesto, bajas lógicas y puesto opcional en espera; las migraciones crean la base del prototipo."
+      ],
+      "contributions": [
+        1,
+        2
+      ],
+      "target_iteration": 2,
+      "target_date": "2026-12-10",
+      "issue": 4,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/4",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "ET05",
+      "title": "Datos ficticios y escenarios de demostración",
+      "priority": 96,
+      "points": 3,
+      "kind": "Técnica",
+      "scope": "Soporte",
+      "dependencies": [
+        "ET02"
+      ],
+      "criteria": [
+        "Se precargan cuentas y perfiles, equipos y pertenencias, ubicaciones y relaciones auxiliares; Carlos y Ana aparecen en los escenarios del equipo.",
+        "Un restablecimiento explícito crea escenarios relativos al día de ejecución: reserva futura, zona llena con espera y pendiente ya vencida. El arranque normal no borra operaciones ni desplaza sus fechas."
+      ],
+      "contributions": [
+        1,
+        2
+      ],
+      "target_iteration": 2,
+      "target_date": "2026-12-10",
+      "issue": 5,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/5",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU01",
+      "title": "Arranque local y persistencia",
+      "priority": 95,
+      "points": 2,
+      "kind": "No funcional",
+      "scope": "Programa",
+      "dependencies": [
+        "ET01",
+        "ET02",
+        "ET05"
+      ],
+      "criteria": [
+        "Dada una carpeta con escritura, al iniciar la aplicación se abre la página local y se utiliza SQLite; el servidor solo escucha en la interfaz de bucle local.",
+        "Tras guardar una operación válida y reiniciar, permanecen los mismos datos e identificadores; un segundo arranque no duplica los datos iniciales.",
+        "Sin conexión a Internet, se cargan la interfaz, los estilos y el plano; un puerto ocupado produce un mensaje comprensible y no cierra otros procesos."
+      ],
+      "contributions": [
+        1,
+        2,
+        3
+      ],
+      "target_iteration": 3,
+      "target_date": "2026-12-17",
+      "issue": 6,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/6",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU02",
+      "title": "Inicio y cierre de sesión",
+      "priority": 94,
+      "points": 3,
+      "kind": "No funcional",
+      "scope": "Programa",
+      "dependencies": [
+        "HU01"
+      ],
+      "criteria": [
+        "Las credenciales válidas de empleado y administrador abren su área; una contraseña incorrecta no inicia sesión y muestra un error sin revelar datos de la cuenta.",
+        "Al cerrar sesión, una petición posterior a una función protegida exige autenticación, también mediante acceso directo a su dirección.",
+        "Las contraseñas se almacenan mediante el hash de Identity; las acciones de cambio exigen una sesión válida y protección frente a peticiones falsificadas."
+      ],
+      "contributions": [
+        1
+      ],
+      "target_iteration": 1,
+      "target_date": "2026-11-30",
+      "issue": 7,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/7",
+      "verified_done_at_cutoff": true
+    },
+    {
+      "id": "HU03",
+      "title": "Permisos según el perfil",
+      "priority": 93,
+      "points": 3,
+      "kind": "No funcional",
+      "scope": "Programa",
+      "dependencies": [
+        "HU02"
+      ],
+      "criteria": [
+        "Un empleado puede operar sobre sus solicitudes y consultar las reservas de su equipo; el administrador accede a catálogos, solicitudes e informes globales.",
+        "Al cambiar en una petición el identificador de una solicitud ajena, el servidor rechaza la modificación; ocultar el botón no es la única protección.",
+        "Un empleado no accede a catálogos ni informes globales mediante una URL directa; la respuesta no expone datos restringidos."
+      ],
+      "contributions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "target_iteration": 5,
+      "target_date": "2027-01-20",
+      "issue": 8,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/8",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU04",
+      "title": "Datos generales de la organización",
+      "priority": 92,
+      "points": 2,
+      "kind": "Funcional",
+      "scope": "Programa",
+      "dependencies": [
+        "HU03",
+        "ET02"
+      ],
+      "criteria": [
+        "Se puede crear la organización cuando no existe una activa, consultar lista y detalle, modificar sus datos y solicitar su baja lógica; la demostración utiliza una sola organización activa.",
+        "Una baja con relaciones activas se bloquea con una explicación; una entrada inválida no se guarda y no altera los datos anteriores.",
+        "El nombre mostrado se obtiene de los datos persistidos; al modificarlo y reiniciar se conserva el cambio, sin editar el código."
+      ],
+      "contributions": [
+        2
+      ],
+      "target_iteration": 2,
+      "target_date": "2026-12-10",
+      "issue": 9,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/9",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU05",
+      "title": "Mantenimiento de empleados",
+      "priority": 91,
+      "points": 3,
+      "kind": "Funcional",
+      "scope": "Programa",
+      "dependencies": [
+        "HU04"
+      ],
+      "criteria": [
+        "Las altas, la consulta de lista y detalle, las modificaciones y las bajas lógicas persisten; se validan los campos obligatorios y los identificadores duplicados.",
+        "Una baja que comprometa solicitudes activas se rechaza; las referencias históricas conservan el nombre o identificador necesario para su consulta.",
+        "Crear un empleado no crea una cuenta de acceso ni una pantalla de gestión de usuarios: las cuentas de demostración se precargan."
+      ],
+      "contributions": [
+        2
+      ],
+      "target_iteration": 2,
+      "target_date": "2026-12-10",
+      "issue": 10,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/10",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU17",
+      "title": "Trazabilidad y avisos internos",
+      "priority": 90,
+      "points": 3,
+      "kind": "No funcional",
+      "scope": "Programa",
+      "dependencies": [
+        "HU03",
+        "ET05"
+      ],
+      "criteria": [
+        "Los cambios relevantes guardan instante, solicitud, acción y usuario o proceso responsable; el historial permite seguir el estado anterior y el resultante.",
+        "Las caducidades y asignaciones generan eventos y avisos internos persistentes sin duplicados. Su registro se comprueba en los escenarios de prueba; no se requiere un buzón independiente ni gestión de avisos.",
+        "El historial global del circuito se consulta con el perfil administrador; el empleado no accede a esa consulta. No se exponen contraseñas ni datos de autenticación."
+      ],
+      "contributions": [
+        3,
+        4
+      ],
+      "target_iteration": 4,
+      "target_date": "2027-01-13",
+      "issue": 11,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/11",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU10",
+      "title": "Crear y consultar solicitudes",
+      "priority": 89,
+      "points": 5,
+      "kind": "Funcional",
+      "scope": "Programa",
+      "dependencies": [
+        "HU03",
+        "HU17",
+        "ET05"
+      ],
+      "criteria": [
+        "Dado un puesto libre y habilitado, una solicitud válida guarda empleado, fecha, zona, puesto, estado Pendiente de confirmación y plazos; aparece en la consulta propia y persiste al reiniciar.",
+        "No se admite más de una solicitud activa por empleado y fecha ni más de una reserva activa por puesto y fecha; se rechazan jornadas terminadas.",
+        "La consulta propia permite ver solicitudes activas e historial con su identificador y estado; no autoriza cambios sobre solicitudes de otros empleados."
+      ],
+      "contributions": [
+        3
+      ],
+      "target_iteration": 3,
+      "target_date": "2026-12-17",
+      "issue": 12,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/12",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU23",
+      "title": "Errores e integridad concurrente",
+      "priority": 88,
+      "points": 3,
+      "kind": "No funcional",
+      "scope": "Programa",
+      "dependencies": [
+        "HU10",
+        "HU03"
+      ],
+      "criteria": [
+        "Con dos peticiones simultáneas de empleados distintos para el mismo puesto y fecha, solo una reserva queda activa; la otra recibe un conflicto comprensible.",
+        "Con el mismo empleado solicitando dos puestos en la misma fecha, solo se admite una solicitud activa. Un fallo antes de completar la transacción no deja cambios parciales.",
+        "Los errores de validación conservan los datos del formulario y señalan el problema; un fallo técnico no muestra trazas internas ni confirma una operación no guardada."
+      ],
+      "contributions": [
+        3
+      ],
+      "target_iteration": 3,
+      "target_date": "2026-12-17",
+      "issue": 13,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/13",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU06",
+      "title": "Mantenimiento de equipos",
+      "priority": 87,
+      "points": 2,
+      "kind": "Funcional",
+      "scope": "Programa",
+      "dependencies": [
+        "HU04"
+      ],
+      "criteria": [
+        "Se pueden crear equipos, consultar lista y detalle, modificar sus datos y darles baja lógica, validando nombre e identificador.",
+        "La baja de un equipo con relaciones activas se bloquea; los equipos inactivos no se ofrecen para nuevas operaciones.",
+        "La consulta muestra los miembros precargados de los equipos de demostración; esta entrega no incorpora su mantenimiento ni un editor de membresías."
+      ],
+      "contributions": [
+        3
+      ],
+      "target_iteration": 3,
+      "target_date": "2026-12-17",
+      "issue": 14,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/14",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU07",
+      "title": "Mantenimiento de puestos",
+      "priority": 86,
+      "points": 3,
+      "kind": "Funcional",
+      "scope": "Programa",
+      "dependencies": [
+        "HU04",
+        "ET05"
+      ],
+      "criteria": [
+        "Se puede crear un puesto en una posición disponible del SVG, consultar lista y detalle, modificar sus datos y darlo de baja lógica; código y posición son únicos.",
+        "El puesto se relaciona con una zona existente y su estado habilitado se guarda; no se admite asignar una posición inexistente del plano preparado.",
+        "Una baja o deshabilitación que deje reservas activas sin puesto válido se bloquea; el historial se conserva y no se añade edición de la geometría del plano."
+      ],
+      "contributions": [
+        3
+      ],
+      "target_iteration": 3,
+      "target_date": "2026-12-17",
+      "issue": 15,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/15",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU08",
+      "title": "Disponibilidad sobre el plano",
+      "priority": 85,
+      "points": 3,
+      "kind": "Funcional",
+      "scope": "Programa",
+      "dependencies": [
+        "HU07",
+        "HU03"
+      ],
+      "criteria": [
+        "Para la fecha elegida se muestran los dieciséis puestos y sus estados; la selección distingue puestos libres, reservados, confirmados y no disponibles.",
+        "Las solicitudes en espera no ocupan puestos; la disponibilidad considera las reservas pendientes de confirmación y confirmadas de esa jornada.",
+        "Si no hay plazas o no se pueden cargar los datos se muestra una explicación; un listado alternativo permite consultar los mismos puestos y estados."
+      ],
+      "contributions": [
+        3
+      ],
+      "target_iteration": 3,
+      "target_date": "2026-12-17",
+      "issue": 16,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/16",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU09",
+      "title": "Reservas de los compañeros",
+      "priority": 84,
+      "points": 2,
+      "kind": "Funcional",
+      "scope": "Programa",
+      "dependencies": [
+        "HU08",
+        "HU05",
+        "HU06"
+      ],
+      "criteria": [
+        "Para una fecha se identifican las reservas activas de los compañeros del equipo y sus puestos; cambiar la fecha actualiza plano y listado.",
+        "Los datos de demostración permiten localizar a Carlos en P06 y Ana en P08 y seleccionar P07, sin que esta consulta cambie ninguna reserva.",
+        "La consulta respeta la pertenencia precargada y los permisos; cuando el equipo no tiene reservas se muestra ese estado sin sugerir presencia física comprobada."
+      ],
+      "contributions": [
+        3
+      ],
+      "target_iteration": 3,
+      "target_date": "2026-12-17",
+      "issue": 17,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/17",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU11",
+      "title": "Modificar una solicitud",
+      "priority": 83,
+      "points": 3,
+      "kind": "Funcional",
+      "scope": "Programa",
+      "dependencies": [
+        "HU10",
+        "HU23"
+      ],
+      "criteria": [
+        "Solo se editan solicitudes activas antes de las 09:00 de su fecha original. El destino también debe corresponder a una jornada no iniciada; el cambio conserva el identificador y recalcula los plazos.",
+        "Si se solicita un puesto ocupado o no habilitado, o el cambio provoca un duplicado, el servidor lo rechaza y conserva íntegra la solicitud original.",
+        "Desde el inicio de la jornada no se permite esta edición ni se reabren solicitudes canceladas o caducadas. La confirmación y la cancelación mantienen sus propias reglas y permisos."
+      ],
+      "contributions": [
+        4
+      ],
+      "target_iteration": 4,
+      "target_date": "2027-01-13",
+      "issue": 18,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/18",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU12",
+      "title": "Cancelar una solicitud",
+      "priority": 82,
+      "points": 2,
+      "kind": "Funcional",
+      "scope": "Programa",
+      "dependencies": [
+        "HU10",
+        "HU17"
+      ],
+      "criteria": [
+        "Una solicitud activa propia pasa a Cancelada; si tenía puesto, este queda libre. El administrador puede actuar dentro de sus permisos.",
+        "La cancelación constituye la baja lógica del mantenimiento de solicitudes: no se elimina físicamente el historial y se registra quién realizó la acción.",
+        "Repetir la cancelación no genera otro cambio ni avisos duplicados; al liberar una plaza se solicita la comprobación de la espera compatible."
+      ],
+      "contributions": [
+        4
+      ],
+      "target_iteration": 4,
+      "target_date": "2027-01-13",
+      "issue": 19,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/19",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU13",
+      "title": "Solicitar una plaza en espera",
+      "priority": 81,
+      "points": 3,
+      "kind": "Funcional",
+      "scope": "Programa",
+      "dependencies": [
+        "HU10",
+        "HU23"
+      ],
+      "criteria": [
+        "Si no hay puesto libre en la zona solicitada, se guarda una única solicitud En espera con fecha, zona y momento de entrada; su puesto es nulo.",
+        "La solicitud puede consultarse y cancelarse; cuenta como activa para impedir otra solicitud del empleado en la misma fecha, pero no ocupa capacidad.",
+        "Si existe plaza libre compatible, se ofrece la reserva y no se crea una espera innecesaria. No se añade un mantenimiento separado para la lista de espera."
+      ],
+      "contributions": [
+        4
+      ],
+      "target_iteration": 4,
+      "target_date": "2027-01-13",
+      "issue": 20,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/20",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU14",
+      "title": "Confirmar el puesto reservado",
+      "priority": 80,
+      "points": 3,
+      "kind": "Funcional",
+      "scope": "Programa",
+      "dependencies": [
+        "HU10"
+      ],
+      "criteria": [
+        "En la fecha reservada, una pendiente asignada hasta las 09:00 se puede confirmar desde las 08:30 y antes de las 09:15; fuera de esa ventana se rechaza.",
+        "Los márgenes de treinta y quince minutos se guardan como parámetros. Si se asigna después de las 09:00, el vencimiento es asignación más quince minutos, sin superar las 18:00, según la hora local de la sede.",
+        "Una confirmación válida pasa a Confirmada y persiste. Repetirla no duplica eventos; el servidor valida el plazo aunque el proceso de caducidad aún no haya ejecutado su siguiente revisión."
+      ],
+      "contributions": [
+        3
+      ],
+      "target_iteration": 3,
+      "target_date": "2026-12-17",
+      "issue": 21,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/21",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU15",
+      "title": "Caducidad automática de solicitudes",
+      "priority": 79,
+      "points": 5,
+      "kind": "Automatismo",
+      "scope": "Programa",
+      "dependencies": [
+        "HU14",
+        "HU17"
+      ],
+      "criteria": [
+        "Al arrancar, antes de admitir nuevas reservas, y cada minuto con la aplicación abierta, las pendientes vencidas pasan a Caducada y liberan el puesto.",
+        "La espera caduca al terminar su jornada; las solicitudes confirmadas conservan su estado. Cada transición guarda un evento y un aviso interno.",
+        "Reejecutar el proceso sobre los mismos datos no duplica transiciones ni registros. Una prueba con reloj controlado cubre el instante exacto del vencimiento y el reinicio tras una parada."
+      ],
+      "contributions": [
+        4
+      ],
+      "target_iteration": 4,
+      "target_date": "2027-01-13",
+      "issue": 22,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/22",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU16",
+      "title": "Asignación automática desde espera",
+      "priority": 78,
+      "points": 5,
+      "kind": "Automatismo",
+      "scope": "Programa",
+      "dependencies": [
+        "HU13",
+        "HU12",
+        "HU15"
+      ],
+      "criteria": [
+        "Al arrancar, cada minuto y tras una cancelación, se atiende la primera espera compatible por fecha y zona, ordenada por entrada e identificador en caso de empate. Una nueva reserva no se adelanta a esa espera.",
+        "Se comprueban puesto habilitado y ausencia de otra solicitud activa del empleado, excluyendo la propia solicitud seleccionada. Si hay varios puestos, se usa el orden de código; no se asignan jornadas terminadas.",
+        "En una transacción se actualiza la misma solicitud a Pendiente de confirmación, con puesto y plazo, y se guardan asignación, evento y aviso. Dos ejecuciones simultáneas o repetidas no duplican la asignación."
+      ],
+      "contributions": [
+        4
+      ],
+      "target_iteration": 4,
+      "target_date": "2027-01-13",
+      "issue": 23,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/23",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "ET04",
+      "title": "Diseño de informes y métricas",
+      "priority": 77,
+      "points": 2,
+      "kind": "Técnica",
+      "scope": "Soporte",
+      "dependencies": [
+        "ET02"
+      ],
+      "criteria": [
+        "Se modelan ambos informes con campos, filtros, totales, procedencia de datos y permisos, incluyendo una salida sin resultados.",
+        "Se documentan las dos fórmulas estadísticas, el tratamiento del denominador cero y el juego de datos con resultados esperados del 50 % y 50 %."
+      ],
+      "contributions": [
+        4
+      ],
+      "target_iteration": 4,
+      "target_date": "2027-01-13",
+      "issue": 24,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/24",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU18",
+      "title": "Informe de utilización de puestos",
+      "priority": 76,
+      "points": 3,
+      "kind": "Informe",
+      "scope": "Programa",
+      "dependencies": [
+        "HU14",
+        "HU07",
+        "HU04",
+        "ET04"
+      ],
+      "criteria": [
+        "El informe muestra organización, filtros, capacidad habilitada y reservas pendientes o confirmadas por zona; los totales coinciden con los registros de la consulta.",
+        "La espera, las canceladas y las caducadas no se cuentan como puestos reservados; la salida identifica la fecha y las zonas incluidas.",
+        "Sin resultados se muestran cero reservas y la capacidad correspondiente, sin inventar datos. El informe solo está disponible para el perfil autorizado."
+      ],
+      "contributions": [
+        5
+      ],
+      "target_iteration": 5,
+      "target_date": "2027-01-20",
+      "issue": 25,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/25",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU19",
+      "title": "Informe de seguimiento de solicitudes",
+      "priority": 75,
+      "points": 3,
+      "kind": "Informe",
+      "scope": "Programa",
+      "dependencies": [
+        "HU15",
+        "HU16",
+        "HU17",
+        "ET04"
+      ],
+      "criteria": [
+        "La salida permite consultar por fecha y estado, mostrando solicitante, zona, puesto cuando exista y estado actual, junto con los eventos del circuito pertinentes.",
+        "Las confirmaciones, caducidades y asignaciones desde espera se corresponden con sus registros persistidos; una solicitud reasignada mantiene su identificador.",
+        "La consulta sin coincidencias muestra un estado vacío; el acceso directo de un empleado al informe global se rechaza."
+      ],
+      "contributions": [
+        5
+      ],
+      "target_iteration": 5,
+      "target_date": "2027-01-20",
+      "issue": 26,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/26",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU20",
+      "title": "Indicadores de reserva y confirmación",
+      "priority": 74,
+      "points": 2,
+      "kind": "Estadística",
+      "scope": "Programa",
+      "dependencies": [
+        "HU18",
+        "HU19"
+      ],
+      "criteria": [
+        "La tasa de reserva es (pendientes + confirmadas) / puestos habilitados; la tasa de confirmación es confirmadas / (pendientes + confirmadas), ambas en porcentaje y con los mismos filtros.",
+        "Con dos zonas de dos puestos, una pendiente y una confirmada en la primera y la segunda libre, el total muestra 50 % de reserva y 50 % de confirmación; una espera en la primera zona no altera las tasas.",
+        "Si un denominador vale cero se muestra Sin datos. Los indicadores no se presentan como una medición de presencia física."
+      ],
+      "contributions": [
+        5
+      ],
+      "target_iteration": 5,
+      "target_date": "2027-01-20",
+      "issue": 27,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/27",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU21",
+      "title": "Copia y recuperación de datos",
+      "priority": 73,
+      "points": 3,
+      "kind": "No funcional",
+      "scope": "Programa",
+      "dependencies": [
+        "HU01",
+        "HU17"
+      ],
+      "criteria": [
+        "Las instrucciones exigen detener la aplicación antes de copiar SQLite y los archivos de datos asociados que necesite; la copia conserva solicitudes, eventos y configuración.",
+        "Al restaurarla con la aplicación detenida y arrancar, los datos corresponden a la copia y vuelven a aplicarse los procesos de arranque previstos.",
+        "Se distingue restaurar una copia propia de restablecer la demostración; el procedimiento evita sobrescribir datos sin advertencia y describe cómo recuperar la situación anterior."
+      ],
+      "contributions": [
+        4
+      ],
+      "target_iteration": 4,
+      "target_date": "2027-01-13",
+      "issue": 28,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/28",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU22",
+      "title": "Accesibilidad de la interfaz",
+      "priority": 72,
+      "points": 3,
+      "kind": "No funcional",
+      "scope": "Programa",
+      "dependencies": [
+        "HU08",
+        "HU09",
+        "HU10"
+      ],
+      "criteria": [
+        "Acceso, filtros, selección de puesto y formulario se completan con teclado, con foco visible, orden previsible y etiquetas asociadas a sus campos.",
+        "Cada estado se identifica mediante texto o marcas además del color; el listado alternativo ofrece la misma disponibilidad y permite realizar la selección.",
+        "En ventana de escritorio y a 1280 píxeles de ancho, los controles y mensajes siguen siendo legibles; el plano conserva una alternativa usable si necesita desplazamiento."
+      ],
+      "contributions": [
+        3,
+        4,
+        5
+      ],
+      "target_iteration": 5,
+      "target_date": "2027-01-20",
+      "issue": 29,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/29",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU24",
+      "title": "Paquete autónomo de evaluación",
+      "priority": 71,
+      "points": 3,
+      "kind": "No funcional",
+      "scope": "Programa",
+      "dependencies": [
+        "HU01",
+        "HU20",
+        "HU21",
+        "HU22",
+        "HU23"
+      ],
+      "criteria": [
+        "El ZIP de Windows x64 incluye runtime, aplicación publicada, recursos locales, datos, INICIAR.cmd, LEEME.pdf, código fuente y documentación; se prueba en una carpeta nueva sin Internet ni SDK.",
+        "El LEEME explica credenciales, inicio, cierre, copia y restauración. La demostración prepara fechas relativas al día de ejecución y un vencimiento anterior, sin exigir esperar durante la evaluación.",
+        "Se puede seguir el guion de Carlos, Ana y P07, comprobar una reasignación y consultar ambos informes; el paquete no requiere cuentas de Azure ni Microsoft 365."
+      ],
+      "contributions": [
+        5
+      ],
+      "target_iteration": 5,
+      "target_date": "2027-01-20",
+      "issue": 30,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/30",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU25",
+      "title": "Estructura de sedes y zonas",
+      "priority": 70,
+      "points": 3,
+      "kind": "Funcional",
+      "scope": "Diseño",
+      "dependencies": [
+        "ET02"
+      ],
+      "criteria": [
+        "El diseño especifica alta, lista y detalle, modificación y baja de cada entidad, con campos obligatorios, organización propietaria y permisos.",
+        "Se documenta la jerarquía sede, planta y zona y la relación de departamentos; una baja con dependencias se bloquea o resuelve mediante una regla explícita que conserva el historial.",
+        "El modelo y el catálogo de interfaces permiten trazar cada mantenimiento. En el prototipo se precargan las ubicaciones necesarias y no se programan estas pantallas."
+      ],
+      "contributions": [
+        3
+      ],
+      "target_iteration": 3,
+      "target_date": "2026-12-17",
+      "issue": 31,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/31",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU26",
+      "title": "Pertenencia y disponibilidad del equipo",
+      "priority": 69,
+      "points": 3,
+      "kind": "Funcional",
+      "scope": "Diseño",
+      "dependencies": [
+        "HU25",
+        "ET02"
+      ],
+      "criteria": [
+        "Se especifican las cuatro operaciones de mantenimiento para miembros de equipo, calendarios y disponibilidades, con actor autorizado y consultas de lista y detalle.",
+        "Se definen empleado, equipo, fechas y vigencia de las relaciones; se rechazan pertenencias duplicadas para el mismo intervalo y fechas incoherentes.",
+        "Queda documentado cómo estas entidades alimentan las consultas del equipo. El prototipo utiliza pertenencias y datos auxiliares precargados, sin ampliar su programación."
+      ],
+      "contributions": [
+        3
+      ],
+      "target_iteration": 3,
+      "target_date": "2026-12-17",
+      "issue": 32,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/32",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU27",
+      "title": "Salas y equipamiento de oficina",
+      "priority": 68,
+      "points": 3,
+      "kind": "Funcional",
+      "scope": "Diseño",
+      "dependencies": [
+        "HU25",
+        "ET02"
+      ],
+      "criteria": [
+        "Se especifican creación, lista y detalle, modificación y baja de salas, tipos de equipamiento, elementos y dotaciones, con sus permisos y campos.",
+        "La dotación relaciona un elemento con un espacio válido y evita duplicar la misma relación; se definen cardinalidades y efectos de las bajas.",
+        "Las dos salas del plano son contexto visual y no se reservan en el prototipo; las relaciones auxiliares de equipamiento se precargan."
+      ],
+      "contributions": [
+        3
+      ],
+      "target_iteration": 3,
+      "target_date": "2026-12-17",
+      "issue": 33,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/33",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU28",
+      "title": "Recurrencias y políticas de reserva",
+      "priority": 67,
+      "points": 3,
+      "kind": "Funcional",
+      "scope": "Diseño",
+      "dependencies": [
+        "HU25",
+        "ET02"
+      ],
+      "criteria": [
+        "El diseño cubre alta, consulta de lista y detalle, modificación y baja de series recurrentes y políticas, distinguiendo la serie de sus solicitudes individuales.",
+        "Se define el comportamiento ante un conflicto en una ocurrencia, la vigencia de la política y el efecto de modificar o cancelar una serie, conservando las solicitudes históricas.",
+        "El prototipo solo ofrece solicitudes individuales de jornada fija; los márgenes de confirmación se guardan como parámetros, sin un editor de políticas o recurrencias."
+      ],
+      "contributions": [
+        4
+      ],
+      "target_iteration": 4,
+      "target_date": "2027-01-13",
+      "issue": 34,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/34",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU29",
+      "title": "Jornadas presenciales de equipo",
+      "priority": 66,
+      "points": 3,
+      "kind": "Funcional",
+      "scope": "Diseño",
+      "dependencies": [
+        "HU26",
+        "ET02"
+      ],
+      "criteria": [
+        "Se especifican las cuatro operaciones de jornadas, convocatorias y participaciones, con sus actores, datos de entrada y consultas.",
+        "El diseño distingue convocar, participar y obtener una reserva; evita participaciones duplicadas y define cómo tratar la falta de capacidad y la cancelación.",
+        "Se representa la relación con equipos y solicitudes sin confundir presencia prevista con asistencia física. La asignación conjunta de grupos queda fuera del prototipo."
+      ],
+      "contributions": [
+        4,
+        5
+      ],
+      "target_iteration": 5,
+      "target_date": "2027-01-20",
+      "issue": 35,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/35",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU30",
+      "title": "Reglas de asignación y plantillas",
+      "priority": 65,
+      "points": 2,
+      "kind": "Funcional",
+      "scope": "Diseño",
+      "dependencies": [
+        "ET02"
+      ],
+      "criteria": [
+        "Se especifican altas, listas y detalles, modificaciones y bajas de reglas de asignación y plantillas, con campos, permisos y vigencia.",
+        "Se documenta qué regla se aplica, cómo se resuelven prioridades y qué datos admite cada plantilla; una configuración inválida no sustituye a la válida.",
+        "El prototipo usa el orden y los avisos internos ya definidos; no añade editores de reglas, correos ni servicios externos."
+      ],
+      "contributions": [
+        4
+      ],
+      "target_iteration": 4,
+      "target_date": "2027-01-13",
+      "issue": 36,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/36",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "HU31",
+      "title": "Usuarios y perfiles configurables",
+      "priority": 64,
+      "points": 3,
+      "kind": "Funcional",
+      "scope": "Diseño",
+      "dependencies": [
+        "ET02"
+      ],
+      "criteria": [
+        "Se especifican altas, listas y detalles, cambios y bajas de usuarios y perfiles, junto con su relación con empleados y funciones autorizadas.",
+        "La matriz de permisos distingue consulta propia, equipo y administración; la autorización se aplica en servidor y los cambios de acceso dejan trazabilidad.",
+        "Se describen auditoría y resguardo de la configuración. La demostración utiliza dos perfiles y cuentas precargados, sin programar estos mantenimientos."
+      ],
+      "contributions": [
+        4,
+        5
+      ],
+      "target_iteration": 5,
+      "target_date": "2027-01-20",
+      "issue": 37,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/37",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "ET03",
+      "title": "Catálogo y modelado de interfaces",
+      "priority": 63,
+      "points": 5,
+      "kind": "Técnica",
+      "scope": "Soporte",
+      "dependencies": [
+        "ET02"
+      ],
+      "criteria": [
+        "El catálogo identifica cada pantalla, módulo, actor y mantenimiento u operación cubierta; separa lista, detalle y formulario cuando sean pantallas diferentes, sin inflar el cómputo por variantes menores.",
+        "Se presenta el denominador total, las pantallas modeladas y el cociente, igual o superior al 50 %. Cada pantalla modelada muestra navegación y estados aplicables de carga, vacío, error y permisos."
+      ],
+      "contributions": [
+        3,
+        4,
+        5
+      ],
+      "target_iteration": 5,
+      "target_date": "2027-01-20",
+      "issue": 38,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/38",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "ET06",
+      "title": "Pruebas integradas del producto",
+      "priority": 62,
+      "points": 5,
+      "kind": "Técnica",
+      "scope": "Soporte",
+      "dependencies": [
+        "HU24",
+        "ET02",
+        "ET03",
+        "ET04"
+      ],
+      "criteria": [
+        "Hay resultados reproducibles para persistencia, conflictos simultáneos, límites de confirmación, caducidad, espera, permisos, informes y restauración.",
+        "La compilación y las comprobaciones aplicables pasan; se registra la versión, datos, pasos y resultado de la prueba del ZIP limpio, y se revisa la cobertura de diseño."
+      ],
+      "contributions": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "target_iteration": 6,
+      "target_date": "2027-01-27",
+      "issue": 39,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/39",
+      "verified_done_at_cutoff": false
+    },
+    {
+      "id": "GE03",
+      "title": "Documentación y entrega final",
+      "priority": 61,
+      "points": 3,
+      "kind": "Gestión",
+      "scope": "Soporte",
+      "dependencies": [
+        "ET06",
+        "HU25",
+        "HU26",
+        "HU27",
+        "HU28",
+        "HU29",
+        "HU30",
+        "HU31"
+      ],
+      "criteria": [
+        "La documentación integra arquitectura, datos, interfaces, reportes, trazabilidad, fuentes, instrucciones y declaración de uso de IA conforme al modelo de la asignatura.",
+        "Se revisan coherencia y acceso al código, se prepara un vídeo final de diez minutos como máximo y se contrasta el paquete con el alcance aprobado, sin añadir mantenimientos programados."
+      ],
+      "contributions": [
+        6
+      ],
+      "target_iteration": 6,
+      "target_date": "2027-01-27",
+      "issue": 40,
+      "issue_url": "https://github.com/CarlosCorCha/nexo/issues/40",
+      "verified_done_at_cutoff": false
+    }
+  ],
+  "conditional_dependencies": [
+    {
+      "item": "ET05",
+      "dependency": "ET02",
+      "available": 1,
+      "capability": "Esquema inicial de identidad y persistencia disponible; el modelo completo de dominio se cierra en la segunda iteración."
+    },
+    {
+      "item": "HU01",
+      "dependency": "ET02",
+      "available": 1,
+      "capability": "Esquema inicial de identidad y persistencia disponible; el modelo completo de dominio se cierra en la segunda iteración."
+    },
+    {
+      "item": "HU01",
+      "dependency": "ET05",
+      "available": 1,
+      "capability": "Cuentas ficticias iniciales disponibles; los escenarios completos de organización y reservas se preparan en la segunda iteración."
+    },
+    {
+      "item": "HU02",
+      "dependency": "HU01",
+      "available": 1,
+      "capability": "Arranque y persistencia técnica de cuentas; el plano y el circuito completo se comprueban posteriormente."
+    },
+    {
+      "item": "HU04",
+      "dependency": "HU03",
+      "available": 1,
+      "capability": "Autorización en servidor para las pantallas disponibles; cada nuevo catálogo y operación se protege antes de su publicación."
+    },
+    {
+      "item": "HU17",
+      "dependency": "HU03",
+      "available": 1,
+      "capability": "Autorización en servidor para las pantallas disponibles; cada nuevo catálogo y operación se protege antes de su publicación."
+    },
+    {
+      "item": "HU10",
+      "dependency": "HU03",
+      "available": 1,
+      "capability": "Autorización en servidor para las pantallas disponibles; cada nuevo catálogo y operación se protege antes de su publicación."
+    },
+    {
+      "item": "HU10",
+      "dependency": "HU17",
+      "available": 3,
+      "capability": "Contrato y escritura transaccional de eventos antes de aceptar reservas; los avisos de automatismos se completan en la cuarta iteración."
+    },
+    {
+      "item": "HU23",
+      "dependency": "HU03",
+      "available": 1,
+      "capability": "Autorización en servidor para las pantallas disponibles; cada nuevo catálogo y operación se protege antes de su publicación."
+    },
+    {
+      "item": "HU08",
+      "dependency": "HU03",
+      "available": 1,
+      "capability": "Autorización en servidor para las pantallas disponibles; cada nuevo catálogo y operación se protege antes de su publicación."
+    },
+    {
+      "item": "ET06",
+      "dependency": "HU24",
+      "available": 5,
+      "capability": "Las primeras contribuciones prueban las funciones disponibles. La aceptación integrada completa se realiza después de completar todas sus dependencias."
+    },
+    {
+      "item": "ET06",
+      "dependency": "ET03",
+      "available": 5,
+      "capability": "Las primeras contribuciones prueban las funciones disponibles. La aceptación integrada completa se realiza después de completar todas sus dependencias."
+    },
+    {
+      "item": "ET06",
+      "dependency": "ET04",
+      "available": 4,
+      "capability": "Las primeras contribuciones prueban las funciones disponibles. La aceptación integrada completa se realiza después de completar todas sus dependencias."
+    }
+  ],
+  "source_hashes": {
+    "approved_backlog_source": "1648fed9167e930a2b5d25c43065c3ac762030537d755a084036880d04bab218",
+    "approved_backlog_pdf": "9c363ed6b8144bf6e2c5a8aa1aa966c524cc476443001b566cfa567826666301",
+    "proposal_pdf": "24b0c0fcf25179c68730d8afbf6c6d2ec94dd2663225eac4247732f1bd1b6778"
+  },
+  "scope_rules": [
+    "Se mantienen cinco CRUD programados de veinticinco diseñados.",
+    "Los veinte CRUD restantes se diseñan, sin programar sus mantenimientos.",
+    "Se mantienen dos informes, dos indicadores, dos automatismos, permisos, trazabilidad, copia y recuperación y ejecución local.",
+    "Las siete historias de diseño y la cobertura mínima del 50 % de interfaces se planifican antes del cierre funcional.",
+    "Azure y Microsoft 365 no son dependencias de ejecución."
+  ],
+  "management_rules": [
+    "Cada elemento tiene un único cierre objetivo; las contribuciones parciales no duplican puntos.",
+    "Los estados actuales del tablero conservan el avance real; una asignación futura no acredita trabajo terminado.",
+    "A partir de la tercera iteración la selección se confirma y se desglosa en tareas en el cierre anterior.",
+    "Las pruebas se ejecutan con cada función; la última iteración consolida la regresión y la evidencia completa.",
+    "Cada cierre conserva fecha real, informe, vídeo, revisión, retrospectiva y uso de IA efectivamente realizado conforme a las pautas académicas."
+  ],
+  "checkpoints": [
+    {
+      "date": "2026-12-08",
+      "condition": "Modelo, datos y dos catálogos preparados para probar antes del cierre del día 10."
+    },
+    {
+      "date": "2026-12-15",
+      "condition": "Reserva y confirmación persistidas; plano y compañeros integrados. Si hay bloqueo, reestimar y registrar el arrastre sin declarar criterios cumplidos."
+    },
+    {
+      "date": "2027-01-11",
+      "condition": "Espera y procesos automáticos sometidos a reloj controlado, reinicio y concurrencia."
+    },
+    {
+      "date": "2027-01-18",
+      "condition": "Informes, indicadores, cobertura de diseño y candidato local preparados para validar."
+    },
+    {
+      "date": "2027-01-20",
+      "condition": "Cierre funcional; quedan correcciones, pruebas integradas y preparación final."
+    }
+  ],
+  "revision": "2026-12-02",
+  "calendar_baseline_20261128": [
+    {
+      "n": 1,
+      "name": "Base local y acceso",
+      "start": "2026-11-25",
+      "end": "2026-11-30",
+      "deadline": "2026-11-30",
+      "delivery": "Informe 1 y planificación 2",
+      "hours": [
+        16,
+        16
+      ],
+      "status": "En curso",
+      "outcome": "Aplicación local con SQLite y dos perfiles; arranque, permisos y reinicio comprobados.",
+      "gate": "ZIP ejecutable y criterios de acceso comprobados; informe, revisión y vídeo del cierre.",
+      "packages": [
+        [
+          "Trabajo detallado de la primera planificación",
+          16,
+          16
+        ]
+      ],
+      "duration_days": 6,
+      "contributions": [
+        "GE01",
+        "GE02",
+        "ET01",
+        "ET02",
+        "ET05",
+        "HU01",
+        "HU02",
+        "HU03"
+      ],
+      "target_closures": [
+        "GE01",
+        "ET01",
+        "HU02"
+      ],
+      "points_target_closure": 6
+    },
+    {
+      "n": 2,
+      "name": "Modelo y primeros catálogos",
+      "start": "2026-12-01",
+      "end": "2026-12-10",
+      "deadline": "2026-12-13",
+      "delivery": "Informe 2 y planificación 3",
+      "hours": [
+        14,
+        14
+      ],
+      "status": "Planificada",
+      "outcome": "Modelo completo, diccionario, datos de demostración y mantenimientos de organización y empleados.",
+      "gate": "Modelo de veinticinco mantenimientos y dos CRUD comprobados con permisos, errores y reinicio.",
+      "packages": [
+        [
+          "Trabajo detallado de la segunda planificación",
+          14,
+          14
+        ]
+      ],
+      "duration_days": 10,
+      "contributions": [
+        "GE02",
+        "ET02",
+        "ET05",
+        "HU01",
+        "HU03",
+        "HU04",
+        "HU05"
+      ],
+      "target_closures": [
+        "ET02",
+        "ET05",
+        "HU04",
+        "HU05"
+      ],
+      "points_target_closure": 13
+    },
+    {
+      "n": 3,
+      "name": "Primer circuito visual de reservas",
+      "start": "2026-12-11",
+      "end": "2026-12-17",
+      "deadline": "2026-12-23",
+      "delivery": "Informe 3 y planificación 4",
+      "hours": [
+        18,
+        24
+      ],
+      "status": "Previsión por detallar",
+      "outcome": "Equipos y puestos; primera reserva persistida y confirmación; plano y compañeros; primeros modelos de interfaces.",
+      "gate": "Carlos y Ana reservan sobre datos reales; el plano coincide con las consultas, hay control de conflictos y prueba local sin Internet.",
+      "packages": [
+        [
+          "Catálogos de equipos y puestos",
+          3,
+          4
+        ],
+        [
+          "Reserva, confirmación e integridad",
+          5,
+          7
+        ],
+        [
+          "Plano y consulta de compañeros",
+          4,
+          6
+        ],
+        [
+          "Diseño de los módulos e inventario de interfaces",
+          3,
+          4
+        ],
+        [
+          "Pruebas y preparación del cierre",
+          3,
+          3
+        ]
+      ],
+      "duration_days": 7,
+      "contributions": [
+        "GE02",
+        "HU01",
+        "HU03",
+        "HU17",
+        "HU10",
+        "HU23",
+        "HU06",
+        "HU07",
+        "HU08",
+        "HU09",
+        "HU14",
+        "HU22",
+        "HU25",
+        "HU26",
+        "HU27",
+        "ET03",
+        "ET06"
+      ],
+      "target_closures": [
+        "HU01",
+        "HU06",
+        "HU07",
+        "HU08",
+        "HU09",
+        "HU10",
+        "HU14",
+        "HU23",
+        "HU25",
+        "HU26",
+        "HU27"
+      ],
+      "points_target_closure": 32
+    },
+    {
+      "n": 4,
+      "name": "Ciclo completo y automatismos",
+      "start": "2027-01-07",
+      "end": "2027-01-13",
+      "deadline": null,
+      "delivery": "Informe de la cuarta iteración y planificación siguiente; actividad pendiente de publicación",
+      "hours": [
+        20,
+        28
+      ],
+      "status": "Previsión por detallar",
+      "outcome": "Edición, cancelación, espera, caducidad y asignación automática; eventos, resguardo y diseño de informes.",
+      "gate": "Reloj controlado, reinicio, orden de espera, transacciones e idempotencia comprobados; cinco CRUD completos.",
+      "packages": [
+        [
+          "Edición, cancelación y espera",
+          5,
+          7
+        ],
+        [
+          "Plazos y caducidad",
+          3,
+          4
+        ],
+        [
+          "Asignación y concurrencia",
+          5,
+          7
+        ],
+        [
+          "Eventos y recuperación",
+          2,
+          3
+        ],
+        [
+          "Diseño del circuito y de informes",
+          2,
+          3
+        ],
+        [
+          "Pruebas y cierre",
+          3,
+          4
+        ]
+      ],
+      "duration_days": 7,
+      "contributions": [
+        "GE02",
+        "HU03",
+        "HU17",
+        "HU11",
+        "HU12",
+        "HU13",
+        "HU15",
+        "HU16",
+        "ET04",
+        "HU21",
+        "HU22",
+        "HU28",
+        "HU29",
+        "HU30",
+        "HU31",
+        "ET03",
+        "ET06"
+      ],
+      "target_closures": [
+        "HU11",
+        "HU12",
+        "HU13",
+        "HU15",
+        "HU16",
+        "HU17",
+        "HU21",
+        "HU28",
+        "HU30",
+        "ET04"
+      ],
+      "points_target_closure": 31
+    },
+    {
+      "n": 5,
+      "name": "Informes y diseño completo",
+      "start": "2027-01-14",
+      "end": "2027-01-20",
+      "deadline": null,
+      "delivery": "Informe de la quinta iteración y planificación siguiente; actividad pendiente de publicación",
+      "hours": [
+        14,
+        20
+      ],
+      "status": "Previsión por detallar",
+      "outcome": "Dos informes y dos indicadores; diseño de los veinte CRUD restantes y cobertura de interfaces; candidato de evaluación.",
+      "gate": "Totales y ejemplo del 50 % verificados; modelo, permisos y accesibilidad contrastados; interfaces modeladas iguales o superiores al 50 %.",
+      "packages": [
+        [
+          "Informes e indicadores",
+          5,
+          7
+        ],
+        [
+          "Diseño pendiente y cobertura de interfaces",
+          4,
+          6
+        ],
+        [
+          "Permisos, accesibilidad y paquete",
+          3,
+          4
+        ],
+        [
+          "Pruebas y cierre",
+          2,
+          3
+        ]
+      ],
+      "duration_days": 7,
+      "contributions": [
+        "GE02",
+        "HU03",
+        "HU18",
+        "HU19",
+        "HU20",
+        "HU22",
+        "HU24",
+        "HU29",
+        "HU31",
+        "ET03",
+        "ET06"
+      ],
+      "target_closures": [
+        "HU03",
+        "HU18",
+        "HU19",
+        "HU20",
+        "HU22",
+        "HU24",
+        "HU29",
+        "HU31",
+        "ET03"
+      ],
+      "points_target_closure": 28
+    },
+    {
+      "n": 6,
+      "name": "Validación y entrega",
+      "start": "2027-01-21",
+      "end": "2027-01-27",
+      "deadline": null,
+      "delivery": "Cierre de la sexta iteración y entrega final; canal y plazo del aula pendientes de publicación",
+      "hours": [
+        8,
+        12
+      ],
+      "status": "Previsión por detallar",
+      "outcome": "Pruebas integradas, trazabilidad final, manuales, vídeo y ZIP con fuentes y documentación.",
+      "gate": "Guion completo sobre un ZIP limpio, fuentes reproducibles y evidencia de todos los criterios antes de presentar.",
+      "packages": [
+        [
+          "Validación integrada",
+          3,
+          5
+        ],
+        [
+          "Documentación y montaje final",
+          2,
+          3
+        ],
+        [
+          "Vídeo, demostración y revisión",
+          3,
+          4
+        ]
+      ],
+      "duration_days": 7,
+      "contributions": [
+        "GE02",
+        "ET06",
+        "GE03"
+      ],
+      "target_closures": [
+        "GE02",
+        "ET06",
+        "GE03"
+      ],
+      "points_target_closure": 11
+    }
+  ],
+  "next_iteration_earliest_start": "2026-12-15",
+  "calendar_review": "Se conserva la distribución funcional y las estimaciones como previsión; las fechas posteriores a la segunda iteración se concretarán con capacidad y plazo real confirmados. La línea base antigua se conserva separada; no se presentan hitos de finales de enero como compatibles con el plazo general del 14/01."
+}

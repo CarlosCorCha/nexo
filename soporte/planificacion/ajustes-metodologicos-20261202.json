@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-02",
+  "fuente": "Feedback recibido sobre las presentaciones del 30/11; revisión metodológica aplicada a las siguientes iteraciones.",
+  "reglas": [
+    "Duración definida por la planificación del proyecto, sin intervalo obligatorio de la asignatura.",
+    "Presentar la planificación antes del final de su iteración; como procedimiento de trabajo, prepararla antes del desarrollo.",
+    "Acotar y cerrar por separado el trabajo de cada iteración, vinculado al backlog aprobado.",
+    "Los siguientes vídeos muestran operaciones reales relevantes."
+  ],
+  "alcance_modificado": false,
+  "elementos": 40,
+  "puntos": 121,
+  "planificacion_2": {
+    "base": "1–10/12",
+    "inicio_real": "2026-12-02",
+    "revision_prevista": "2026-12-11",
+    "cierre_previsto": "2026-12-14",
+    "horas_estimadas": 32
+  }
+}

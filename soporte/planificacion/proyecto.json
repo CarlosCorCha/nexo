@@ -16,7 +16,7 @@
     "HU03"
   ],
   "filter": "label:iteracion-01",
-  "status": "Primera iteración cerrada el 30/11; envío al aula pendiente",
+  "status": "Primera iteración cerrada y presentada el 30/11; segunda en curso desde el 2/12",
   "estados": {
     "GE01": "Hecho",
     "GE02": "En curso",
@@ -29,7 +29,7 @@
   },
   "revisión": "https://github.com/CarlosCorCha/nexo/pull/41",
   "accesoPúblicoComprobado": "2026-11-30",
-  "notes": "Cierre documental del 30/11 sobre I01.1. Tres elementos completos y cinco parciales; doce horas personales confirmadas el 29/11. Vídeo aprobado el 29/11. Segunda iteración planificada 1–10/12, sin iniciar.",
+  "notes": "El registro del 2/12 individualiza aportaciones de la primera iteración y 19 tareas de la segunda. Se preservan 40 elementos y 121 PH.",
   "fechaCorte": "2026-11-30",
   "next_view": "https://github.com/users/CarlosCorCha/projects/1/views/4",
   "next_filter": "label:iteracion-02",
@@ -38,24 +38,26 @@
       "iteracion": 1,
       "inicio": "2026-11-25",
       "fin": "2026-11-30",
-      "estado": "Cerrada el 30/11; envío pendiente"
+      "estado": "Cerrada y presentada el 30/11"
     },
     {
       "iteracion": 2,
       "inicio": "2026-12-01",
-      "fin": "2026-12-10"
+      "fin": "2026-12-14",
+      "inicio_real": "2026-12-02",
+      "estado": "En curso"
     },
     {
       "iteracion": 3,
-      "inicio": "2026-12-11",
+      "inicio": "2026-12-15",
       "fin": "2026-12-17",
-      "estado": "Previsión; selección pendiente de detallar"
+      "estado": "Previsión a concretar al cierre de la segunda; selección pendiente"
     }
   ],
   "versionIncremento": "I01.1",
-  "video_url": "https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1.mp4",
-  "next_view_name": "I02 · Planificada · 1–10 diciembre",
-  "nota_duracion": "La primera iteración técnica está prevista del 25 al 30 de noviembre de 2026, seis días naturales, para ajustar el arranque al plazo de entrega. Solicito la aceptación excepcional de esta duración, inferior al intervalo requerido de siete a veintiún días. La segunda iteración se mantiene del 1 al 10 de diciembre.",
+  "video_url": "https://github.com/CarlosCorCha/nexo/releases/download/I01.1/Nexo-I01-informe-1-actualizado.mp4",
+  "next_view_name": "I02 · En curso · cierre 14 diciembre",
+  "nota_duracion": "Aclaración del 2/12: la duración se define en el proyecto. El periodo histórico de seis días se conserva; la observación docente se refiere a presentar las planificaciones antes de su cierre.",
   "revision_previa_cierre": {
     "fecha_real": "2026-11-29",
     "cierre_previsto": "2026-11-30",
