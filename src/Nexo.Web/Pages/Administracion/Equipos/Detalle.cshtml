@@ -1,0 +1,14 @@
+@page "{id:long}"
+@model Nexo.Web.Pages.Administracion.Equipos.DetalleModel
+@{ ViewData["Title"] = "Detalle de equipo"; }
+<div class="page-content narrow-content">
+    <a class="back-link" asp-page="Index">← Equipos</a><div class="page-heading"><div><p class="eyebrow">PERSONAS QUE COINCIDEN</p><h1>@Model.Team.Name<span class="accent">.</span></h1><p class="intro">@Model.Team.Code · @Model.OrganizationName</p></div><span class="role-badge">@(Model.Team.IsActive ? "Activo" : "De baja")</span></div>
+    <partial name="_CatalogMessage" /><div asp-validation-summary="All" class="validation-summary" role="alert"></div>
+    <section class="table-card" aria-labelledby="members-title"><div class="table-heading"><div><h2 id="members-title">Miembros del equipo</h2><p>Pertenencias de demostración, disponibles para consulta.</p></div><span class="count-badge">@Model.Members.Count(x => x.ActiveMembership) activos</span></div>
+    @if (Model.Members.Count == 0) { <p class="empty-state">Este equipo no tiene pertenencias registradas.</p> }
+    else { <div class="table-scroll" tabindex="0" role="region" aria-label="Miembros del equipo"><table><caption class="visually-hidden">Personas, código de empleado y estado de su pertenencia al equipo</caption><thead><tr><th scope="col">Persona</th><th scope="col">Código</th><th scope="col">Pertenencia</th></tr></thead><tbody>
+    @foreach(var member in Model.Members) { <tr><th scope="row">@member.Name @if (!member.ActiveEmployee) { <small class="table-subline">Empleado de baja</small> }</th><td><code class="user-code">@member.Code</code></td><td>@(member.ActiveMembership ? "Activa" : "Histórica")</td></tr> }
+    </tbody></table></div> }
+    </section>
+    @if (Model.Team.IsActive) { <div class="form-actions"><a class="button-secondary" asp-page="Editar" asp-route-id="@Model.Team.Id">Editar equipo</a></div><section class="catalog-danger"><h2>Baja de equipo</h2><p>La baja conserva el historial. Se bloqueará mientras existan pertenencias activas.</p><form method="post" asp-page-handler="Baja"><input type="hidden" asp-for="Revision" /><button class="button-secondary" type="submit">Dar de baja al equipo</button></form></section> }
+</div>

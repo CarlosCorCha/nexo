@@ -95,3 +95,7 @@ Código de la segunda iteración preparado en local; publicación en GitHub pend
 Organización y empleados incorporan lista, detalle, alta, cambio y baja lógica, con autorización, duplicados y concurrencia. Se prepara el restablecimiento explícito sin eliminar cuentas. Pasan 141 pruebas y las doce comprobaciones del ZIP final. El código continúa preparado en local, pendiente de autorización para publicarlo con las cuentas ficticias.
 
 [Guía de revisión y reproducción](catalogos-02.md) · [Evidencias](../../soporte/evidencias/I02/catalogos/avance.json). La revisión personal del 11 y el cierre del 14 siguen previstos.
+
+## Estado vigente al 11/12
+
+Organización y empleados quedan aceptados por Carlos; sus seis tareas están hechas. Las restantes aportaciones técnicas permanecen en revisión y el cierre formal continúa previsto el 14. La revisión de seguridad y de las cuatro zonas conserva su evidencia separada; no se atribuye al 2/12. [Revisión técnica](../../soporte/evidencias/I02/revision-20261211/revision.json) · [Preparación de I03](iteracion-03.md).

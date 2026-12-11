@@ -84,3 +84,7 @@ En el avance posterior del 2/12, los dos servicios programados validan organizac
 - [Limitaciones del proveedor SQLite y uso de fechas UTC](https://learn.microsoft.com/en-us/ef/core/providers/sqlite/limitations).
 - [Índices y unicidad en Entity Framework Core](https://learn.microsoft.com/en-us/ef/core/modeling/indexes).
 - [Generación y conservación de migraciones](https://learn.microsoft.com/en-us/ef/core/managing-schemas/migrations/managing).
+
+## Actualización del 11/12
+
+El catálogo de equipos ya incorpora operaciones, autorización, código canonizado, control de versión y baja con dependencias. Sus pertenencias solo se consultan. La carga inicial o el restablecimiento explícito preparan cuatro zonas y dieciséis puestos; el arranque conserva las bases anteriores. No se modifica el esquema ni se requiere una migración nueva. [Incremento de equipos](iteraciones/equipos-03.md).

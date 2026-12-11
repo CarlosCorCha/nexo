@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "prepared": "2026-11-28",
   "scope_version": "1.4",
   "items_total": 40,
@@ -1935,5 +1935,24 @@
     }
   ],
   "campus_deadline_semantics": "Referencia general del aula; no sustituye las fechas previstas de cada iteración. Aclaración docente compartida el 2/12/2026.",
-  "clarificacion_docente": "aclaracion-calendario-20261202.json"
+  "clarificacion_docente": "aclaracion-calendario-20261202.json",
+  "revision_20261211": {
+    "confirmacion": "confirmacion-20261211.json",
+    "preparacion_I03": "2026-12-11",
+    "inicio_formal_I03_previsto": "2026-12-15",
+    "cierre_I03": "Por concretar en la planificación del 14",
+    "estimacion_I03_desglosada_horas": 21,
+    "estado": "Organización y empleados aceptados; equipos preparado para revisar; I02 todavía no cerrada."
+  },
+  "estado_verificado_20261211": {
+    "elementos": [
+      "ET01",
+      "GE01",
+      "HU02",
+      "HU04",
+      "HU05"
+    ],
+    "puntos": 11,
+    "nota": "Los campos verified_done_* del corte del 28/11 y verified_done_at_cutoff de las asignaciones se conservan históricos. Este objeto expresa el estado actual. No incluye HU06 pendiente de aceptación ni cierra elementos generales por contribuciones parciales."
+  }
 }

@@ -1,0 +1,31 @@
+{
+  "fecha": "2026-12-11",
+  "origen": "Navegador real sobre el ZIP I03-equipos-20261211; datos ficticios aislados",
+  "archivos": [
+    {
+      "nombre": "01-baja-bloqueada.jpg",
+      "sha256": "65b342ebdc490505a004a4820c74dd18f5ce6a31c877aa0e9d2cd2ba98a946b0"
+    },
+    {
+      "nombre": "02-baja-permitida.jpg",
+      "sha256": "472967d3395f5593d4dabcb69edf4c9184a6474ad74fd39e1059d25f678c9242"
+    },
+    {
+      "nombre": "03-formulario-movil.jpg",
+      "sha256": "3faba211f9e1e94fe9edacad99634c886227a12f98110e2c5f9f87e7d9c4cd87"
+    },
+    {
+      "nombre": "04-codigo-duplicado.jpg",
+      "sha256": "815652f1ad5403c248ca5ea26ed35e29ede8b7bda5ad087b8be16fd1e0a17262"
+    },
+    {
+      "nombre": "05-acceso-carlos-denegado.jpg",
+      "sha256": "9de435424062d2dac61767f2303fb2f9c63b5e406d8dfeb9d09ab1ec649db0b5"
+    },
+    {
+      "nombre": "07-equipo-tras-reinicio.jpg",
+      "sha256": "fd8f56a2f88f0efa804c20a9ba3c8aac91e9468944d1a251c7619cf3ed661be9"
+    }
+  ],
+  "limite": "No hay captura del tablero: la exportación de imagen agotó el tiempo de espera. Sus dos filas y campos se comprobaron en la interfaz tras recargar."
+}

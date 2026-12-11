@@ -46,6 +46,8 @@ public sealed class ApplicationDbContext(DbContextOptions<ApplicationDbContext> 
         {
             entry.Entity.Code = entry.Entity.Code.Trim().ToUpperInvariant();
         }
+        foreach (var entry in ChangeTracker.Entries<Team>().Where(x => x.State is EntityState.Added or EntityState.Modified))
+            entry.Entity.Code = entry.Entity.Code.Trim().ToUpperInvariant();
         foreach (var entry in ChangeTracker.Entries<IRevisioned>().Where(x => x.State == EntityState.Modified))
             entry.Entity.Revision = checked(entry.Property(x => x.Revision).OriginalValue + 1);
     }

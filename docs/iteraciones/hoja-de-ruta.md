@@ -22,3 +22,7 @@ Cada siguiente planificación concretará objetivo, selección, tareas, horas pr
 La primera iteración queda aceptada con observaciones. La respuesta no menciona el ajuste individual de la segunda iteración del 10 al 14/12: este mantiene su condición de acuerdo interno de planificación, no de autorización docente expresa. Conviene comunicar el ajuste y confirmar su encaje. Se conservan las fechas reales y los documentos ya enviados.
 
 [Síntesis y distinción entre hechos e interpretación](../../soporte/planificacion/aclaracion-calendario-20261202.json).
+
+## Preparación del 11/12
+
+Organización y empleados aceptados; el ajuste de I02 al 14 está aceptado por el profesor según Carlos. Hoy se prepara equipos para I03 con fecha real del 11, separado del cierre documental de I02. El desglose de I03 suma 21 h estimadas, dentro de 18–24 h; inicio formal previsto el 15 y cierre por concretar el 14, respetando la pausa. [Borrador de tareas](iteracion-03.md). No se asigna el intervalo automático del tablero que invade Navidad.

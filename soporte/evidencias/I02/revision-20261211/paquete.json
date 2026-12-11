@@ -1,0 +1,62 @@
+{
+  "esquema": 1,
+  "vinculada": true,
+  "fuentes": {
+    "commit": "c5496bf5f593d3e9a043a6fd90868c5e2481219f",
+    "fuentes_sha256": "3c86e85512cda64cc7045fdd4b7e0a7d91edf363927ea1bc4a7de36827031c5a",
+    "archivos": 82
+  },
+  "paquete_sha256": "446f8003c2256f0ab5095ef907b5df823041801d06ae5d11513ad04d14fba474",
+  "fechaUtc": "2026-12-11T19:46:43.7308296+00:00",
+  "paquete": "C:\\Users\\carlos\\Documents\\ChatGPT\\47_Proyecto de Ingeniería del Software\\tmp\\continuacion-20261211\\desarrollo\\artifacts\\Nexo-I02-revision-20261211-win-x64.zip",
+  "comprobaciones": [
+    {
+      "comprobacion": "El ZIP extraído arranca con su propio runtime y crea SQLite",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Solo escucha en 127.0.0.1",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Una página protegida exige autenticación",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Acceso de Carlos en el ejecutable publicado",
+      "correcta": true
+    },
+    {
+      "comprobacion": "El perfil propio se consulta tras acceder",
+      "correcta": true
+    },
+    {
+      "comprobacion": "El ejecutable rechaza administración para el empleado",
+      "correcta": true
+    },
+    {
+      "comprobacion": "CSS y marca se sirven desde la carpeta publicada",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Una segunda instancia sobre los mismos datos falla de forma controlada",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Puerto ocupado: error comprensible sin cerrar el proceso existente",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Una ubicación de datos no válida presenta un error de arranque",
+      "correcta": true
+    },
+    {
+      "comprobacion": "Reinicio: se conservan la sesión y la información del perfil",
+      "correcta": true
+    },
+    {
+      "comprobacion": "El último acceso guardado permanece sin un nuevo login",
+      "correcta": true
+    }
+  ]
+}

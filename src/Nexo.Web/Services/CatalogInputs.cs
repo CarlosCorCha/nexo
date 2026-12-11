@@ -34,6 +34,22 @@ public sealed class EmployeeInput
     public int Revision { get; set; }
 }
 
+public sealed class TeamInput
+{
+    [Range(1, long.MaxValue, ErrorMessage = "Selecciona una organización activa.")]
+    [Display(Name = "Organización")]
+    public long OrganizationId { get; set; }
+    [Required(ErrorMessage = "Escribe el código del equipo.")]
+    [RegularExpression(@"^[A-Za-z0-9][A-Za-z0-9_-]{0,23}$", ErrorMessage = "Usa de 1 a 24 letras sin tildes, números, guiones o guiones bajos.")]
+    [Display(Name = "Código")]
+    public string Code { get; set; } = "";
+    [Required(ErrorMessage = "Escribe el nombre del equipo.")]
+    [StringLength(120, ErrorMessage = "El nombre admite hasta 120 caracteres.")]
+    [Display(Name = "Nombre")]
+    public string Name { get; set; } = "";
+    public int Revision { get; set; }
+}
+
 public sealed record CatalogError(string Field, string Message);
 public sealed record CatalogResult(long? Id, IReadOnlyList<CatalogError> Errors, bool Conflict = false, bool Missing = false)
 {

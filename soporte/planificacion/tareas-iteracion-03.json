@@ -45,8 +45,10 @@
       "criterios": [
         "Alta, lista, detalle, modificación y baja lógica; miembros de demostración en consulta, sin editor."
       ],
-      "estado": "Por hacer",
-      "issue": null
+      "estado": "En revisión",
+      "issue": 66,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/66",
+      "evidencia": "../evidencias/I03/equipos/avance.json"
     },
     {
       "id": "I03-HU06-T02",
@@ -59,8 +61,10 @@
       "criterios": [
         "E01–E06 del contrato; servidor rechaza a Carlos; no se crean cuentas ni pertenencias."
       ],
-      "estado": "Por hacer",
-      "issue": null
+      "estado": "En revisión",
+      "issue": 67,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/67",
+      "evidencia": "../evidencias/I03/equipos/avance.json"
     },
     {
       "id": "I03-HU07-T01",
