@@ -34,5 +34,12 @@
     "La aceptación personal de equipos sigue pendiente.",
     "No se ha validado en un Windows limpio."
   ],
-  "historico": "Los ZIP locales de revisión y sus manifiestos se conservan; no se modifican sus commits ni huellas. Los registros anteriores de publicación pendiente describen el estado previo a esta autorización."
+  "historico": "Los ZIP locales de revisión y sus manifiestos se conservan; no se modifican sus commits ni huellas. Los registros anteriores de publicación pendiente describen el estado previo a esta autorización.",
+  "solicitud_cambios": {
+    "url": "https://github.com/CarlosCorCha/nexo/pull/68",
+    "numero": 68,
+    "estado": "Borrador; sin fusionar"
+  },
+  "main_conservada": "8dfa168a3b6dbc689e7246e978de56eeeb4926b5"
 }
+
