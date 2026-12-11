@@ -1,0 +1,14 @@
+@page
+@model Nexo.Web.Pages.Administracion.Empleados.IndexModel
+@{ ViewData["Title"] = "Empleados"; }
+<div class="page-content">
+    <a class="back-link" asp-page="/Administracion/Index">← Administración</a>
+    <div class="page-heading"><div><p class="eyebrow">LAS PERSONAS PRIMERO</p><h1>Personas que coinciden<span class="accent">.</span></h1><p class="intro">El directorio de empleados de tu organización.</p></div><a class="button-primary button-inline" asp-page="Editar">Nuevo empleado</a></div>
+    <partial name="_CatalogMessage" />
+    <section class="table-card" aria-labelledby="employees-title"><div class="table-heading"><div><h2 id="employees-title">Empleados</h2><p>Los registros de baja permanecen visibles para conservar el historial.</p></div><span class="count-badge">@Model.Employees.Count registros</span></div>
+    @if (Model.Employees.Count == 0) { <p class="empty-state">Todavía no hay empleados. Crea el primero cuando exista una organización activa.</p> }
+    else { <div class="table-scroll" tabindex="0" role="region" aria-label="Directorio de empleados"><table><caption class="visually-hidden">Nombre, código, correo, organización y estado de cada empleado</caption><thead><tr><th scope="col">Persona</th><th scope="col">Código</th><th scope="col">Correo</th><th scope="col">Estado</th><th scope="col">Acciones</th></tr></thead><tbody>
+    @foreach (var item in Model.Employees) { <tr><th scope="row"><span class="person-name">@item.Name</span><small class="table-subline">@item.Organization</small></th><td><code class="user-code">@item.Code</code></td><td>@item.Email</td><td><span class="role-badge">@(item.Active ? "Activo" : "De baja")</span></td><td><a asp-page="Detalle" asp-route-id="@item.Id" aria-label="Ver @item.Name">Ver detalle →</a></td></tr> }
+    </tbody></table></div> }
+    </section><p class="footnote">Crear un empleado no genera credenciales. Las cuentas de Carlos y Ana se consultan en Administración.</p>
+</div>

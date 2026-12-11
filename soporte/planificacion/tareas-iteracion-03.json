@@ -1,0 +1,254 @@
+{
+  "version": "0.1",
+  "fecha": "2026-12-11",
+  "estado": "Preparación técnica; planificación formal pendiente del cierre del 14",
+  "preparacion_real": "2026-12-11",
+  "inicio_formal_previsto": "2026-12-15",
+  "cierre_previsto": null,
+  "calendario": "El 14 se concretará el cierre de I03 según capacidad y pausa del 18/12 al 6/1. No se asigna el intervalo automático de GitHub que invade el parón.",
+  "objetivo": "Equipos y puestos; primera reserva persistida y confirmación; plano y compañeros; primeros modelos de interfaces.",
+  "rango_horas_hoja_ruta": [
+    18,
+    24
+  ],
+  "horas_estimadas": 21,
+  "nota_estimacion": "Desglose orientativo dentro del rango aprobado. No son horas reales ni una conversión de PH.",
+  "elementos_originales": 40,
+  "ph_originales": 121,
+  "primera_preparacion": [
+    "HU06"
+  ],
+  "dependencias": "Organización y empleados aceptados por Carlos el 11; cierre documental de I02 previsto el 14. Preparación aislada, con fecha real y paquete separado.",
+  "tareas": [
+    {
+      "id": "I03-GE02-T01",
+      "parent": "GE02",
+      "parent_issue": 2,
+      "nombre": "Concretar calendario, capacidad, tareas y dependencias",
+      "horas": 0.5,
+      "prioridad": 99,
+      "iteracion": 3,
+      "criterios": [
+        "Planificación de I03 antes de su cierre; pausa de Navidad preservada."
+      ],
+      "estado": "Por hacer",
+      "issue": null
+    },
+    {
+      "id": "I03-HU06-T01",
+      "parent": "HU06",
+      "parent_issue": 14,
+      "nombre": "Construir el mantenimiento de equipos y la consulta de miembros",
+      "horas": 1,
+      "prioridad": 87,
+      "iteracion": 3,
+      "criterios": [
+        "Alta, lista, detalle, modificación y baja lógica; miembros de demostración en consulta, sin editor."
+      ],
+      "estado": "En revisión",
+      "issue": 66,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/66",
+      "evidencia": "../evidencias/I03/equipos/avance.json"
+    },
+    {
+      "id": "I03-HU06-T02",
+      "parent": "HU06",
+      "parent_issue": 14,
+      "nombre": "Verificar permisos, relaciones, duplicados, concurrencia y reinicio",
+      "horas": 1,
+      "prioridad": 87,
+      "iteracion": 3,
+      "criterios": [
+        "E01–E06 del contrato; servidor rechaza a Carlos; no se crean cuentas ni pertenencias."
+      ],
+      "estado": "En revisión",
+      "issue": 67,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/67",
+      "evidencia": "../evidencias/I03/equipos/avance.json"
+    },
+    {
+      "id": "I03-HU07-T01",
+      "parent": "HU07",
+      "parent_issue": 15,
+      "nombre": "Vincular el catálogo de puestos a las posiciones del plano fijo",
+      "horas": 1,
+      "prioridad": 86,
+      "iteracion": 3,
+      "criterios": [
+        "Dieciséis posiciones preparadas; código y posición únicos; no se añade editor de geometría."
+      ],
+      "estado": "Por hacer",
+      "issue": null
+    },
+    {
+      "id": "I03-HU07-T02",
+      "parent": "HU07",
+      "parent_issue": 15,
+      "nombre": "Validar puestos, relaciones activas, bajas y persistencia",
+      "horas": 1,
+      "prioridad": 86,
+      "iteracion": 3,
+      "criterios": [
+        "Zona existente, posición válida; baja y deshabilitación bloqueadas con reservas activas; historial conservado."
+      ],
+      "estado": "Por hacer",
+      "issue": null
+    },
+    {
+      "id": "I03-HU10-T01",
+      "parent": "HU10",
+      "parent_issue": 12,
+      "nombre": "Implementar alta y consulta de solicitudes propias",
+      "horas": 3,
+      "prioridad": 89,
+      "iteracion": 3,
+      "criterios": [
+        "La sesión determina el empleado; guardar y consultar con datos reales; sin operaciones sobre solicitudes ajenas."
+      ],
+      "estado": "Por hacer",
+      "issue": null
+    },
+    {
+      "id": "I03-HU14-T01",
+      "parent": "HU14",
+      "parent_issue": 21,
+      "nombre": "Implementar la confirmación del puesto reservado",
+      "horas": 1.5,
+      "prioridad": 80,
+      "iteracion": 3,
+      "criterios": [
+        "Plazo y estado contrastados en servidor; repetición sin duplicar operaciones."
+      ],
+      "estado": "Por hacer",
+      "issue": null
+    },
+    {
+      "id": "I03-HU23-T01",
+      "parent": "HU23",
+      "parent_issue": 13,
+      "nombre": "Asegurar integridad de la reserva ante duplicados y concurrencia",
+      "horas": 1.5,
+      "prioridad": 88,
+      "iteracion": 3,
+      "criterios": [
+        "Dos solicitudes incompatibles no consiguen la misma plaza; error controlado y sin pérdida de la operación anterior."
+      ],
+      "estado": "Por hacer",
+      "issue": null
+    },
+    {
+      "id": "I03-HU08-T01",
+      "parent": "HU08",
+      "parent_issue": 16,
+      "nombre": "Consultar disponibilidad por fecha en plano y listado accesible",
+      "horas": 3,
+      "prioridad": 85,
+      "iteracion": 3,
+      "criterios": [
+        "Mismos datos en SVG y lista; dieciséis puestos y sus estados; sin recursos remotos."
+      ],
+      "estado": "Por hacer",
+      "issue": null
+    },
+    {
+      "id": "I03-HU09-T01",
+      "parent": "HU09",
+      "parent_issue": 17,
+      "nombre": "Consultar las reservas del equipo por fecha",
+      "horas": 2,
+      "prioridad": 84,
+      "iteracion": 3,
+      "criterios": [
+        "Miembros reales precargados y reservas persistidas; no se incorporan cambios de membresía."
+      ],
+      "estado": "Por hacer",
+      "issue": null
+    },
+    {
+      "id": "I03-HU25-T01",
+      "parent": "HU25",
+      "parent_issue": 31,
+      "nombre": "Diseñar interfaces de sedes, plantas y zonas",
+      "horas": 0.75,
+      "prioridad": 70,
+      "iteracion": 3,
+      "criterios": [
+        "Solo diseño del mantenimiento, sin programar formularios."
+      ],
+      "estado": "Por hacer",
+      "issue": null
+    },
+    {
+      "id": "I03-HU26-T01",
+      "parent": "HU26",
+      "parent_issue": 32,
+      "nombre": "Diseñar pertenencias y disponibilidad del equipo",
+      "horas": 0.75,
+      "prioridad": 69,
+      "iteracion": 3,
+      "criterios": [
+        "Solo diseño; no ampliar el catálogo de equipos con un editor."
+      ],
+      "estado": "Por hacer",
+      "issue": null
+    },
+    {
+      "id": "I03-HU27-T01",
+      "parent": "HU27",
+      "parent_issue": 33,
+      "nombre": "Diseñar salas y equipamiento",
+      "horas": 0.75,
+      "prioridad": 68,
+      "iteracion": 3,
+      "criterios": [
+        "Solo diseño, trazado a los mantenimientos aprobados."
+      ],
+      "estado": "Por hacer",
+      "issue": null
+    },
+    {
+      "id": "I03-ET03-T01",
+      "parent": "ET03",
+      "parent_issue": 38,
+      "nombre": "Actualizar inventario y modelo de interfaces del incremento",
+      "horas": 0.75,
+      "prioridad": 63,
+      "iteracion": 3,
+      "criterios": [
+        "Trazabilidad entre historia, pantalla, modelo y estado implementado o diseñado."
+      ],
+      "estado": "Por hacer",
+      "issue": null
+    },
+    {
+      "id": "I03-ET06-T01",
+      "parent": "ET06",
+      "parent_issue": 39,
+      "nombre": "Comprobar el circuito integrado, el ZIP y el uso local sin Internet",
+      "horas": 1,
+      "prioridad": 62,
+      "iteracion": 3,
+      "criterios": [
+        "Pruebas de lógica e integración, regresión y recorrido real; conservar resultados y límites."
+      ],
+      "estado": "Por hacer",
+      "issue": null
+    },
+    {
+      "id": "I03-GE02-T02",
+      "parent": "GE02",
+      "parent_issue": 2,
+      "nombre": "Revisar el incremento y preparar informe, vídeo y siguiente plan",
+      "horas": 1.5,
+      "prioridad": 99,
+      "iteracion": 3,
+      "criterios": [
+        "Aceptación personal, resultados, retrospectiva, remanente y siguientes tareas; sin anticipar fechas ni horas."
+      ],
+      "estado": "Por hacer",
+      "issue": null
+    }
+  ],
+  "capacidad_personal_confirmada_horas": null,
+  "criterios_finales": "Carlos y Ana reservan sobre datos reales; el plano coincide con las consultas, hay control de conflictos y prueba local sin Internet."
+}

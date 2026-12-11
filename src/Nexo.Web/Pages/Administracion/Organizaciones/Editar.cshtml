@@ -1,0 +1,14 @@
+@page "{id:long?}"
+@model Nexo.Web.Pages.Administracion.Organizaciones.EditarModel
+@{ var editing = RouteData.Values["id"] is not null; ViewData["Title"] = editing ? "Editar organización" : "Nueva organización"; }
+<div class="page-content narrow-content">
+    <a class="back-link" asp-page="Index">← Organizaciones</a>
+    <div class="page-heading"><div><p class="eyebrow">ORGANIZACIÓN</p><h1>@ViewData["Title"]<span class="accent">.</span></h1><p class="intro">El nombre que identifica a tu organización en Nexo.</p></div></div>
+    <form method="post" class="catalog-form profile-card">
+        <div asp-validation-summary="All" class="validation-summary" role="alert"></div>
+        <input type="hidden" asp-for="Input.Revision" />
+        <label asp-for="Input.Name"></label><input asp-for="Input.Name" maxlength="160" autocomplete="organization" aria-describedby="name-help" />
+        <p id="name-help" class="field-hint">Hasta 160 caracteres. La organización se crea activa.</p>
+        <div class="form-actions"><button type="submit" class="button-primary button-inline">Guardar organización</button><a asp-page="Index" class="button-secondary">Cancelar</a></div>
+    </form>
+</div>

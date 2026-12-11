@@ -4,7 +4,7 @@ using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.Extensions.Configuration;
 
-namespace Nexo.Web.Tests;
+namespace Nexo.Testing;
 
 public sealed class NexoFactory(string directory) : WebApplicationFactory<Program>
 {
@@ -16,8 +16,8 @@ public sealed class NexoFactory(string directory) : WebApplicationFactory<Progra
                 ["Nexo:OpenBrowser"] = "false", ["Logging:LogLevel:Default"] = "Warning" }));
     }
 
-    public HttpClient Browser() => CreateClient(new WebApplicationFactoryClientOptions
-        { AllowAutoRedirect = false, HandleCookies = true, BaseAddress = new Uri("http://localhost") });
+    public HttpClient Browser(bool handleCookies = true) => CreateClient(new WebApplicationFactoryClientOptions
+        { AllowAutoRedirect = false, HandleCookies = handleCookies, BaseAddress = new Uri("http://localhost") });
 
     public static async Task<string> TokenAsync(HttpClient client, string path = "/Acceso/Entrar")
     {
@@ -25,6 +25,15 @@ public sealed class NexoFactory(string directory) : WebApplicationFactory<Progra
         var match = Regex.Match(html, "name=\"__RequestVerificationToken\"[^>]*value=\"([^\"]+)\"");
         Assert.True(match.Success, "La página debe incluir un token antifalsificación.");
         return WebUtility.HtmlDecode(match.Groups[1].Value);
+    }
+
+    public static IReadOnlyList<string> ValidationErrors(string html)
+    {
+        // Los atributos data-val-* contienen textos incluso cuando no hay errores visibles.
+        var summary = Regex.Match(html, @"<div\b(?=[^>]*\bdata-valmsg-summary=""true"")[^>]*>(.*?)</div>", RegexOptions.Singleline | RegexOptions.IgnoreCase);
+        Assert.True(summary.Success, "La página debe incluir el resumen de validación.");
+        return Regex.Matches(summary.Groups[1].Value, @"<li\b[^>]*>(.*?)</li>", RegexOptions.Singleline | RegexOptions.IgnoreCase)
+            .Select(x => WebUtility.HtmlDecode(x.Groups[1].Value).Trim()).ToArray();
     }
 
     public static async Task<HttpResponseMessage> LoginAsync(HttpClient client, string user = "carlos",

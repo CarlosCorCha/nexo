@@ -1,0 +1,51 @@
+{
+  "rightMargin": 310,
+  "strokeWidth": 2,
+  "fontSize": 16,
+  "marks": [
+    {
+      "type": "rect",
+      "x": 40,
+      "y": 346,
+      "width": 735,
+      "height": 50
+    },
+    {
+      "type": "arrow",
+      "x": 851,
+      "y": 371,
+      "toX": 776,
+      "toY": 371
+    },
+    {
+      "type": "note",
+      "x": 846,
+      "y": 315,
+      "width": 270,
+      "height": 100,
+      "text": "1. El servidor bloquea la baja del equipo con pertenencias activas."
+    },
+    {
+      "type": "rect",
+      "x": 41,
+      "y": 571,
+      "width": 732,
+      "height": 134
+    },
+    {
+      "type": "arrow",
+      "x": 850,
+      "y": 620,
+      "toX": 776,
+      "toY": 620
+    },
+    {
+      "type": "note",
+      "x": 846,
+      "y": 529,
+      "width": 270,
+      "height": 120,
+      "text": "2. Carlos y Ana siguen en el equipo. Las pertenencias se consultan; no se editan."
+    }
+  ]
+}

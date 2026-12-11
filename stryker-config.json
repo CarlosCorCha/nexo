@@ -1,0 +1,15 @@
+{
+  "stryker-config": {
+    "project": "Nexo.Web.csproj",
+    "test-projects": [
+      "../../tests/Nexo.UnitTests/Nexo.UnitTests.csproj"
+    ],
+    "mutate": [
+      "Infrastructure/LocalStartupConfiguration.cs",
+      "Infrastructure/OfficeTime.cs"
+    ],
+    "reporters": ["progress", "html", "json", "cleartext"],
+    "concurrency": 2,
+    "thresholds": {"high": 90, "low": 80, "break": 80}
+  }
+}

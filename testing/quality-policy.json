@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "expectedSuites": ["unitarias", "integracion", "aceptacion"],
+  "allowFailedTests": false,
+  "allowSkippedTests": false,
+  "criticalCoverage": [
+    {"file": "src/Nexo.Web/Infrastructure/LocalStartupConfiguration.cs", "linePercent": 100, "branchPercent": 100, "minimumBranches": 1},
+    {"file": "src/Nexo.Web/Infrastructure/OfficeTime.cs", "linePercent": 100, "branchPercent": 100, "minimumBranches": 1}
+  ],
+  "globalCoverage": "Informativa; no equivale a cobertura de requisitos ni a ausencia de defectos.",
+  "coverageExclusions": "Migraciones y snapshots de EF generados, archivos .g.cs/.g.i.cs y obj, tipos marcados GeneratedCodeAttribute. Se conserva el código async y las páginas/controladores escritos a mano.",
+  "mutationScope": ["Infrastructure/LocalStartupConfiguration.cs", "Infrastructure/OfficeTime.cs", "Pages/Acceso/Entrar.cshtml.cs"],
+  "mutationThreshold": 80,
+  "mutationInterpretation": "Umbral mínimo de detección en el subconjunto seleccionado. Revisar supervivientes y no cubiertos; un resultado global no sustituye la revisión de una regla crítica."
+}

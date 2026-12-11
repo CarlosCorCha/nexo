@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-11",
+  "fuente": "Confirmaciones expresas de Carlos en la conversación del 11/12; no se ha consultado un correo adicional.",
+  "ajuste_docente": {
+    "revision": "2026-12-11",
+    "cierre": "2026-12-14",
+    "aceptado_segun_carlos": true
+  },
+  "aceptacion_personal": {
+    "elementos": [
+      "HU04",
+      "HU05"
+    ],
+    "texto": "Sí; he revisado y acepto esos mantenimientos",
+    "estado": "Aceptados por Carlos"
+  },
+  "limites": [
+    "No se registra el cierre formal de I02 antes del 14.",
+    "La aceptación de los mantenimientos no acredita el informe, el vídeo ni todos los elementos generales.",
+    "No se infieren nuevas horas personales."
+  ]
+}

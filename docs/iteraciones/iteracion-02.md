@@ -1,5 +1,9 @@
 # Segunda iteración de Nexo
 
+> Publicación del 11/12: Carlos autoriza expresamente los archivos académicos y las cuentas ficticias. Fuentes, capturas y paquetes están disponibles en [I02](https://github.com/CarlosCorCha/nexo/releases/tag/I02-revision-20261211) y [I03](https://github.com/CarlosCorCha/nexo/releases/tag/I03-equipos-20261211). Las menciones anteriores a publicación pendiente describen el estado previo. Las etiquetas de ambas Releases se conservan; el estado de integración se consulta en el [PR #68](https://github.com/CarlosCorCha/nexo/pull/68).
+
+> Actualización del 11/12/2026: Carlos comunica que el profesor acepta la revisión del 11 y el cierre del 14. Carlos ha probado y aceptado organización y empleados. El cierre formal, el vídeo de esta iteración y el informe siguen pendientes. [Registro fechado](../../soporte/planificacion/confirmacion-20261211.json). Las menciones a revisión o autorización pendiente del 2/12 describen el estado histórico de ese día.
+
 Planificación 0.8, revisión del 2/12/2026. El documento enviado el 30/11 conserva la versión 0.7.
 
 ## Objetivo y calendario
@@ -15,6 +19,8 @@ Completar el modelo de dominio y los escenarios de demostración, e incorporar l
 | Plazo general del aula para informes intermedios | 14/01/2027, según captura aportada el 1/12 |
 
 La revisión del 2/12 adapta la capacidad y aplica el feedback metodológico. Se mantienen los siete elementos, sus criterios y las diecinueve tareas, con 32 horas estimadas. Las horas no son dedicación real confirmada. La disponibilidad de revisión es reducida del 3 al 10; los controles técnicos no anticipan la aceptación personal.
+
+El profesor ha aclarado que el plazo general del campus no sustituye al calendario de cada iteración. El cierre revisado del 14/12 es un ajuste interno confirmado por Carlos; la respuesta compartida no lo autoriza expresamente. [Aclaración y alcance](../../soporte/planificacion/aclaracion-calendario-20261202.json).
 
 ## Tareas de esta iteración
 
@@ -91,3 +97,7 @@ Código de la segunda iteración preparado en local; publicación en GitHub pend
 Organización y empleados incorporan lista, detalle, alta, cambio y baja lógica, con autorización, duplicados y concurrencia. Se prepara el restablecimiento explícito sin eliminar cuentas. Pasan 141 pruebas y las doce comprobaciones del ZIP final. El código continúa preparado en local, pendiente de autorización para publicarlo con las cuentas ficticias.
 
 [Guía de revisión y reproducción](catalogos-02.md) · [Evidencias](../../soporte/evidencias/I02/catalogos/avance.json). La revisión personal del 11 y el cierre del 14 siguen previstos.
+
+## Estado vigente al 11/12
+
+Organización y empleados quedan aceptados por Carlos; sus seis tareas están hechas. Las restantes aportaciones técnicas permanecen en revisión y el cierre formal continúa previsto el 14. La revisión de seguridad y de las cuatro zonas conserva su evidencia separada; no se atribuye al 2/12. [Revisión técnica](../../soporte/evidencias/I02/revision-20261211/revision.json) · [Preparación de I03](iteracion-03.md).

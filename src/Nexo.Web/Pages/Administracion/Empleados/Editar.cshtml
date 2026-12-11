@@ -1,0 +1,17 @@
+@page "{id:long?}"
+@model Nexo.Web.Pages.Administracion.Empleados.EditarModel
+@{ var editing = RouteData.Values["id"] is not null; ViewData["Title"] = editing ? "Editar empleado" : "Nuevo empleado"; }
+<div class="page-content narrow-content">
+    <a class="back-link" asp-page="Index">← Empleados</a><div class="page-heading"><div><p class="eyebrow">DIRECTORIO DE PERSONAS</p><h1>@ViewData["Title"]<span class="accent">.</span></h1><p class="intro">Datos de la persona, sin crear una cuenta de acceso.</p></div></div>
+    <form method="post" class="catalog-form profile-card">
+        <div asp-validation-summary="All" class="validation-summary" role="alert"></div><input type="hidden" asp-for="Input.Revision" />
+        <div class="form-grid">
+            <div><label asp-for="Input.DisplayName"></label><input asp-for="Input.DisplayName" maxlength="120" autocomplete="name" /></div>
+            <div><label asp-for="Input.Code"></label><input asp-for="Input.Code" maxlength="24" aria-describedby="code-help" autocomplete="off" /><p class="field-hint" id="code-help">Código único en la organización; se guarda en mayúsculas.</p></div>
+            <div class="form-wide"><label asp-for="Input.Email"></label><input asp-for="Input.Email" maxlength="160" type="email" autocomplete="email" /></div>
+            <div><label asp-for="Input.OrganizationId"></label><select asp-for="Input.OrganizationId"><option value="0">Selecciona una organización</option>@foreach(var item in Model.Organizations) { <option value="@item.Id">@item.Name</option> }</select><p class="field-hint">La organización de un empleado existente se conserva.</p></div>
+            <div><label asp-for="Input.DepartmentId"></label><select asp-for="Input.DepartmentId"><option value="">Sin departamento</option>@foreach(var item in Model.Departments) { <option value="@item.Id">@item.Name</option> }</select></div>
+        </div>
+        <div class="form-actions"><button type="submit" class="button-primary button-inline">Guardar empleado</button><a asp-page="Index" class="button-secondary">Cancelar</a></div>
+    </form>
+</div>

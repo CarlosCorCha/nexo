@@ -20,7 +20,7 @@
             <nav aria-label="Navegación principal">
                 <a asp-page="/Index" aria-current="@(currentPage == "/Index" ? "page" : null)">Mi espacio</a>
                 <a asp-page="/Perfil" aria-current="@(currentPage == "/Perfil" ? "page" : null)">Mi perfil</a>
-                @if (User.IsInRole(DemoAccounts.AdministratorRole)) { <a asp-page="/Administracion/Index" aria-current="@(currentPage == "/Administracion/Index" ? "page" : null)">Administración</a> }
+                @if (User.IsInRole(DemoAccounts.AdministratorRole)) { <a asp-page="/Administracion/Index" aria-current="@(currentPage?.StartsWith("/Administracion/", StringComparison.Ordinal) == true ? "page" : null)">Administración</a> }
             </nav>
             <form method="post" asp-page="/Acceso/Salir"><button class="button-quiet" type="submit">Cerrar sesión</button></form>
         }

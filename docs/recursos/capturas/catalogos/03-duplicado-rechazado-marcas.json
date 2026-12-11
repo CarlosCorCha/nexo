@@ -1,0 +1,52 @@
+{
+  "rightMargin": 310,
+  "strokeWidth": 2,
+  "fontSize": 24,
+  "color": "#dd252d",
+  "marks": [
+    {
+      "type": "rect",
+      "x": 45,
+      "y": 190,
+      "width": 690,
+      "height": 62
+    },
+    {
+      "type": "rect",
+      "x": 392,
+      "y": 298,
+      "width": 338,
+      "height": 62
+    },
+    {
+      "type": "arrow",
+      "x": 800,
+      "y": 223,
+      "toX": 740,
+      "toY": 223
+    },
+    {
+      "type": "note",
+      "x": 795,
+      "y": 142,
+      "width": 270,
+      "height": 155,
+      "text": "1. El servidor rechaza el código repetido y conserva los datos escritos."
+    },
+    {
+      "type": "arrow",
+      "x": 800,
+      "y": 399,
+      "toX": 735,
+      "toY": 330
+    },
+    {
+      "type": "note",
+      "x": 795,
+      "y": 340,
+      "width": 270,
+      "height": 155,
+      "text": "2. EMP001 pertenece a Carlos. El nuevo empleado no se crea."
+    }
+  ]
+}

@@ -225,9 +225,10 @@
         "Alta, lista, detalle, modificación y baja lógica de organización disponibles para Ana.",
         "El nombre procede de la persistencia y se conserva tras reiniciar."
       ],
-      "estado": "En revisión",
+      "estado": "Hecho",
       "issue": 55,
-      "url": "https://github.com/CarlosCorCha/nexo/issues/55"
+      "url": "https://github.com/CarlosCorCha/nexo/issues/55",
+      "aceptacion": "Carlos, 11/12/2026; confirmacion-20261211.json"
     },
     {
       "id": "I02-HU04-T02",
@@ -241,9 +242,10 @@
         "Se impide una segunda organización activa y se validan los obligatorios.",
         "La baja con relaciones activas se bloquea; sin dependencias, la baja lógica conserva el historial."
       ],
-      "estado": "En revisión",
+      "estado": "Hecho",
       "issue": 56,
-      "url": "https://github.com/CarlosCorCha/nexo/issues/56"
+      "url": "https://github.com/CarlosCorCha/nexo/issues/56",
+      "aceptacion": "Carlos, 11/12/2026; confirmacion-20261211.json"
     },
     {
       "id": "I02-HU04-T03",
@@ -257,9 +259,10 @@
         "Datos inválidos conservan el estado anterior y muestran errores comprensibles.",
         "El reinicio conserva nombre, identificador y resultado de la baja."
       ],
-      "estado": "En revisión",
+      "estado": "Hecho",
       "issue": 57,
-      "url": "https://github.com/CarlosCorCha/nexo/issues/57"
+      "url": "https://github.com/CarlosCorCha/nexo/issues/57",
+      "aceptacion": "Carlos, 11/12/2026; confirmacion-20261211.json"
     },
     {
       "id": "I02-HU05-T01",
@@ -273,9 +276,10 @@
         "Alta, lista, detalle, modificación y baja lógica de empleados disponibles para Ana.",
         "El empleado se guarda independientemente de las dos cuentas precargadas."
       ],
-      "estado": "En revisión",
+      "estado": "Hecho",
       "issue": 58,
-      "url": "https://github.com/CarlosCorCha/nexo/issues/58"
+      "url": "https://github.com/CarlosCorCha/nexo/issues/58",
+      "aceptacion": "Carlos, 11/12/2026; confirmacion-20261211.json"
     },
     {
       "id": "I02-HU05-T02",
@@ -289,9 +293,10 @@
         "Se rechazan obligatorios ausentes e identificadores duplicados, también frente a conflictos simultáneos.",
         "Una solicitud activa bloquea la baja y una persona sin dependencias sirve de control."
       ],
-      "estado": "En revisión",
+      "estado": "Hecho",
       "issue": 59,
-      "url": "https://github.com/CarlosCorCha/nexo/issues/59"
+      "url": "https://github.com/CarlosCorCha/nexo/issues/59",
+      "aceptacion": "Carlos, 11/12/2026; confirmacion-20261211.json"
     },
     {
       "id": "I02-HU05-T03",
@@ -305,9 +310,10 @@
         "El historial y la persistencia mantienen las referencias después de las operaciones y del reinicio.",
         "El alta de empleado no crea credenciales; se conserva el rechazo de acceso de Carlos."
       ],
-      "estado": "En revisión",
+      "estado": "Hecho",
       "issue": 60,
-      "url": "https://github.com/CarlosCorCha/nexo/issues/60"
+      "url": "https://github.com/CarlosCorCha/nexo/issues/60",
+      "aceptacion": "Carlos, 11/12/2026; confirmacion-20261211.json"
     },
     {
       "id": "I01-GE02-APORTE",

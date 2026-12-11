@@ -1,0 +1,23 @@
+{
+  "fecha": "2026-12-11",
+  "cambios": [
+    "Dependencias Identity, EF Core y Mvc.Testing 10.0.16; runtime autónomo de publicación 10.0.16; restauración bloqueada sin ocultar la auditoría NuGet.",
+    "La carga inicial de ET05 crea cuatro zonas y dieciséis puestos. La versión anterior creaba una sola zona; se corrige esa incoherencia, sin ampliar el alcance.",
+    "El marcador de inicialización impide modificar bases existentes. Para ver las cuatro zonas en una copia anterior se necesita un restablecimiento explícito en una copia desechable."
+  ],
+  "fuente_alerta": "https://github.com/advisories/GHSA-47j5-f64q-w7xc",
+  "pruebas": 141,
+  "comprobaciones_paquete": 12,
+  "fuentes": {
+    "commit": "c5496bf5f593d3e9a043a6fd90868c5e2481219f",
+    "fuentes_sha256": "3c86e85512cda64cc7045fdd4b7e0a7d91edf363927ea1bc4a7de36827031c5a",
+    "archivos": 82
+  },
+  "paquete_sha256": "446f8003c2256f0ab5095ef907b5df823041801d06ae5d11513ad04d14fba474",
+  "horas_personales_confirmadas": null,
+  "limites": [
+    "Pruebas del ZIP en este equipo, sin certificar Windows limpio.",
+    "No se sobrescribe la revisión del 2/12 ni las entregas enviadas en noviembre.",
+    "La aceptación de los dos mantenimientos se registra separada del cierre formal de I02 y de los cambios técnicos posteriores."
+  ]
+}

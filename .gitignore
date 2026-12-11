@@ -3,6 +3,7 @@
 **/Datos/
 **/TestResults/
 artifacts/
+**/StrykerOutput/
 .vs/
 .idea/
 *.user

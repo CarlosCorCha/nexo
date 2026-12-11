@@ -19,6 +19,7 @@ public static class DemoAccounts
             if (!await roles.RoleExistsAsync(role)) Ensure(await roles.CreateAsync(new IdentityRole(role)));
         await AddAsync("carlos", "Carlos", "Nexo.Carlos2026!", EmployeeRole);
         await AddAsync("ana", "Ana", "Nexo.Ana2026!", AdministratorRole);
+        await OfficeDemoData.InitializeAsync(db, DateTime.UtcNow);
         await transaction.CommitAsync();
 
         async Task AddAsync(string name, string display, string password, string role)

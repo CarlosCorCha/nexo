@@ -1,0 +1,493 @@
+{
+  "fechaRegistroUtc": "2026-11-29T10:46:31.0440153+00:00",
+  "alcance": "Acceso y persistencia técnica actuales; no se implementan funciones nuevas ni se cambian criterios del backlog.",
+  "base": "La referencia inicial ejecutó correctamente las diecisiete pruebas de integración existentes.",
+  "suites": [
+    {
+      "suite": "unitarias",
+      "total": 45,
+      "correctas": 45,
+      "fallidas": 0,
+      "sinSuperar": 0,
+      "fechaUtc": "2026-11-29T11:38:39.6933346+01:00"
+    },
+    {
+      "suite": "integracion",
+      "total": 27,
+      "correctas": 27,
+      "fallidas": 0,
+      "sinSuperar": 0,
+      "fechaUtc": "2026-11-29T11:38:53.7997013+01:00"
+    },
+    {
+      "suite": "aceptacion",
+      "total": 6,
+      "correctas": 6,
+      "fallidas": 0,
+      "sinSuperar": 0,
+      "fechaUtc": "2026-11-29T11:39:01.8018052+01:00"
+    }
+  ],
+  "cobertura": {
+    "lineas": 189.0,
+    "lineasCubiertas": 176.0,
+    "ramas": 118.0,
+    "ramasCubiertas": 105.0,
+    "porcentajeLineas": 93.12,
+    "porcentajeRamas": 88.98,
+    "archivos": [
+      {
+        "archivo": "src/Nexo.Web/Data/ApplicationDbContext.cs",
+        "lineas": 4,
+        "lineasCubiertas": 4,
+        "ramas": 0,
+        "ramasCubiertas": 0,
+        "porcentajeLineas": 100.0,
+        "porcentajeRamas": null
+      },
+      {
+        "archivo": "src/Nexo.Web/Data/DemoAccounts.cs",
+        "lineas": 21,
+        "lineasCubiertas": 20,
+        "ramas": 10,
+        "ramasCubiertas": 9,
+        "porcentajeLineas": 95.24,
+        "porcentajeRamas": 90.0
+      },
+      {
+        "archivo": "src/Nexo.Web/Data/DesignTimeDbContextFactory.cs",
+        "lineas": 2,
+        "lineasCubiertas": 0,
+        "ramas": 0,
+        "ramasCubiertas": 0,
+        "porcentajeLineas": 0.0,
+        "porcentajeRamas": null
+      },
+      {
+        "archivo": "src/Nexo.Web/Data/NexoUser.cs",
+        "lineas": 2,
+        "lineasCubiertas": 2,
+        "ramas": 0,
+        "ramasCubiertas": 0,
+        "porcentajeLineas": 100.0,
+        "porcentajeRamas": null
+      },
+      {
+        "archivo": "src/Nexo.Web/Infrastructure/DataDirectory.cs",
+        "lineas": 17,
+        "lineasCubiertas": 16,
+        "ramas": 4,
+        "ramasCubiertas": 2,
+        "porcentajeLineas": 94.12,
+        "porcentajeRamas": 50.0
+      },
+      {
+        "archivo": "src/Nexo.Web/Infrastructure/LocalStartupConfiguration.cs",
+        "lineas": 6,
+        "lineasCubiertas": 6,
+        "ramas": 16,
+        "ramasCubiertas": 16,
+        "porcentajeLineas": 100.0,
+        "porcentajeRamas": 100.0
+      },
+      {
+        "archivo": "src/Nexo.Web/Infrastructure/OfficeTime.cs",
+        "lineas": 3,
+        "lineasCubiertas": 3,
+        "ramas": 2,
+        "ramasCubiertas": 2,
+        "porcentajeLineas": 100.0,
+        "porcentajeRamas": 100.0
+      },
+      {
+        "archivo": "src/Nexo.Web/Pages/_ViewStart.cshtml",
+        "lineas": 1,
+        "lineasCubiertas": 1,
+        "ramas": 0,
+        "ramasCubiertas": 0,
+        "porcentajeLineas": 100.0,
+        "porcentajeRamas": null
+      },
+      {
+        "archivo": "src/Nexo.Web/Pages/Acceso/Denegado.cshtml",
+        "lineas": 1,
+        "lineasCubiertas": 1,
+        "ramas": 2,
+        "ramasCubiertas": 2,
+        "porcentajeLineas": 100.0,
+        "porcentajeRamas": 100.0
+      },
+      {
+        "archivo": "src/Nexo.Web/Pages/Acceso/Denegado.cshtml.cs",
+        "lineas": 1,
+        "lineasCubiertas": 1,
+        "ramas": 0,
+        "ramasCubiertas": 0,
+        "porcentajeLineas": 100.0,
+        "porcentajeRamas": null
+      },
+      {
+        "archivo": "src/Nexo.Web/Pages/Acceso/Entrar.cshtml",
+        "lineas": 1,
+        "lineasCubiertas": 1,
+        "ramas": 2,
+        "ramasCubiertas": 2,
+        "porcentajeLineas": 100.0,
+        "porcentajeRamas": 100.0
+      },
+      {
+        "archivo": "src/Nexo.Web/Pages/Acceso/Entrar.cshtml.cs",
+        "lineas": 21,
+        "lineasCubiertas": 21,
+        "ramas": 18,
+        "ramasCubiertas": 17,
+        "porcentajeLineas": 100.0,
+        "porcentajeRamas": 94.44
+      },
+      {
+        "archivo": "src/Nexo.Web/Pages/Acceso/Salir.cshtml.cs",
+        "lineas": 5,
+        "lineasCubiertas": 5,
+        "ramas": 0,
+        "ramasCubiertas": 0,
+        "porcentajeLineas": 100.0,
+        "porcentajeRamas": null
+      },
+      {
+        "archivo": "src/Nexo.Web/Pages/Administracion/Index.cshtml",
+        "lineas": 3,
+        "lineasCubiertas": 3,
+        "ramas": 4,
+        "ramasCubiertas": 4,
+        "porcentajeLineas": 100.0,
+        "porcentajeRamas": 100.0
+      },
+      {
+        "archivo": "src/Nexo.Web/Pages/Administracion/Index.cshtml.cs",
+        "lineas": 9,
+        "lineasCubiertas": 9,
+        "ramas": 0,
+        "ramasCubiertas": 0,
+        "porcentajeLineas": 100.0,
+        "porcentajeRamas": null
+      },
+      {
+        "archivo": "src/Nexo.Web/Pages/Error.cshtml",
+        "lineas": 1,
+        "lineasCubiertas": 0,
+        "ramas": 2,
+        "ramasCubiertas": 0,
+        "porcentajeLineas": 0.0,
+        "porcentajeRamas": 0.0
+      },
+      {
+        "archivo": "src/Nexo.Web/Pages/Error.cshtml.cs",
+        "lineas": 2,
+        "lineasCubiertas": 0,
+        "ramas": 0,
+        "ramasCubiertas": 0,
+        "porcentajeLineas": 0.0,
+        "porcentajeRamas": null
+      },
+      {
+        "archivo": "src/Nexo.Web/Pages/Index.cshtml",
+        "lineas": 3,
+        "lineasCubiertas": 3,
+        "ramas": 8,
+        "ramasCubiertas": 4,
+        "porcentajeLineas": 100.0,
+        "porcentajeRamas": 50.0
+      },
+      {
+        "archivo": "src/Nexo.Web/Pages/Index.cshtml.cs",
+        "lineas": 4,
+        "lineasCubiertas": 4,
+        "ramas": 0,
+        "ramasCubiertas": 0,
+        "porcentajeLineas": 100.0,
+        "porcentajeRamas": null
+      },
+      {
+        "archivo": "src/Nexo.Web/Pages/Perfil.cshtml",
+        "lineas": 3,
+        "lineasCubiertas": 3,
+        "ramas": 2,
+        "ramasCubiertas": 2,
+        "porcentajeLineas": 100.0,
+        "porcentajeRamas": 100.0
+      },
+      {
+        "archivo": "src/Nexo.Web/Pages/Perfil.cshtml.cs",
+        "lineas": 6,
+        "lineasCubiertas": 6,
+        "ramas": 0,
+        "ramasCubiertas": 0,
+        "porcentajeLineas": 100.0,
+        "porcentajeRamas": null
+      },
+      {
+        "archivo": "src/Nexo.Web/Pages/Shared/_Layout.cshtml",
+        "lineas": 5,
+        "lineasCubiertas": 5,
+        "ramas": 44,
+        "ramasCubiertas": 42,
+        "porcentajeLineas": 100.0,
+        "porcentajeRamas": 95.45
+      },
+      {
+        "archivo": "src/Nexo.Web/Program.cs",
+        "lineas": 68,
+        "lineasCubiertas": 62,
+        "ramas": 4,
+        "ramasCubiertas": 3,
+        "porcentajeLineas": 91.18,
+        "porcentajeRamas": 75.0
+      }
+    ]
+  },
+  "exclusiones": "Migraciones y snapshots de EF generados, archivos .g.cs/.g.i.cs y obj, tipos marcados GeneratedCodeAttribute. Se conserva el código async y las páginas/controladores escritos a mano.",
+  "mutacion": {
+    "fechaUtc": "2026-11-29T11:41:41.9372343+01:00",
+    "estado": "Correcto",
+    "umbral": 80,
+    "perfiles": [
+      {
+        "perfil": "Reglas",
+        "codigoSalida": 0,
+        "estados": {
+          "Killed": 29,
+          "Ignored": 64,
+          "CompileError": 5,
+          "Survived": 1
+        },
+        "detectados": 29,
+        "validos": 30,
+        "puntuacion": 96.67,
+        "informe": "C:\\Users\\carlos\\Documents\\ChatGPT\\47_Proyecto de Ingeniería del Software\\nexo\\artifacts\\calidad\\20261129-103832-004083\\mutacion\\reglas\\reports\\mutation-report.json",
+        "sha256": "05a4da8afc6f9f4389fce589673daa19f4e1c0dc64196601e216fb37bcf6bed2"
+      },
+      {
+        "perfil": "Acceso",
+        "codigoSalida": 0,
+        "estados": {
+          "Killed": 27,
+          "Ignored": 65,
+          "Survived": 1,
+          "CompileError": 4
+        },
+        "detectados": 27,
+        "validos": 28,
+        "puntuacion": 96.43,
+        "informe": "C:\\Users\\carlos\\Documents\\ChatGPT\\47_Proyecto de Ingeniería del Software\\nexo\\artifacts\\calidad\\20261129-103832-004083\\mutacion\\acceso\\reports\\mutation-report.json",
+        "sha256": "c7b40fe72441d2876bb679d9d739ede7ac98b98ebd9e40501e95d56c3c7113c5"
+      }
+    ],
+    "errores": []
+  },
+  "supervivientesRevisados": [
+    {
+      "perfil": "Reglas",
+      "archivo": "src/Nexo.Web/Infrastructure/OfficeTime.cs",
+      "id": "269",
+      "linea": 9,
+      "estado": "Survived",
+      "reemplazo": "\"\"",
+      "revision": "Cultura invariante y es-ES producen el mismo formato numérico con el patrón actual; equivalencia revisada."
+    },
+    {
+      "perfil": "Acceso",
+      "archivo": "src/Nexo.Web/Pages/Acceso/Entrar.cshtml.cs",
+      "id": "290",
+      "linea": 30,
+      "estado": "Survived",
+      "reemplazo": "\"Stryker was here!\"",
+      "revision": "Cambiar la clave del error no altera el mensaje mostrado por el resumen All ni se consulta después; equivalencia revisada en el contexto actual."
+    }
+  ],
+  "controles": [
+    {
+      "control": "Acepta una ejecución completa válida",
+      "correcto": true,
+      "rechazo": null
+    },
+    {
+      "control": "Rechaza una suite ausente",
+      "correcto": true,
+      "rechazo": "Falta el resultado de aceptacion"
+    },
+    {
+      "control": "Rechaza una prueba fallida",
+      "correcto": true,
+      "rechazo": "La suite unitarias tiene pruebas fallidas, omitidas o no ejecutadas."
+    },
+    {
+      "control": "Rechaza una regla crítica sin cobertura",
+      "correcto": true,
+      "rechazo": "Cobertura insuficiente de src/Nexo.Web/Infrastructure/LocalStartupConfiguration.cs"
+    },
+    {
+      "control": "Rechaza la desaparición de una regla crítica",
+      "correcto": true,
+      "rechazo": "No aparece la regla crítica src/Nexo.Web/Infrastructure/OfficeTime.cs"
+    },
+    {
+      "control": "Rechaza ramas ausentes en una regla que contiene decisiones",
+      "correcto": true,
+      "rechazo": "Regla crítica sin líneas o ramas instrumentadas: src/Nexo.Web/Infrastructure/OfficeTime.cs"
+    },
+    {
+      "control": "Rechaza adjuntos contradictorios",
+      "correcto": true,
+      "rechazo": "Existen informes de cobertura diferentes dentro de unitarias"
+    }
+  ],
+  "paquete": {
+    "archivo": "Nexo-verificacion-calidad-20261129-win-x64.zip",
+    "sha256": "5b756f3d9436501012968cfdb46641b200310e2b21ee0adf4f2568090ba5d99b",
+    "fechaPruebaUtc": "2026-11-29T11:43:26.8660872+01:00",
+    "comprobaciones": [
+      {
+        "comprobacion": "El ZIP extraído arranca con su propio runtime y crea SQLite",
+        "correcta": true
+      },
+      {
+        "comprobacion": "Solo escucha en 127.0.0.1",
+        "correcta": true
+      },
+      {
+        "comprobacion": "Una página protegida exige autenticación",
+        "correcta": true
+      },
+      {
+        "comprobacion": "Acceso de Carlos en el ejecutable publicado",
+        "correcta": true
+      },
+      {
+        "comprobacion": "El perfil propio se consulta tras acceder",
+        "correcta": true
+      },
+      {
+        "comprobacion": "El ejecutable rechaza administración para el empleado",
+        "correcta": true
+      },
+      {
+        "comprobacion": "CSS y marca se sirven desde la carpeta publicada",
+        "correcta": true
+      },
+      {
+        "comprobacion": "Una segunda instancia sobre los mismos datos falla de forma controlada",
+        "correcta": true
+      },
+      {
+        "comprobacion": "Puerto ocupado: error comprensible sin cerrar el proceso existente",
+        "correcta": true
+      },
+      {
+        "comprobacion": "Una ubicación de datos no válida presenta un error de arranque",
+        "correcta": true
+      },
+      {
+        "comprobacion": "Reinicio: se conservan la sesión y la información del perfil",
+        "correcta": true
+      },
+      {
+        "comprobacion": "El último acceso guardado permanece sin un nuevo login",
+        "correcta": true
+      }
+    ],
+    "estado": "Paquete de verificación de esta refactorización; no sustituye la referencia histórica I01.1."
+  },
+  "evidencias": [
+    {
+      "archivo": "artifacts/calidad/20261129-103832-004083/resumen.json",
+      "sha256": "2a1db1c152e7d4b25bcb74a4aab6dd7e6572e5c80b91c8e21f86e38ffd44d4ce"
+    },
+    {
+      "archivo": "artifacts/calidad/20261129-103832-004083/resumen.html",
+      "sha256": "0ef84246e5a0c2c6bd820075d817362cbe01d92114f3eee7b657dce84da340ae"
+    },
+    {
+      "archivo": "artifacts/calidad/20261129-103832-004083/mutacion/resumen-mutacion.json",
+      "sha256": "ff977d8845b86fd08de45e0909e73a24e9f5898f4f22a0322484a1ad62cabcf2"
+    },
+    {
+      "archivo": "artifacts/calidad/autocomprobacion-060c2e56e77d4d068b935f9758075fb0/controles.json",
+      "sha256": "83e376921f1461aa13c6657eb5b0cc56c08772a9081334c4b189671d65bfcd18"
+    },
+    {
+      "archivo": "artifacts/prueba-paquete-bc801ad5c0644c738baccc826a317229/resultado.json",
+      "sha256": "95c10726f7fbe60fcba797df588022baa391ad045b293f7f385abcb56889b20d"
+    },
+    {
+      "archivo": "artifacts/calidad/20261129-103832-004083/mutacion/reglas/reports/mutation-report.json",
+      "sha256": "05a4da8afc6f9f4389fce589673daa19f4e1c0dc64196601e216fb37bcf6bed2"
+    },
+    {
+      "archivo": "artifacts/calidad/20261129-103832-004083/mutacion/acceso/reports/mutation-report.json",
+      "sha256": "c7b40fe72441d2876bb679d9d739ede7ac98b98ebd9e40501e95d56c3c7113c5"
+    }
+  ],
+  "fuentesNormalizadasLF": {
+    "scripts/calidad.ps1": "1dc5925d8346b3e6e4154ef2a372d94357716d73e271bcb71f4ad0c1b8a67743",
+    "scripts/generar-informe.ps1": "3a41ebc0c6ef6abf64326dccea8c6f4f659924900e795168943dca1b7f96318c",
+    "scripts/mutar.ps1": "9405337708201ba1419c6609c95918159500e73c9ae42a8b8a8019a80d7bcb45",
+    "scripts/probar-paquete.ps1": "3b0899e9a4a50b56f581f3b2c45d9bfa7ce0b058c78f9fa95f98c628e95b905f",
+    "scripts/publicar.ps1": "419ce99637b34bc45198ac906e89ecc72091b2b17df4a0b38148a7b6504f7cdf",
+    "scripts/registrar-calidad.ps1": "08697f82efdc571f5b6d625887730d602ae7cbbe74c396d7c8b3a7f82f9429a4",
+    "scripts/reproducir-creacion.ps1": "240bf4ed540789639528e692f1b0fdc94d5f900d05b59567d8dba9a84841a542",
+    "scripts/resumir-calidad.ps1": "96917fbd1d295463697a535387b89ba0c2fa7b1b83799a04164e592622fa4c17",
+    "scripts/validar.ps1": "fb15c5a40e6c30bbe089a1b19cb7deecdda49157121833174d8f28f9e6196bab",
+    "src/Nexo.Web/appsettings.Development.json": "ab25244dd1ea008dcbd08fe9220282aeeb9d64a12c0e2926e71955174f3bb857",
+    "src/Nexo.Web/appsettings.json": "5142a19203cd3ea95e5d74c02d4d2b3c42422e543523ee1988a3c333d2bcbd05",
+    "src/Nexo.Web/Data/ApplicationDbContext.cs": "b8b99227c6ae1dd7e71244d9854d05133de8ec6e8199582d466c818a34667606",
+    "src/Nexo.Web/Data/DemoAccounts.cs": "65d5d32a8e458ff38d362e3c2840dcf10ffec8daad7999c7504c24f759ca0b28",
+    "src/Nexo.Web/Data/DesignTimeDbContextFactory.cs": "9f257c5a5f4d2327fc372b7b56c395a211a9b0b3acfaf8a3bc305042c839ea09",
+    "src/Nexo.Web/Data/Migrations/20261125202325_InitialAccess.cs": "f83ccb16f5297d4c6193b5399b4430b9b921cf01889b787f66e7f61b3d8a54b7",
+    "src/Nexo.Web/Data/Migrations/20261125202325_InitialAccess.Designer.cs": "ef16af915d0a58fa7b22d477f19ec985d9e6026378695534c40330318b7149c1",
+    "src/Nexo.Web/Data/Migrations/ApplicationDbContextModelSnapshot.cs": "6abfe65e35083f633d9d15bd08bbcc1ad0f0019a6287090b8e67467b1e0fadea",
+    "src/Nexo.Web/Data/NexoUser.cs": "30b9de019a3f9c5ff0fea5e722ad1ea81adb9c36148a1b386587d20c145b40b9",
+    "src/Nexo.Web/Infrastructure/DataDirectory.cs": "f250bfd585a2ff1ecb590553afec13c876b6b1953bb67a9d7846a2033e95a218",
+    "src/Nexo.Web/Infrastructure/LocalStartupConfiguration.cs": "fd6fd7b82bea48ae9d80b5e5028b2494c2694def20d6b875e3bd39ec79955326",
+    "src/Nexo.Web/Infrastructure/OfficeTime.cs": "10ed0b35715ba70b497a610f845dd6bb37db4e9652b4b1bf705e9e01f80e76fe",
+    "src/Nexo.Web/Nexo.Web.csproj": "6bf720d7c1527dd61d6e6644f3f16cfa94363fe00698ad3662195412b4835f6a",
+    "src/Nexo.Web/packages.lock.json": "c3a50069d461c641d042bf81f7abbbb2e9d7964b0c134c232ffff0a6e2bc7b1d",
+    "src/Nexo.Web/packages.win-x64.lock.json": "de65901e0d89794ed1792a008d0e2648eba44e48c4ad6a8239077c41c6dfeeda",
+    "src/Nexo.Web/Pages/Acceso/Denegado.cshtml.cs": "9b69ff119aa6024b4ade4496eddfed093822fa6ae5adede21b35e5be2f22e4c5",
+    "src/Nexo.Web/Pages/Acceso/Entrar.cshtml.cs": "b7fdf18be8523e4dd838b09fc176deeab8db4e7d28f58444d89a1f4c16bcd867",
+    "src/Nexo.Web/Pages/Acceso/Salir.cshtml.cs": "20beb3344b2ff98b705193168ab2a0265317bbf6334313a4218ae3795ba78f46",
+    "src/Nexo.Web/Pages/Administracion/Index.cshtml.cs": "d763fe978bd49bc8a411399927d9f0edb0434babb9f05ae0532e9c55e54867af",
+    "src/Nexo.Web/Pages/Error.cshtml.cs": "ca5a406fc6f1404bc3bfea3dcd552dcac1073108121e88213617020f63c723c8",
+    "src/Nexo.Web/Pages/Index.cshtml.cs": "ee71a2721d88ae8214f7f02d963443b6590e0abc086446931c4ce2b31159d11b",
+    "src/Nexo.Web/Pages/Perfil.cshtml.cs": "821c1a1739cba1447805146c0f9e039e9305361012e2daae93e54a931bd40a87",
+    "src/Nexo.Web/Program.cs": "eebe66443696dea84848fcd080a6d2242b01b939e7197b43f8653d6ad9a0751d",
+    "src/Nexo.Web/Properties/launchSettings.json": "b6d94ab5298cbdf2141f6e2bb9055b5659751b88502bb32e624e187bd96ceb5a",
+    "testing/comprobar-controles.ps1": "59e7304a01631e6bf92c34ff43fda482b8dff119f69704ed7efcdc207f68fd07",
+    "testing/coverage.runsettings": "62bb2ce12c212144248b894b69b248f618257003cfd5ba6c05d8c7e6fcea1903",
+    "testing/quality-policy.json": "81bbf81f005f199f2d15f9dec37151fc8fd9f79c8fb372995a2fd71a65db9eab",
+    "testing/stryker-acceso.json": "179859ca0fe5c2426148e390378566dec037ebfa465e591e2ca2c430d422ef75",
+    "tests/Nexo.AcceptanceTests/Features/AccesoLocal.feature": "b87296d33a6717aeac4fb0f8ba72d5249b8d990b0a26830db17eab434a1e347b",
+    "tests/Nexo.AcceptanceTests/Nexo.AcceptanceTests.csproj": "0ee9c64a751d4d2f978a0631d12f0e61d3912d925856742f46b08a2de733bd22",
+    "tests/Nexo.AcceptanceTests/packages.lock.json": "1751b1691e64d124149738ea64fd559c106bc216b80d77623cd66e47b5bc24bb",
+    "tests/Nexo.AcceptanceTests/Steps/AccesoLocalSteps.cs": "0b95189415b1a08801d7abfcaa8b0faf190b7c45ed356e3a3bfb814e9dcae495",
+    "tests/Nexo.UnitTests/LocalStartupConfigurationTests.cs": "6912cf9900813ebf091153cd5c374abfef6ae339cc3d39504c13ccd76cd4851f",
+    "tests/Nexo.UnitTests/LoginInputTests.cs": "58e2f13177d5f85180f86380156d7866e681d8ce70cd997fa03a0e7e39c546d2",
+    "tests/Nexo.UnitTests/Nexo.UnitTests.csproj": "b8803eb3b7a8aa64c15a23c59e3d5cd6da2f8c2056ec624e6e90c9b0787db355",
+    "tests/Nexo.UnitTests/OfficeTimeTests.cs": "140c8614bbeebadda673f10bec0f6439812e535c901d068b53e4f6bf23bef959",
+    "tests/Nexo.UnitTests/packages.lock.json": "679a5b11708bf2dd79f3967d9fa7e580067a24bef54c672c46690bd2bb1043ca",
+    "tests/Nexo.Web.Tests/AccessTests.cs": "057c99465d2829998159af50acb66627f3361faedcc18b1e03758f63e1333bfa",
+    "tests/Nexo.Web.Tests/Nexo.Web.Tests.csproj": "67747ad7ef656b497ecfcc509dde3222f66a035460f140fb2377f3f60064bb49",
+    "tests/Nexo.Web.Tests/packages.lock.json": "54b3c65186dae33c846774ae2e7299777404e675fec5953491728db1cd10d0b7",
+    "tests/Support/NexoFactory.cs": "8f44f2bca1b15be2b76c7af9c4a73e5da98fe5ebd3e2c0eda7d7af8c5e2509fc",
+    ".config/dotnet-tools.json": "612d3bbe495e97390ec9e7d4b6175b5b96acea053ef6f476da06c2854a1c3ee4",
+    "Directory.Build.props": "f977978a8193301a239458efecb22c910d728bc22e61d5bbeac4b65e13dec6e2",
+    "global.json": "f6e73834e1b1d3a1418dbba7f34dd7f51b8c4734b60f27e445e1440673def84a",
+    "Nexo.sln": "defd750eda57747b4d5c9e09e8238dee5b0a1ab9e0d22cdb0419594dc1e1c8eb",
+    "stryker-config.json": "83e9ba49f154a77d3259e42441ad7ccf1f28455139d749e4fc3a4ad07b74eec2"
+  },
+  "limites": [
+    "La cobertura global es informativa y no equivale a cobertura del backlog.",
+    "Los escenarios Gherkin utilizan HTTP y SQLite, sin navegador gráfico.",
+    "La mutación se ejecuta por separado y afecta solo a los archivos seleccionados.",
+    "Los contratos futuros de reservas y automatismos siguen sin implementarse."
+  ]
+}

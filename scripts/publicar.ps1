@@ -8,11 +8,11 @@ $zip = "$destination.zip"
 if ((Test-Path -LiteralPath $destination) -or (Test-Path -LiteralPath $zip) -or (Test-Path -LiteralPath "$zip.evidencia.json")) { throw "Ya existe $destination. Usa otra versión para conservar el paquete anterior." }
 Push-Location $repo
 try {
-    dotnet restore src/Nexo.Web/Nexo.Web.csproj -r win-x64 -p:RuntimeFrameworkVersion=10.0.15 `
+    dotnet restore src/Nexo.Web/Nexo.Web.csproj -r win-x64 -p:RuntimeFrameworkVersion=10.0.16 `
         -p:NuGetLockFilePath=packages.win-x64.lock.json --locked-mode
     if ($LASTEXITCODE -ne 0) { throw 'La restauración bloqueada de Windows ha fallado.' }
     dotnet publish src/Nexo.Web/Nexo.Web.csproj -c Release -r win-x64 --self-contained true `
-        --no-restore -p:RuntimeFrameworkVersion=10.0.15 -p:NuGetLockFilePath=packages.win-x64.lock.json `
+        --no-restore -p:RuntimeFrameworkVersion=10.0.16 -p:NuGetLockFilePath=packages.win-x64.lock.json `
         -p:PublishSingleFile=false -o $destination
     if ($LASTEXITCODE -ne 0) { throw 'La publicación ha fallado.' }
     Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'INICIAR.cmd') -Destination $destination

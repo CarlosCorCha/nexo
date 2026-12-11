@@ -1,7 +1,8 @@
 {
   "title": "Manual de creación de Nexo y SQLite",
   "date": "2026-11-28",
-  "version": "1.1",
+  "revision_date": "2026-11-29",
+  "version": "1.2",
   "purpose": "Construir y comprobar la aplicación local de acceso con dos perfiles, desde una carpeta nueva, utilizando las fuentes de Nexo.",
   "reproduction": "artifacts/reproduccion-20261128-r2",
   "pages": [
@@ -553,6 +554,176 @@
           "type": "link",
           "label": "Microsoft Learn sobre la CLI de EF Core",
           "url": "https://learn.microsoft.com/en-us/ef/core/cli/dotnet"
+        }
+      ]
+    },
+    {
+      "title": "Justificación de la estrategia de pruebas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "La estrategia de Nexo combina pruebas unitarias de reglas aisladas, pruebas de integración con HTTP, Identity y SQLite, y escenarios de aceptación ejecutables. Esta separación concreta el propósito y el entorno de cada prueba, aspectos relevantes en las prácticas industriales de pruebas unitarias (Runeson, 2006). Los escenarios Gherkin expresan ejemplos de comportamiento comprensibles y comprobables; la investigación sobre BDD documenta su uso como especificaciones ejecutables, aunque señala limitaciones en la evidencia industrial disponible (Binamungu & Maro, 2023)."
+        },
+        {
+          "type": "paragraph",
+          "text": "La cobertura se utiliza para localizar código insuficientemente ejercitado y se complementa con análisis de mutación. Una cobertura elevada no implica por sí sola una mayor capacidad de detectar fallos (Inozemtseva & Holmes, 2014), mientras que la detección de mutantes aporta una señal relacionada con la detección de fallos reales en los sistemas estudiados (Just et al., 2014). Los resultados se interpretan dentro de su alcance, con revisión de supervivientes y sin equiparar porcentajes con ausencia de defectos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Las salidas esperadas se contrastan con los criterios de aceptación y se revisan las comprobaciones, no solo su ejecución. Esta decisión responde al problema del oráculo de pruebas: determinar si el resultado observado es correcto (Barr et al., 2015). Como referente profesional, Martin (2008, cap. 9) aporta recomendaciones sobre pruebas claras y mantenibles. Se distingue el uso de pruebas unitarias de TDD, cuyos efectos sobre calidad y productividad dependen del contexto (Rafique & Mišić, 2013)."
+        },
+        {
+          "type": "subheading",
+          "text": "Ampliación verificada del 29 de noviembre de 2026"
+        },
+        {
+          "type": "paragraph",
+          "text": "La ampliación verificada el 29/11/2026 supera 45 casos unitarios, 27 de integración y 6 de aceptación. Sobre el código actual medido, la cobertura es del 93,12 % de líneas y del 88,98 % de ramas. La detección de mutantes alcanza el 96,67 % en configuración y formato horario y el 96,43 % en acceso. Los dos supervivientes equivalentes se conservan en la puntuación y se documentan en el registro de resultados."
+        },
+        {
+          "type": "paragraph",
+          "text": "Estos resultados amplían la evidencia del código de trabajo y no sustituyen los 17 casos ni las capturas de la reproducción histórica del 28/11. El alcance aprobado y los criterios pendientes de reservas, plano e informes se mantienen."
+        }
+      ]
+    },
+    {
+      "title": "Referencias bibliográficas",
+      "blocks": [
+        {
+          "type": "bibliography",
+          "id": "barr2015",
+          "runs": [
+            {
+              "text": "Barr, E. T., Harman, M., McMinn, P., Shahbaz, M., & Yoo, S. (2015). The oracle problem in software testing: A survey. "
+            },
+            {
+              "text": "IEEE Transactions on Software Engineering, 41",
+              "italic": true
+            },
+            {
+              "text": "(5), 507–525. "
+            },
+            {
+              "text": "https://doi.org/10.1109/TSE.2014.2372785",
+              "url": "https://doi.org/10.1109/TSE.2014.2372785"
+            }
+          ]
+        },
+        {
+          "type": "bibliography",
+          "id": "binamungu2023",
+          "runs": [
+            {
+              "text": "Binamungu, L. P., & Maro, S. (2023). Behaviour driven development: A systematic mapping study. "
+            },
+            {
+              "text": "Journal of Systems and Software, 203",
+              "italic": true
+            },
+            {
+              "text": ", Article 111749. "
+            },
+            {
+              "text": "https://doi.org/10.1016/j.jss.2023.111749",
+              "url": "https://doi.org/10.1016/j.jss.2023.111749"
+            }
+          ]
+        },
+        {
+          "type": "bibliography",
+          "id": "inozemtseva2014",
+          "runs": [
+            {
+              "text": "Inozemtseva, L., & Holmes, R. (2014). Coverage is not strongly correlated with test suite effectiveness. In "
+            },
+            {
+              "text": "Proceedings of the 36th International Conference on Software Engineering",
+              "italic": true
+            },
+            {
+              "text": " (pp. 435–445). Association for Computing Machinery. "
+            },
+            {
+              "text": "https://doi.org/10.1145/2568225.2568271",
+              "url": "https://doi.org/10.1145/2568225.2568271"
+            }
+          ]
+        },
+        {
+          "type": "bibliography",
+          "id": "just2014",
+          "runs": [
+            {
+              "text": "Just, R., Jalali, D., Inozemtseva, L., Ernst, M. D., Holmes, R., & Fraser, G. (2014). Are mutants a valid substitute for real faults in software testing? In "
+            },
+            {
+              "text": "Proceedings of the 22nd ACM SIGSOFT International Symposium on Foundations of Software Engineering",
+              "italic": true
+            },
+            {
+              "text": " (pp. 654–665). Association for Computing Machinery. "
+            },
+            {
+              "text": "https://doi.org/10.1145/2635868.2635929",
+              "url": "https://doi.org/10.1145/2635868.2635929"
+            }
+          ]
+        },
+        {
+          "type": "bibliography",
+          "id": "martin2008",
+          "runs": [
+            {
+              "text": "Martin, R. C. (2008). "
+            },
+            {
+              "text": "Clean code: A handbook of agile software craftsmanship",
+              "italic": true
+            },
+            {
+              "text": ". Prentice Hall."
+            }
+          ]
+        },
+        {
+          "type": "bibliography",
+          "id": "rafique2013",
+          "runs": [
+            {
+              "text": "Rafique, Y., & Mišić, V. B. (2013). The effects of test-driven development on external quality and productivity: A meta-analysis. "
+            },
+            {
+              "text": "IEEE Transactions on Software Engineering, 39",
+              "italic": true
+            },
+            {
+              "text": "(6), 835–856. "
+            },
+            {
+              "text": "https://doi.org/10.1109/TSE.2012.28",
+              "url": "https://doi.org/10.1109/TSE.2012.28"
+            }
+          ]
+        },
+        {
+          "type": "bibliography",
+          "id": "runeson2006",
+          "runs": [
+            {
+              "text": "Runeson, P. (2006). A survey of unit testing practices. "
+            },
+            {
+              "text": "IEEE Software, 23",
+              "italic": true
+            },
+            {
+              "text": "(4), 22–29. "
+            },
+            {
+              "text": "https://doi.org/10.1109/MS.2006.91",
+              "url": "https://doi.org/10.1109/MS.2006.91"
+            }
+          ]
         }
       ]
     }

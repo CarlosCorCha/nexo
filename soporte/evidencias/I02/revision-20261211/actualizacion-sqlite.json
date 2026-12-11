@@ -1,0 +1,195 @@
+{
+  "fecha": "2026-12-11",
+  "tipo": "Actualización real de una copia de SQLite del 2/12 con el ejecutable I02 del 11/12",
+  "identidad_paquete": {
+    "esquema": 1,
+    "fuentes": {
+      "commit": "c5496bf5f593d3e9a043a6fd90868c5e2481219f",
+      "fuentes_sha256": "3c86e85512cda64cc7045fdd4b7e0a7d91edf363927ea1bc4a7de36827031c5a",
+      "archivos": 82
+    },
+    "paquete_sha256": "446f8003c2256f0ab5095ef907b5df823041801d06ae5d11513ad04d14fba474"
+  },
+  "datos_antes": {
+    "ApplicationParameters": {
+      "rows": 1,
+      "sha256": "29686f9c87f0f7e53b59344a44a2ff3eceabe02c83cdbc0104865ca9a5c9c8ce"
+    },
+    "AspNetRoleClaims": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "AspNetRoles": {
+      "rows": 2,
+      "sha256": "101f7c5df05bd43c45815af286c17aea12b1ac37fba9f13aa4a96092fffe3fe2"
+    },
+    "AspNetUserClaims": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "AspNetUserLogins": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "AspNetUserRoles": {
+      "rows": 2,
+      "sha256": "9eb71173e4098582215f1ff09c8fbf54268f78dbeb76da4b1c469d79ba5c4f68"
+    },
+    "AspNetUserTokens": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "AspNetUsers": {
+      "rows": 2,
+      "sha256": "d1d89d4b7110d5ca68e0619d2e647306f30bb5881fff8af527dec4326466e323"
+    },
+    "Departments": {
+      "rows": 1,
+      "sha256": "ddc443f6b4405c6a504bf0d430a69814b083d46021bc8fe5f5a909a61ac51f7f"
+    },
+    "Desks": {
+      "rows": 16,
+      "sha256": "f18adbaea7515d754c15d95b4c42433b919c84cab98efe606fed482ff71e90a0"
+    },
+    "Employees": {
+      "rows": 20,
+      "sha256": "d38e43d0648e67c4724d894a4cdd9c0ea42099289ee90a4f1ae213e8e7d77354"
+    },
+    "Floors": {
+      "rows": 1,
+      "sha256": "abe32caf560ce7e2cc849265b2842192aabaea97b504b342f16afafcc00b9804"
+    },
+    "InternalNotices": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Organizations": {
+      "rows": 1,
+      "sha256": "6a8a71815484142b62d9461d28e1d5a27d5d63fff12e44020645cbaacf70bc30"
+    },
+    "ReservationEvents": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "ReservationRequests": {
+      "rows": 20,
+      "sha256": "76ac8c8e47e121e8ab9987d58ebf1fad827254efab6b6c646f5580a3f61c6512"
+    },
+    "Sites": {
+      "rows": 1,
+      "sha256": "59128e998144a281d7f1491c5e33d90e6018657f553f716e728b9f26263a755e"
+    },
+    "TeamMemberships": {
+      "rows": 2,
+      "sha256": "e6874b899dbf04a4c2eedc53cb4f67c3b2d23a4114e27ebec835d93aa36179c9"
+    },
+    "Teams": {
+      "rows": 1,
+      "sha256": "0ec4b7d88c887c46c963eafad6a5d52ef6ff77546860ee91aa57efa85038fc69"
+    },
+    "Zones": {
+      "rows": 1,
+      "sha256": "4740b14cf5f51b7d8197bd17a084d08e10cb7146b5f82ba5425ea45c90608d33"
+    },
+    "__EFMigrationsHistory": {
+      "rows": 2,
+      "sha256": "da60b652d2ef5b6aaf4eafa42814ff1791ded235f0eb41751907ec30a52e54d7"
+    },
+    "__EFMigrationsLock": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "datos_despues": {
+    "ApplicationParameters": {
+      "rows": 1,
+      "sha256": "29686f9c87f0f7e53b59344a44a2ff3eceabe02c83cdbc0104865ca9a5c9c8ce"
+    },
+    "AspNetRoleClaims": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "AspNetRoles": {
+      "rows": 2,
+      "sha256": "101f7c5df05bd43c45815af286c17aea12b1ac37fba9f13aa4a96092fffe3fe2"
+    },
+    "AspNetUserClaims": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "AspNetUserLogins": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "AspNetUserRoles": {
+      "rows": 2,
+      "sha256": "9eb71173e4098582215f1ff09c8fbf54268f78dbeb76da4b1c469d79ba5c4f68"
+    },
+    "AspNetUserTokens": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "AspNetUsers": {
+      "rows": 2,
+      "sha256": "d1d89d4b7110d5ca68e0619d2e647306f30bb5881fff8af527dec4326466e323"
+    },
+    "Departments": {
+      "rows": 1,
+      "sha256": "ddc443f6b4405c6a504bf0d430a69814b083d46021bc8fe5f5a909a61ac51f7f"
+    },
+    "Desks": {
+      "rows": 16,
+      "sha256": "f18adbaea7515d754c15d95b4c42433b919c84cab98efe606fed482ff71e90a0"
+    },
+    "Employees": {
+      "rows": 20,
+      "sha256": "d38e43d0648e67c4724d894a4cdd9c0ea42099289ee90a4f1ae213e8e7d77354"
+    },
+    "Floors": {
+      "rows": 1,
+      "sha256": "abe32caf560ce7e2cc849265b2842192aabaea97b504b342f16afafcc00b9804"
+    },
+    "InternalNotices": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Organizations": {
+      "rows": 1,
+      "sha256": "6a8a71815484142b62d9461d28e1d5a27d5d63fff12e44020645cbaacf70bc30"
+    },
+    "ReservationEvents": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "ReservationRequests": {
+      "rows": 20,
+      "sha256": "76ac8c8e47e121e8ab9987d58ebf1fad827254efab6b6c646f5580a3f61c6512"
+    },
+    "Sites": {
+      "rows": 1,
+      "sha256": "59128e998144a281d7f1491c5e33d90e6018657f553f716e728b9f26263a755e"
+    },
+    "TeamMemberships": {
+      "rows": 2,
+      "sha256": "e6874b899dbf04a4c2eedc53cb4f67c3b2d23a4114e27ebec835d93aa36179c9"
+    },
+    "Teams": {
+      "rows": 1,
+      "sha256": "0ec4b7d88c887c46c963eafad6a5d52ef6ff77546860ee91aa57efa85038fc69"
+    },
+    "Zones": {
+      "rows": 1,
+      "sha256": "4740b14cf5f51b7d8197bd17a084d08e10cb7146b5f82ba5425ea45c90608d33"
+    },
+    "__EFMigrationsHistory": {
+      "rows": 2,
+      "sha256": "da60b652d2ef5b6aaf4eafa42814ff1791ded235f0eb41751907ec30a52e54d7"
+    },
+    "__EFMigrationsLock": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "conservacion_exacta_por_tabla": true,
+  "nota": "La zona anterior y los datos modificados se conservan; no se aplica un restablecimiento implícito."
+}

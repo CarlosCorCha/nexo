@@ -5,9 +5,11 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using Nexo.Web.Data;
 using Nexo.Web.Pages.Acceso;
+using Nexo.Testing;
 
 namespace Nexo.Web.Tests;
 
+[Trait("Category", "Integration")]
 public sealed class AccessTests : IAsyncLifetime
 {
     private readonly string directory = Path.Combine(Path.GetTempPath(), "nexo-test-" + Guid.NewGuid().ToString("N"));
@@ -93,11 +95,11 @@ public sealed class AccessTests : IAsyncLifetime
     public async Task Unknown_and_wrong_password_show_same_error_without_session()
     {
         using var client = factory.Browser();
-        foreach (var user in new[] { "carlos", "inexistente" })
+        foreach (var user in new[] { "carlos", "inexistente", "inexistente@nexo.local" })
         {
             var response = await NexoFactory.LoginAsync(client, user, "incorrecta");
             Assert.Equal(HttpStatusCode.OK, response.StatusCode);
-            Assert.Contains(EntrarModel.InvalidCredentials, WebUtility.HtmlDecode(await response.Content.ReadAsStringAsync()));
+            Assert.Contains(EntrarModel.InvalidCredentials, NexoFactory.ValidationErrors(await response.Content.ReadAsStringAsync()));
             Assert.Equal(HttpStatusCode.Redirect, (await client.GetAsync("/Perfil")).StatusCode);
         }
     }
@@ -113,6 +115,88 @@ public sealed class AccessTests : IAsyncLifetime
         await using var scope = factory.Services.CreateAsyncScope();
         var users = scope.ServiceProvider.GetRequiredService<UserManager<NexoUser>>();
         Assert.True(await users.IsLockedOutAsync((await users.FindByNameAsync("carlos"))!));
+    }
+
+    [Theory]
+    [InlineData(" carlos ")]
+    [InlineData(" carlos@nexo.local ")]
+    public async Task Login_accepts_the_documented_identifier_with_surrounding_spaces(string user)
+    {
+        using var client = factory.Browser();
+        var response = await NexoFactory.LoginAsync(client, user);
+        Assert.Equal(HttpStatusCode.Redirect, response.StatusCode);
+        Assert.Contains("carlos@nexo.local", await client.GetStringAsync("/Perfil"));
+    }
+
+    [Fact]
+    public async Task An_existing_username_containing_at_is_not_replaced_by_an_email_lookup()
+    {
+        await using var scope = factory.Services.CreateAsyncScope();
+        var users = scope.ServiceProvider.GetRequiredService<UserManager<NexoUser>>();
+        var user = new NexoUser { UserName = "carlos@equipo", Email = "carlos.alias@nexo.local", DisplayName = "Carlos", EmailConfirmed = true };
+        Assert.True((await users.CreateAsync(user, "Prueba.Alias2026!")).Succeeded);
+        Assert.True((await users.AddToRoleAsync(user, DemoAccounts.EmployeeRole)).Succeeded);
+        using var client = factory.Browser();
+        var response = await NexoFactory.LoginAsync(client, "carlos@equipo", "Prueba.Alias2026!");
+        Assert.Equal(HttpStatusCode.Redirect, response.StatusCode);
+        Assert.Contains("carlos.alias@nexo.local", await client.GetStringAsync("/Perfil"));
+    }
+
+    [Fact]
+    public async Task Login_creates_an_http_only_session_cookie_without_persistent_expiry()
+    {
+        using var client = factory.Browser();
+        var response = await NexoFactory.LoginAsync(client);
+        var cookie = response.Headers.GetValues("Set-Cookie").Single(x => x.StartsWith("Nexo.Sesion=", StringComparison.Ordinal));
+        Assert.Contains("httponly", cookie, StringComparison.OrdinalIgnoreCase);
+        Assert.Contains("samesite=lax", cookie, StringComparison.OrdinalIgnoreCase);
+        Assert.DoesNotContain("expires=", cookie, StringComparison.OrdinalIgnoreCase);
+        Assert.DoesNotContain("max-age=", cookie, StringComparison.OrdinalIgnoreCase);
+    }
+
+    [Theory]
+    [InlineData("Input.UserName", "Escribe tu usuario.")]
+    [InlineData("Input.Password", "Escribe tu contraseña.")]
+    public async Task Omitting_a_field_cannot_authenticate_with_a_model_default(string omitted, string expectedMessage)
+    {
+        using var client = factory.Browser();
+        var fields = new Dictionary<string, string> { ["Input.UserName"] = "carlos", ["Input.Password"] = "Nexo.Carlos2026!", ["__RequestVerificationToken"] = await NexoFactory.TokenAsync(client) };
+        fields.Remove(omitted);
+        var response = await client.PostAsync("/Acceso/Entrar", new FormUrlEncodedContent(fields));
+        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+        Assert.Contains(expectedMessage, NexoFactory.ValidationErrors(await response.Content.ReadAsStringAsync()));
+        Assert.Equal(HttpStatusCode.Redirect, (await client.GetAsync("/Perfil")).StatusCode);
+    }
+
+    [Fact]
+    public async Task Authenticated_user_is_redirected_from_login_without_changing_the_stored_access_time()
+    {
+        using var client = factory.Browser();
+        await NexoFactory.LoginAsync(client);
+        await using var scope = factory.Services.CreateAsyncScope();
+        var db = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
+        var before = await db.Users.AsNoTracking().SingleAsync(x => x.UserName == "carlos");
+        var response = await client.GetAsync("/Acceso/Entrar");
+        Assert.Equal(HttpStatusCode.Redirect, response.StatusCode);
+        Assert.Equal("/", response.Headers.Location!.ToString());
+        var after = await db.Users.AsNoTracking().SingleAsync(x => x.UserName == "carlos");
+        Assert.Equal(before.LastAccessUtc, after.LastAccessUtc);
+    }
+
+    [Theory]
+    [InlineData("", "Nexo.Carlos2026!")]
+    [InlineData("   ", "Nexo.Carlos2026!")]
+    [InlineData("carlos", "")]
+    public async Task Invalid_form_is_rejected_before_authenticating_or_updating_the_last_access(string user, string password)
+    {
+        using var client = factory.Browser();
+        var response = await NexoFactory.LoginAsync(client, user, password);
+        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+        Assert.DoesNotContain("Nexo.Sesion=", string.Join(";", response.Headers.TryGetValues("Set-Cookie", out var cookies) ? cookies : []));
+        Assert.Equal(HttpStatusCode.Redirect, (await client.GetAsync("/Perfil")).StatusCode);
+        await using var scope = factory.Services.CreateAsyncScope();
+        var db = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
+        Assert.Null((await db.Users.SingleAsync(x => x.UserName == "carlos")).LastAccessUtc);
     }
 
     [Fact]

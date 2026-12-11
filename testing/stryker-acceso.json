@@ -1,0 +1,10 @@
+{
+  "stryker-config": {
+    "project": "Nexo.Web.csproj",
+    "test-projects": ["../../tests/Nexo.Web.Tests/Nexo.Web.Tests.csproj"],
+    "mutate": ["Pages/Acceso/Entrar.cshtml.cs"],
+    "reporters": ["progress", "html", "json", "cleartext"],
+    "concurrency": 2,
+    "thresholds": {"high": 90, "low": 80, "break": 80}
+  }
+}

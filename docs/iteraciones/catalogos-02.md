@@ -1,5 +1,9 @@
 # Catálogos de la segunda iteración
 
+> Publicación del 11/12: Carlos autoriza expresamente los archivos académicos y las cuentas ficticias. Fuentes, capturas y paquetes están disponibles en [I02](https://github.com/CarlosCorCha/nexo/releases/tag/I02-revision-20261211) y [I03](https://github.com/CarlosCorCha/nexo/releases/tag/I03-equipos-20261211). Las menciones anteriores a publicación pendiente describen el estado previo. Las etiquetas de ambas Releases se conservan; el estado de integración se consulta en el [PR #68](https://github.com/CarlosCorCha/nexo/pull/68).
+
+> Actualización del 11/12/2026: Carlos comunica que el profesor acepta la revisión del 11 y el cierre del 14. Carlos ha probado y aceptado organización y empleados. El cierre formal, el vídeo de esta iteración y el informe siguen pendientes. [Registro fechado](../../soporte/planificacion/confirmacion-20261211.json). Las menciones a revisión o autorización pendiente del 2/12 describen el estado histórico de ese día.
+
 Avance técnico del 2/12/2026, posterior al anexo de planificación de esa fecha.
 Mantengo 19 tareas y 32 h previstas; la revisión personal del 11 y el cierre del 14 siguen pendientes.
 Se mantienen los 40 elementos y 121 PH del alcance aprobado.
@@ -44,9 +48,9 @@ El cambio posterior a la ejecución de pruebas afecta solo a seis reglas CSS y s
 
 Las imágenes proceden de una copia aislada del ZIP con datos ficticios. Los originales completos se conservan junto a los recortes y sus marcas; las anotaciones no sustituyen píxeles de la aplicación.
 
-Las capturas anotadas se incluyen en la guía Word/PDF local de revisión.
+![Código duplicado rechazado](../recursos/capturas/catalogos/03-duplicado-rechazado-anotada.png)
 
-
+![Baja bloqueada con historial conservado](../recursos/capturas/catalogos/04-baja-bloqueada-anotada.png)
 
 ## Pendiente antes del cierre
 

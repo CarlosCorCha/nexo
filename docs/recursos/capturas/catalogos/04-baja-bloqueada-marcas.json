@@ -1,0 +1,59 @@
+{
+  "rightMargin": 310,
+  "strokeWidth": 2,
+  "fontSize": 24,
+  "color": "#dd252d",
+  "marks": [
+    {
+      "type": "rect",
+      "x": 30,
+      "y": 160,
+      "width": 735,
+      "height": 64
+    },
+    {
+      "type": "rect",
+      "x": 680,
+      "y": 90,
+      "width": 80,
+      "height": 45
+    },
+    {
+      "type": "arrow",
+      "x": 800,
+      "y": 195,
+      "toX": 765,
+      "toY": 192
+    },
+    {
+      "type": "note",
+      "x": 795,
+      "y": 140,
+      "width": 270,
+      "height": 170,
+      "text": "1. Las relaciones activas bloquean la baja. Carlos sigue activo."
+    },
+    {
+      "type": "rect",
+      "x": 52,
+      "y": 605,
+      "width": 677,
+      "height": 75
+    },
+    {
+      "type": "arrow",
+      "x": 800,
+      "y": 650,
+      "toX": 730,
+      "toY": 644
+    },
+    {
+      "type": "note",
+      "x": 795,
+      "y": 575,
+      "width": 270,
+      "height": 160,
+      "text": "2. Se conservan las dos solicitudes. La captura muestra datos de prueba."
+    }
+  ]
+}

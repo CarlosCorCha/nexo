@@ -1,0 +1,8 @@
+{
+  "fecha": "2026-12-11",
+  "fuente": "Respuestas expresas de Carlos en la conversación",
+  "alcance": "Carlos autoriza expresamente publicar código, ZIP, capturas, documentación y evidencias del 11/12; incluye contraseñas ficticias de Carlos y Ana, sin datos de Indra ni credenciales empresariales.",
+  "main": "Carlos autoriza expresamente revisar el PR #68 e integrarlo en main si es correcto, conservando las versiones publicadas de I02 e I03.",
+  "main_estado_previo": "Sin autorización específica; se conserva main y se prepara PR en borrador.",
+  "main_fecha_autorizacion": "2026-12-11"
+}

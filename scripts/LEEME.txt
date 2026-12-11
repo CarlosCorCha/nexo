@@ -1,4 +1,4 @@
-NEXO - PRIMER INCREMENTO: ACCESO Y PERFILES
+NEXO - SEGUNDA ITERACION: AVANCE TECNICO PARA REVISION
 
 1. Extrae la carpeta completa del ZIP en una ubicacion con permiso de escritura.
 2. Ejecuta INICIAR.cmd. No es necesario instalar .NET ni preparar una base de datos.
@@ -16,7 +16,20 @@ QUE SE PUEDE REVISAR
 - Consulta de perfiles solo para Ana. Carlos no puede acceder directamente
   a http://127.0.0.1:5187/Administracion.
 - Reinicio: se conservan usuarios, identificadores y ultimo acceso, sin duplicados.
-Las reservas, el plano y los catalogos estan pendientes de otras iteraciones.
+- Organizacion: lista, detalle, alta, cambio y baja logica; una sola activa.
+- Empleados: lista, detalle, alta, cambio y baja logica sin crear cuentas.
+- Duplicados y bajas con relaciones activas se rechazan desde el servidor.
+- Tras reiniciar se conservan los nombres, identificadores y bajas.
+El circuito de reservas y el plano siguen pendientes. Las solicitudes precargadas son datos de prueba.
+Este paquete es un avance para revision; no acredita el cierre de la iteracion.
+
+RECORRIDO DE REVISION
+Con Ana: Administracion > Organizaciones o Empleados.
+Prueba la baja de Carlos (se bloquea por relaciones activas) y la de Persona de demostracion 19 (permitida).
+En una copia desechable: Administracion > Preparar datos de demostracion.
+Escribe RESTABLECER para sustituir los datos ficticios; las cuentas se conservan.
+Puedes elegir oficina completa u organizacion sin dependencias y una fecha de referencia.
+El arranque normal no restablece los datos.
 
 DATOS
 La primera ejecucion crea Datos/nexo.db y Datos/claves junto al ejecutable.
@@ -34,4 +47,4 @@ PROBLEMAS
 
 FUENTES Y SEGUIMIENTO
 https://github.com/CarlosCorCha/nexo
-https://github.com/users/CarlosCorCha/projects/1/views/3
+https://github.com/users/CarlosCorCha/projects/1/views/4

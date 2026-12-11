@@ -1,0 +1,30 @@
+{
+  "fecha": "2026-12-11",
+  "estado": "Preparación técnica de I03; revisión personal pendiente",
+  "alcance": [
+    "HU06, mantenimiento de equipos; no incorpora editor de pertenencias"
+  ],
+  "fuentes": {
+    "commit": "c97e4df8bbc8a90c3c385680632ea705ac8877c5",
+    "fuentes_sha256": "432fd328311a3185a546f82792b81a837cd81a7e94a64a2a9f3fc1c31ddacd83",
+    "archivos": 91
+  },
+  "paquete_sha256": "b5c019ff9e1176032a41a4b975df935f704ec635557f070617ce52372ee07c30",
+  "pruebas": 170,
+  "recorrido_visual": [
+    "Alta REVISION_03, cambio de nombre y baja sin dependencias desde el navegador.",
+    "Equipo Nexo: Carlos y Ana precargados; baja bloqueada por pertenencias activas.",
+    "Código NEXO duplicado rechazado; no se crea otro equipo.",
+    "Carlos: acceso directo a Equipos denegado.",
+    "Detención y reinicio real del ejecutable; REVISION_03 conserva identificador, nombre modificado y baja.",
+    "Formulario estrecho: anchura efectiva 325, contenido 312 y desplazamiento 312 px; no hay desbordamiento horizontal."
+  ],
+  "limites": [
+    "No certifica Windows limpio; los ZIP se prueban en este equipo.",
+    "No se ha ejecutado mutación sobre las nuevas reglas de equipos.",
+    "La cobertura es informativa y no equivale a avance del backlog.",
+    "Carlos todavía no ha aceptado personalmente equipos.",
+    "Código y ZIP disponibles localmente; publicación pendiente de autorización expresa para las cuentas ficticias."
+  ],
+  "horas_personales_confirmadas": null
+}

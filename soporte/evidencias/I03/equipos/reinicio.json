@@ -1,0 +1,186 @@
+{
+  "fecha": "2026-12-11",
+  "paquete": "I03-equipos-20261211",
+  "datos_antes": {
+    "ApplicationParameters": {
+      "rows": 1,
+      "sha256": "cf1cf6f7a5c60f564601add55f15bc7eb81460f96e4e09cff4c4da88e7196061"
+    },
+    "AspNetRoleClaims": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "AspNetRoles": {
+      "rows": 2,
+      "sha256": "43a1a69cdc3dc30b2066dbe530224ba5c6015a760e84f56641788835e304cdec"
+    },
+    "AspNetUserClaims": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "AspNetUserLogins": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "AspNetUserRoles": {
+      "rows": 2,
+      "sha256": "585ce2205bb709abf70676ea280e7e358cbfa19d54f5471845370988f4873c87"
+    },
+    "AspNetUserTokens": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "AspNetUsers": {
+      "rows": 2,
+      "sha256": "3b861e72b47dc13bcbe7baa2f7ef9dcdd4a2213b233f7588195d1c4ac408861f"
+    },
+    "Departments": {
+      "rows": 1,
+      "sha256": "ddc443f6b4405c6a504bf0d430a69814b083d46021bc8fe5f5a909a61ac51f7f"
+    },
+    "Desks": {
+      "rows": 16,
+      "sha256": "5c765fd7fbde8b9d6ec8e8107f6f87b7543a266d0ea90780af641b9bc6fcf9ee"
+    },
+    "Employees": {
+      "rows": 19,
+      "sha256": "73591becdc22f3fefe082fb33df9466975f3ebd3a6dce233c5570672982b9a3f"
+    },
+    "Floors": {
+      "rows": 1,
+      "sha256": "abe32caf560ce7e2cc849265b2842192aabaea97b504b342f16afafcc00b9804"
+    },
+    "InternalNotices": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Organizations": {
+      "rows": 1,
+      "sha256": "128816d927f237930d29d86652813af5385f67b5eba387157ffde3dc9870a7da"
+    },
+    "ReservationEvents": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "ReservationRequests": {
+      "rows": 20,
+      "sha256": "b0e18dff2feb3a7dc0acd574f7d72c241ac9f738c7ca2ff2c045b0407ccd6d92"
+    },
+    "Sites": {
+      "rows": 1,
+      "sha256": "59128e998144a281d7f1491c5e33d90e6018657f553f716e728b9f26263a755e"
+    },
+    "TeamMemberships": {
+      "rows": 2,
+      "sha256": "e6874b899dbf04a4c2eedc53cb4f67c3b2d23a4114e27ebec835d93aa36179c9"
+    },
+    "Teams": {
+      "rows": 2,
+      "sha256": "5e1ee92700a609276c0b12ab56d667f0c40db6eb7ae2e14157afe7a186a7729b"
+    },
+    "Zones": {
+      "rows": 4,
+      "sha256": "529dd575bb48d450763bcee7409729e9b959ae627667c113c068744178bf2f36"
+    },
+    "__EFMigrationsHistory": {
+      "rows": 2,
+      "sha256": "8e3c1ff4022a6bacfe3219fbb163aea13fff061ea6b2a578ef5aa6881d5fe52b"
+    },
+    "__EFMigrationsLock": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "datos_despues": {
+    "ApplicationParameters": {
+      "rows": 1,
+      "sha256": "cf1cf6f7a5c60f564601add55f15bc7eb81460f96e4e09cff4c4da88e7196061"
+    },
+    "AspNetRoleClaims": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "AspNetRoles": {
+      "rows": 2,
+      "sha256": "43a1a69cdc3dc30b2066dbe530224ba5c6015a760e84f56641788835e304cdec"
+    },
+    "AspNetUserClaims": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "AspNetUserLogins": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "AspNetUserRoles": {
+      "rows": 2,
+      "sha256": "585ce2205bb709abf70676ea280e7e358cbfa19d54f5471845370988f4873c87"
+    },
+    "AspNetUserTokens": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "AspNetUsers": {
+      "rows": 2,
+      "sha256": "3b861e72b47dc13bcbe7baa2f7ef9dcdd4a2213b233f7588195d1c4ac408861f"
+    },
+    "Departments": {
+      "rows": 1,
+      "sha256": "ddc443f6b4405c6a504bf0d430a69814b083d46021bc8fe5f5a909a61ac51f7f"
+    },
+    "Desks": {
+      "rows": 16,
+      "sha256": "5c765fd7fbde8b9d6ec8e8107f6f87b7543a266d0ea90780af641b9bc6fcf9ee"
+    },
+    "Employees": {
+      "rows": 19,
+      "sha256": "73591becdc22f3fefe082fb33df9466975f3ebd3a6dce233c5570672982b9a3f"
+    },
+    "Floors": {
+      "rows": 1,
+      "sha256": "abe32caf560ce7e2cc849265b2842192aabaea97b504b342f16afafcc00b9804"
+    },
+    "InternalNotices": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "Organizations": {
+      "rows": 1,
+      "sha256": "128816d927f237930d29d86652813af5385f67b5eba387157ffde3dc9870a7da"
+    },
+    "ReservationEvents": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "ReservationRequests": {
+      "rows": 20,
+      "sha256": "b0e18dff2feb3a7dc0acd574f7d72c241ac9f738c7ca2ff2c045b0407ccd6d92"
+    },
+    "Sites": {
+      "rows": 1,
+      "sha256": "59128e998144a281d7f1491c5e33d90e6018657f553f716e728b9f26263a755e"
+    },
+    "TeamMemberships": {
+      "rows": 2,
+      "sha256": "e6874b899dbf04a4c2eedc53cb4f67c3b2d23a4114e27ebec835d93aa36179c9"
+    },
+    "Teams": {
+      "rows": 2,
+      "sha256": "5e1ee92700a609276c0b12ab56d667f0c40db6eb7ae2e14157afe7a186a7729b"
+    },
+    "Zones": {
+      "rows": 4,
+      "sha256": "529dd575bb48d450763bcee7409729e9b959ae627667c113c068744178bf2f36"
+    },
+    "__EFMigrationsHistory": {
+      "rows": 2,
+      "sha256": "8e3c1ff4022a6bacfe3219fbb163aea13fff061ea6b2a578ef5aa6881d5fe52b"
+    },
+    "__EFMigrationsLock": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "conservacion_exacta_por_tabla": true,
+  "nota": "El equipo REVISION_03 modificado y dado de baja desde el navegador se conserva al detener y reiniciar el ejecutable."
+}
