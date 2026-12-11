@@ -1,13 +1,15 @@
 # Nexo Oficinas híbridas
 
 Aplicación académica para coordinar la asistencia a una oficina híbrida.
-El incremento I01.1 permite arrancar en Windows x64, conservar los datos técnicos en SQLite y acceder con los perfiles Empleado y Administrador.
+La versión actual permite arrancar en Windows x64, conservar los datos en SQLite y acceder con los perfiles Empleado y Administrador. Incluye los catálogos de organización, empleados y equipos; el plano y el circuito de reservas siguen pendientes.
 
 ## Evaluar la entrega
 
-1. [Documentos, aplicación y vídeo de la entrega del 30/11](docs/entregas/final-20261130.md).
+1. Descargar el ZIP ejecutable de [I02, organización y empleados](https://github.com/CarlosCorCha/nexo/releases/tag/I02-revision-20261211), o de [I03, avance de equipos](https://github.com/CarlosCorCha/nexo/releases/tag/I03-equipos-20261211). La [guía de equipos](docs/iteraciones/equipos-03.md) contiene el recorrido de revisión.
 2. [Product Backlog y seguimiento](https://github.com/users/CarlosCorCha/projects/1).
 3. [Arquitectura](docs/arquitectura.md), [implementación y SQLite](docs/implementacion.md) y [pruebas reproducibles](docs/pruebas.md).
+
+La [entrega del 30/11, con documentos y vídeo](docs/entregas/final-20261130.md), conserva su referencia I01.1.
 
 ## Ejecutar la aplicación
 
@@ -40,4 +42,4 @@ La revisión técnica del 11 actualiza dependencias y corrige las cuatro zonas d
 
 Equipos incorpora alta, consulta, cambio y baja lógica, sin editor de pertenencias; está pendiente de aceptación personal. Pasan 170 pruebas y doce controles del ZIP local. El [borrador de I03](docs/iteraciones/iteracion-03.md) mantiene el alcance y las estimaciones; su calendario se concretará el 14.
 
-Código, capturas, documentación y ZIP de revisión publicados el 11/12 con autorización expresa. [Descarga I02](https://github.com/CarlosCorCha/nexo/releases/tag/I02-revision-20261211) · [Avance de equipos I03](https://github.com/CarlosCorCha/nexo/releases/tag/I03-equipos-20261211). Las Releases incluyen ZIP ejecutable y manifiesto; las ramas publicadas conservan cada versión. `main` mantiene la entrega anterior hasta revisar la solicitud de cambios.
+Código, capturas, documentación y ZIP de revisión publicados el 11/12 con autorización expresa. [Descarga I02](https://github.com/CarlosCorCha/nexo/releases/tag/I02-revision-20261211) · [Avance de equipos I03](https://github.com/CarlosCorCha/nexo/releases/tag/I03-equipos-20261211). Las Releases incluyen ZIP ejecutable y manifiesto; las ramas publicadas conservan cada versión. Las etiquetas de las Releases fijan las fuentes de cada paquete. La integración de los cambios se registra en el [PR #68](https://github.com/CarlosCorCha/nexo/pull/68).

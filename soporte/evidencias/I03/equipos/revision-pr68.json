@@ -1,0 +1,42 @@
+{
+  "fecha": "2026-12-11",
+  "pr": 68,
+  "commit_codigo_revisado": "80d90b92f612e0a964ff304b4e293887a71acde7",
+  "fuentes_sha256": "432fd328311a3185a546f82792b81a837cd81a7e94a64a2a9f3fc1c31ddacd83",
+  "resultado": "Sin defectos de código que bloqueen la integración; referencias documentales actualizadas para la autorización de main y el estado vigente.",
+  "validacion": {
+    "compilacion": "Correcta; cero errores y advertencias",
+    "unitarias": 45,
+    "integracion": 112,
+    "gherkin": 13,
+    "fallidas": 0,
+    "omitidas": 0,
+    "scripts_sintaxis": 12,
+    "controles_agregador": 7,
+    "cobertura_lineas": 94.06,
+    "cobertura_ramas": 83.56,
+    "informe_sha256": "5d46301d6d11f418d0185564228805af8bce2053df5a586aeef54c00bc1cdab6"
+  },
+  "revisado": [
+    "Autorización de páginas y servicios, antifalsificación y campos permitidos.",
+    "Validaciones, unicidad, bajas con dependencias, historial y formularios antiguos.",
+    "Transacciones SQLite, migración conservadora e inicialización idempotente.",
+    "Igualdad de las fuentes del PR y de la etiqueta I03 publicada; cambios posteriores a la etiqueta solo documentales.",
+    "Se conserva la selección del backlog y el cierre previsto del 14; la aceptación de equipos permanece pendiente."
+  ],
+  "publicaciones_a_conservar": {
+    "I02-revision-20261211": {
+      "commit": "c3fe2e7c36165babc2946051a7c33ff42855ce66",
+      "zip_sha256": "80430e7b5705d42d7ebbf8aa0840a0b10d52077da4602ac394d039ee4f65cfc3"
+    },
+    "I03-equipos-20261211": {
+      "commit": "420922bd855f3847c3fdf743cb45934e5a11b70e",
+      "zip_sha256": "5a7f98383e7f6d66d144c71c3366b1729c9779798f833152bbe8225751008732"
+    }
+  },
+  "limites": [
+    "No hay ejecuciones de CI registradas en GitHub para este head; se ejecutan las pruebas en una copia aislada.",
+    "La validación adicional en Windows limpio sigue pendiente.",
+    "La revisión técnica no sustituye la aceptación personal de equipos ni cierra documentalmente I02."
+  ]
+}

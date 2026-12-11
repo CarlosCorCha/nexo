@@ -40,7 +40,7 @@ El ZIP `Nexo-I02-revision-20261211-win-x64.zip` mantiene organización y emplead
 El borrador de I03 desglosa 21 h previstas dentro del rango de 18–24 h. Las dos tareas de equipos tienen 1 h estimada cada una; no son horas personales registradas ni PH adicionales.
 Equipos permanece en revisión personal. Puestos, plano, solicitudes, confirmación y diseño de interfaces siguen pendientes de sus incrementos. Se mantienen los 40 elementos y 121 PH del backlog.
 Utilizo Codex para implementar y contrastar propuestas y ejecutar comprobaciones; la aceptación de equipos corresponde a mi revisión personal, todavía pendiente.
-Código, ZIP, capturas y documentación publicados con autorización expresa el 11/12. Se ha comprobado el acceso a ambas Releases sin iniciar sesión. La [referencia I02](https://github.com/CarlosCorCha/nexo/releases/tag/I02-revision-20261211) conserva los dos catálogos anteriores; la referencia I03 añade equipos. `main` queda pendiente de la solicitud de cambios.
+Código, ZIP, capturas y documentación publicados con autorización expresa el 11/12. Se ha comprobado el acceso a ambas Releases sin iniciar sesión. La [referencia I02](https://github.com/CarlosCorCha/nexo/releases/tag/I02-revision-20261211) conserva los dos catálogos anteriores; la referencia I03 añade equipos. El estado de integración de las fuentes y la documentación se consulta en el [PR #68](https://github.com/CarlosCorCha/nexo/pull/68); las etiquetas y los ZIP publicados se conservan.
 
 [Tareas y previsión](iteracion-03.md) · [Contrato previo](contrato-equipos-03.md) · [Evidencias de pruebas, paquete y reinicio](../../soporte/evidencias/I03/equipos/avance.json) · [Vista de preparación](https://github.com/users/CarlosCorCha/projects/1/views/5).
 

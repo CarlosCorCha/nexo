@@ -1,7 +1,8 @@
 # Implementación de Nexo
 
-El incremento I01.1 implementa arranque local, SQLite e inicio y cierre de sesión con dos perfiles.
-El modelo completo, los catálogos, el plano y las reservas mantienen su planificación y criterios pendientes.
+Este documento conserva la explicación de la base I01.1 y la reproducción de creación de la aplicación y SQLite realizada el 28/11.
+La versión actual incorpora el modelo de dominio y los catálogos de organización, empleados y equipos; el plano y el circuito de reservas siguen pendientes. Véase la [guía de equipos](iteraciones/equipos-03.md).
+Los comandos históricos de la reproducción utilizan 10.0.15; para compilar la versión vigente con dependencias 10.0.16 se utilizan los comandos de [Pruebas](pruebas.md).
 
 ## Ejecutar y comprobar el incremento
 
