@@ -1,5 +1,7 @@
 # Hoja de ruta vigente de Nexo
 
+> Publicación del 11/12: Carlos autoriza expresamente los archivos académicos y las cuentas ficticias. Fuentes, capturas y paquetes están disponibles en [I02](https://github.com/CarlosCorCha/nexo/releases/tag/I02-revision-20261211) y [I03](https://github.com/CarlosCorCha/nexo/releases/tag/I03-equipos-20261211). Las menciones anteriores a publicación pendiente describen el estado previo. `main` conserva la entrega anterior hasta revisar la solicitud de cambios.
+
 > Actualización del 11/12/2026: Carlos comunica que el profesor acepta la revisión del 11 y el cierre del 14. Carlos ha probado y aceptado organización y empleados. El cierre formal, el vídeo de esta iteración y el informe siguen pendientes. [Registro fechado](../../soporte/planificacion/confirmacion-20261211.json). Las menciones a revisión o autorización pendiente del 2/12 describen el estado histórico de ese día.
 
 Revisión del 2/12/2026. Se conserva la distribución funcional de los 40 elementos y 121 PH.

@@ -40,4 +40,4 @@ La revisión técnica del 11 actualiza dependencias y corrige las cuatro zonas d
 
 Equipos incorpora alta, consulta, cambio y baja lógica, sin editor de pertenencias; está pendiente de aceptación personal. Pasan 170 pruebas y doce controles del ZIP local. El [borrador de I03](docs/iteraciones/iteracion-03.md) mantiene el alcance y las estimaciones; su calendario se concretará el 14.
 
-Código y ZIP de I02 e I03 preparados localmente; publicación pendiente de autorización expresa para las cuentas ficticias de demostración. La versión pública de la aplicación sigue siendo I01.1.
+Código, capturas, documentación y ZIP de revisión publicados el 11/12 con autorización expresa. [Descarga I02](https://github.com/CarlosCorCha/nexo/releases/tag/I02-revision-20261211) · [Avance de equipos I03](https://github.com/CarlosCorCha/nexo/releases/tag/I03-equipos-20261211). Las Releases incluyen ZIP ejecutable y manifiesto; las ramas publicadas conservan cada versión. `main` mantiene la entrega anterior hasta revisar la solicitud de cambios.

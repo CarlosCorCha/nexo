@@ -13,7 +13,7 @@ Carlos no accede al catálogo por URL ni escribe mediante peticiones directas. L
 
 ## Prueba de la copia local
 
-1. Extraer `Nexo-I03-equipos-20261211-win-x64.zip` completo y ejecutar `INICIAR.cmd` en Windows x64, en una carpeta con escritura.
+1. Extraer el [ZIP público de equipos](https://github.com/CarlosCorCha/nexo/releases/tag/I03-equipos-20261211) completo y ejecutar `INICIAR.cmd` en Windows x64, en una carpeta con escritura.
 2. Entrar como Ana y abrir Administración y Equipos. Consultar el equipo Nexo y comprobar sus dos miembros; intentar su baja.
 3. Crear otro equipo sin pertenencias, modificarlo y darlo de baja; consultar su estado histórico.
 4. Repetir un código para comprobar el error. Detener y arrancar la misma copia y verificar nombre, identificador y baja.
@@ -40,6 +40,12 @@ El ZIP `Nexo-I02-revision-20261211-win-x64.zip` mantiene organización y emplead
 El borrador de I03 desglosa 21 h previstas dentro del rango de 18–24 h. Las dos tareas de equipos tienen 1 h estimada cada una; no son horas personales registradas ni PH adicionales.
 Equipos permanece en revisión personal. Puestos, plano, solicitudes, confirmación y diseño de interfaces siguen pendientes de sus incrementos. Se mantienen los 40 elementos y 121 PH del backlog.
 Utilizo Codex para implementar y contrastar propuestas y ejecutar comprobaciones; la aceptación de equipos corresponde a mi revisión personal, todavía pendiente.
-La publicación del código y de los ZIP continúa pendiente de autorización expresa para las cuentas ficticias de demostración. La versión pública I01.1 no representa estos incrementos locales.
+Código, ZIP, capturas y documentación publicados con autorización expresa el 11/12. Se ha comprobado el acceso a ambas Releases sin iniciar sesión. La [referencia I02](https://github.com/CarlosCorCha/nexo/releases/tag/I02-revision-20261211) conserva los dos catálogos anteriores; la referencia I03 añade equipos. `main` queda pendiente de la solicitud de cambios.
 
 [Tareas y previsión](iteracion-03.md) · [Contrato previo](contrato-equipos-03.md) · [Evidencias de pruebas, paquete y reinicio](../../soporte/evidencias/I03/equipos/avance.json) · [Vista de preparación](https://github.com/users/CarlosCorCha/projects/1/views/5).
+
+## Reproducir el paquete publicado
+
+La etiqueta `I03-equipos-20261211` fija las fuentes con las que se compila `Nexo-I03-publicada-20261211-win-x64.zip`. Se verifica la igualdad de huellas de fuentes respecto del paquete local de revisión y se reconstruye desde la copia clonada de GitHub; después se repiten los doce controles. El manifiesto descargable contiene el commit público y el SHA-256 del ZIP. Para ejecutar la aplicación se descarga el archivo que comienza por `Nexo-`; el enlace automático «Source code» contiene fuentes para desarrollo.
+
+Con SDK y Git, la reproducción parte de `git checkout I03-equipos-20261211`, seguido de `./scripts/publicar.ps1 -Version I03-reproduccion-nueva` y `./scripts/probar-paquete.ps1 -Package ./artifacts/Nexo-I03-reproduccion-nueva-win-x64.zip`. Utilizar una versión nueva conserva las evidencias previas. La documentación posterior de la rama no modifica la etiqueta de la Release.

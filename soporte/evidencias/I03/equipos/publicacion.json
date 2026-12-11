@@ -1,0 +1,38 @@
+{
+  "fecha": "2026-12-11",
+  "estado": "Publicado en ramas y Releases públicas; integración en main pendiente",
+  "autorizacion": "Carlos autoriza expresamente publicar código, ZIP, capturas, documentación y evidencias del 11/12; incluye contraseñas ficticias de Carlos y Ana, sin datos de Indra ni credenciales empresariales.",
+  "publicaciones": [
+    {
+      "iteracion": "I02",
+      "release": "https://github.com/CarlosCorCha/nexo/releases/tag/I02-revision-20261211",
+      "tag": "I02-revision-20261211",
+      "commit": "c3fe2e7c36165babc2946051a7c33ff42855ce66",
+      "fuentes_sha256": "3c86e85512cda64cc7045fdd4b7e0a7d91edf363927ea1bc4a7de36827031c5a",
+      "paquete_sha256": "80430e7b5705d42d7ebbf8aa0840a0b10d52077da4602ac394d039ee4f65cfc3",
+      "descarga": "https://github.com/CarlosCorCha/nexo/releases/download/I02-revision-20261211/Nexo-I02-publicada-20261211-win-x64.zip",
+      "archivo": "Nexo-I02-publicada-20261211-win-x64.zip",
+      "controles_paquete": 12
+    },
+    {
+      "iteracion": "I03",
+      "release": "https://github.com/CarlosCorCha/nexo/releases/tag/I03-equipos-20261211",
+      "tag": "I03-equipos-20261211",
+      "commit": "420922bd855f3847c3fdf743cb45934e5a11b70e",
+      "fuentes_sha256": "432fd328311a3185a546f82792b81a837cd81a7e94a64a2a9f3fc1c31ddacd83",
+      "paquete_sha256": "5a7f98383e7f6d66d144c71c3366b1729c9779798f833152bbe8225751008732",
+      "descarga": "https://github.com/CarlosCorCha/nexo/releases/download/I03-equipos-20261211/Nexo-I03-publicada-20261211-win-x64.zip",
+      "archivo": "Nexo-I03-publicada-20261211-win-x64.zip",
+      "controles_paquete": 12
+    }
+  ],
+  "acceso_sin_sesion": "Las dos páginas de Release y sus enlaces de ZIP y manifiesto se comprueban en un navegador sin sesión de GitHub; los SHA-256 mostrados coinciden con los archivos locales.",
+  "comparacion_fuentes": "Las dos copias públicas se clonan y su huella de fuentes coincide con la versión local comprobada (I02: 141 pruebas; I03: 170). Se reconstruyen los ZIP desde las referencias públicas y se repiten doce controles en cada uno.",
+  "main": "La revisión automática rechazó mover main; se utilizan ramas separadas y una solicitud de cambios en borrador. No se modifica la rama predeterminada ni las entregas I01.1.",
+  "limitaciones": [
+    "I02 mantiene el cierre formal previsto el 14/12.",
+    "La aceptación personal de equipos sigue pendiente.",
+    "No se ha validado en un Windows limpio."
+  ],
+  "historico": "Los ZIP locales de revisión y sus manifiestos se conservan; no se modifican sus commits ni huellas. Los registros anteriores de publicación pendiente describen el estado previo a esta autorización."
+}
