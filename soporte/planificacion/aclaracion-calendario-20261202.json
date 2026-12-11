@@ -1,0 +1,24 @@
+{
+  "fecha_compartida": "2026-12-02",
+  "fuente": "Respuesta del profesor compartida por Carlos en la conversación; se conserva una síntesis, sin reproducir el correo.",
+  "hechos_confirmados": [
+    "Las cuestiones de fecha de la primera iteración se consideran aceptables y las entregas están aprobadas con observaciones.",
+    "Para las siguientes iteraciones se recomienda seguir las fechas previstas del proyecto.",
+    "Las fechas del campus son valores generales para adaptarse a las planificaciones de todos los estudiantes.",
+    "La fecha del informe final se adaptará a los tiempos completos del cursado; no se comunica todavía una fecha concreta."
+  ],
+  "interpretacion_para_nexo": "El 14/01 del campus no sustituye al calendario propio ni se trata como obligación de cerrar todas las iteraciones antes de esa fecha.",
+  "ajuste_individual_iteracion_2": {
+    "base_presentada": "1–10/12/2026",
+    "revision_interna_confirmada_por_carlos": "11/12/2026",
+    "cierre_interno_previsto": "14/12/2026",
+    "aprobacion_docente_expresa_del_ajuste": true,
+    "nota": "Carlos comunica el 11/12 que el profesor ha aceptado el ajuste; se conserva el estado conocido el 2/12 por separado.",
+    "situacion_historica_20261202": {
+      "aprobacion_docente_expresa_del_ajuste": null,
+      "nota": "El correo no menciona este ajuste individual. Conviene comunicarlo y confirmar su encaje; no se interpreta como una autorización expresa."
+    },
+    "confirmacion_actual": "confirmacion-20261211.json"
+  },
+  "cambios_aplicados": "Se aclara la interpretación del plazo general. No se alteran entregas enviadas, fechas reales, estimaciones, estados funcionales ni alcance."
+}

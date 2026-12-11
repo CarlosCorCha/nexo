@@ -1,5 +1,5 @@
 {
-  "version": "0.8",
+  "version": "0.9",
   "fecha": "2026-11-27",
   "inicio": "2026-12-01",
   "fin": "2026-12-14",
@@ -348,8 +348,11 @@
   },
   "revision_personal": {
     "fecha_prevista": "2026-12-11",
-    "estado": "Pendiente",
-    "recorrido": "Organización y empleados con ambos perfiles, validaciones, bajas, duplicados y reinicio; preparar una demostración real del incremento."
+    "estado": "Realizada para organización y empleados",
+    "recorrido": "Organización y empleados con ambos perfiles, validaciones, bajas, duplicados y reinicio; preparar una demostración real del incremento.",
+    "fecha_real": "2026-12-11",
+    "evidencia": "confirmacion-20261211.json",
+    "limite": "No constituye aceptación global del modelo, del informe o del vídeo."
   },
   "nota_granularidad": "Cada una de las 19 tareas tiene su incidencia de iteración, vinculada al elemento aprobado. El elemento general no se asigna simultáneamente a varios sprints. Cerrar una aportación parcial no cierra el elemento padre ni añade PH al total.",
   "avance_catalogos_20261202": {
@@ -358,5 +361,13 @@
     "estado": "Catálogos, restablecimiento y paquete preparados técnicamente; aceptación personal pendiente",
     "alcance_modificado": false,
     "horas_personales_confirmadas": null
-  }
+  },
+  "aclaracion_docente_calendario": {
+    "fuente": "aclaracion-calendario-20261202.json",
+    "plazo_aula": "Referencia general; se sigue el calendario de la iteración",
+    "cierre_14_origen": "Ajuste interno confirmado por Carlos",
+    "aprobacion_docente_expresa_del_ajuste": true,
+    "nota": "Confirmación comunicada por Carlos el 11/12; fuente confirmacion-20261211.json."
+  },
+  "revision_20261211": "Ajuste aceptado por el profesor según Carlos; organización y empleados aceptados personalmente el 11/12. Cierre formal previsto el 14."
 }

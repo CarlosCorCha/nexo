@@ -15,13 +15,12 @@ try
     var builder = WebApplication.CreateBuilder(args);
     builder.WebHost.ConfigureKestrel((context, options) =>
     {
-        var configured = context.Configuration["NEXO_PORT"] ?? context.Configuration["Nexo:Port"] ?? "5187";
-        if (!int.TryParse(configured, out var port) || port is < 1 or > 65535)
-            throw new InvalidOperationException("El puerto configurado debe estar entre 1 y 65535.");
-        options.Listen(IPAddress.Loopback, port);
+        options.Listen(IPAddress.Loopback, LocalStartupConfiguration.Port(context.Configuration));
     });
     builder.Services.AddSingleton<DataDirectory>();
     builder.Services.AddSingleton<InstanceLock>();
+    builder.Services.AddScoped<Nexo.Web.Services.CatalogService>();
+    builder.Services.AddScoped<Nexo.Web.Services.DemoResetService>();
     builder.Services.AddDbContext<ApplicationDbContext>((services, options) =>
         options.UseSqlite(new SqliteConnectionStringBuilder
         {
@@ -74,8 +73,7 @@ try
     await app.StartAsync();
     var address = app.Urls.FirstOrDefault() ?? "http://127.0.0.1:5187";
     Console.WriteLine($"\nNexo está disponible en {address}\nMantén esta ventana abierta. Para detener Nexo, pulsa Ctrl+C.\n");
-    if (!app.Environment.IsEnvironment("Testing") && builder.Configuration.GetValue("Nexo:OpenBrowser", true)
-        && builder.Configuration["NEXO_OPEN_BROWSER"] != "0")
+    if (LocalStartupConfiguration.OpensBrowser(builder.Configuration, app.Environment.IsEnvironment("Testing")))
     {
         try { Process.Start(new ProcessStartInfo(address) { UseShellExecute = true }); }
         catch (System.ComponentModel.Win32Exception) { Console.WriteLine("Abre la dirección anterior en tu navegador."); }

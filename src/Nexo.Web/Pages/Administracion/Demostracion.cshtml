@@ -1,0 +1,16 @@
+@page
+@model Nexo.Web.Pages.Administracion.DemostracionModel
+@{ ViewData["Title"] = "Datos de demostración"; }
+<div class="page-content narrow-content">
+    <a class="back-link" asp-page="Index">← Administración</a><div class="page-heading"><div><p class="eyebrow">UN NUEVO PUNTO DE PARTIDA</p><h1>Datos de demostración<span class="accent">.</span></h1><p class="intro">Prepara los escenarios de prueba de forma explícita.</p></div></div>
+    <partial name="_CatalogMessage" />
+    <form method="post" class="catalog-form profile-card">
+        <h2>Restablecer escenarios</h2><p>Esta operación sustituye las organizaciones, empleados, espacios, solicitudes, eventos y avisos ficticios de esta copia. Se perderán sus cambios. Las cuentas de acceso y sus perfiles se conservan.</p>
+        <p class="catalog-warning">Utiliza una copia desechable del paquete. Actualmente contiene @Model.Employees empleados y @Model.Requests solicitudes.</p>
+        <div asp-validation-summary="All" class="validation-summary" role="alert"></div><input type="hidden" asp-for="Input.Initialization" />
+        <label asp-for="Input.Scenario"></label><select asp-for="Input.Scenario"><option value="1">Oficina completa: personas, puestos y solicitudes</option><option value="2">Organización aislada: sin dependencias</option></select>
+        <label asp-for="Input.ReferenceDay"></label><input asp-for="Input.ReferenceDay" min="2000-01-01" max="2100-12-31" /><p class="field-hint">El escenario completo sitúa la coincidencia del equipo al día siguiente y la jornada ocupada dos días después.</p>
+        <label asp-for="Input.Confirmation"></label><input asp-for="Input.Confirmation" autocomplete="off" aria-describedby="reset-help" /><p id="reset-help" class="field-hint">Escribe RESTABLECER para confirmar que quieres sustituir los datos de esta copia.</p>
+        <div class="form-actions"><button class="button-secondary" type="submit">Restablecer datos de esta copia</button><a asp-page="Demostracion">Recargar sin restablecer</a></div>
+    </form><p class="footnote">Las solicitudes precargadas son datos de prueba. Todavía no acreditan el funcionamiento del circuito de reservas.</p>
+</div>

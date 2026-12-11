@@ -1,0 +1,30 @@
+{
+  "fecha": "2026-12-02",
+  "origen": "Navegador integrado, copia del ZIP final en 127.0.0.1:5190; datos ficticios aislados",
+  "capturas": [
+    {
+      "id": "03-duplicado-rechazado",
+      "original_sha256": "1b134da24e49664a88c1d5fac77cc05a0ee4f256d3319ca00f9f2a5c0be56877",
+      "crop": [
+        245,
+        185,
+        1015,
+        905
+      ],
+      "original": "03-duplicado-rechazado-original.jpg",
+      "anotada": "03-duplicado-rechazado-anotada.png"
+    },
+    {
+      "id": "04-baja-bloqueada",
+      "original_sha256": "51ffa8540534357161fc7507378b536113d0f98a49324eb08c306440e2ab9f62",
+      "crop": [
+        245,
+        185,
+        1015,
+        1175
+      ],
+      "original": "04-baja-bloqueada-original.jpg",
+      "anotada": "04-baja-bloqueada-anotada.png"
+    }
+  ]
+}

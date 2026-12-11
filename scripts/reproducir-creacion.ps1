@@ -10,6 +10,8 @@ $ErrorActionPreference = 'Stop'
 $taskRepo = Split-Path $PSScriptRoot -Parent
 $taskWorkspace = Split-Path $taskRepo -Parent
 $taskRoot = [IO.Path]::GetFullPath($Destino)
+$taskReference = 'd3cd4f3576354fd0f5496f30299214242a5e278e'
+$taskSourceRoot = Join-Path $taskRoot 'fuentes-I01.1'
 $taskAllowed = [IO.Path]::GetFullPath((Join-Path $taskRepo 'artifacts')) + [IO.Path]::DirectorySeparatorChar
 if (-not $taskRoot.StartsWith($taskAllowed,[StringComparison]::OrdinalIgnoreCase)) { throw 'La reproducción debe estar dentro de artifacts.' }
 if ($Fase -eq 'Preparar') {
@@ -36,10 +38,14 @@ function Confine([string]$Path) {
     return $taskAbsolute
 }
 function Copy-Source([string]$Relative) {
-    $taskSource = Join-Path $taskRepo $Relative
+    $taskSource = Join-Path $taskSourceRoot $Relative
     $taskTarget = Confine (Join-Path $taskRoot $Relative)
     New-Item -ItemType Directory -Path (Split-Path $taskTarget -Parent) -Force | Out-Null
     Copy-Item -LiteralPath $taskSource -Destination $taskTarget
+    if ([IO.Path]::GetExtension($taskTarget) -eq '.cmd') {
+        $taskBatch = [IO.File]::ReadAllText($taskTarget).Replace("`r`n","`n").Replace("`n","`r`n")
+        [IO.File]::WriteAllText($taskTarget,$taskBatch,[Text.UTF8Encoding]::new($false))
+    }
 }
 function Inspect([string]$Folder,[string]$Name) {
     Log ('> inspeccionar-sqlite.py '+$Folder+'/nexo.db (solo lectura)')
@@ -83,7 +89,15 @@ Log 'NEXO - REPRODUCCIÓN REAL DEL MANUAL'
 Log ('Fecha Madrid: '+[TimeZoneInfo]::ConvertTime([DateTimeOffset]::UtcNow,$taskZone).ToString('dd/MM/yyyy HH:mm zzz'))
 Log ('Fase: '+$Fase)
 Log 'Los resultados corresponden a esta ejecución, no a la creación histórica.'
+Log ('Referencia de fuentes inmutable I01.1: '+$taskReference)
 Log ''
+if ($Fase -in @('Preparar','Configurar') -and -not (Test-Path -LiteralPath $taskSourceRoot)) {
+    $taskArchive = Confine (Join-Path $taskRoot 'registros\fuentes-I01.1.zip')
+    if (Test-Path -LiteralPath $taskArchive) { throw 'Existe una exportación incompleta; utiliza otro destino para conservarla.' }
+    & git -C $taskRepo archive --format=zip --output=$taskArchive $taskReference
+    if ($LASTEXITCODE -ne 0) { throw 'No se pudo exportar la referencia histórica I01.1 del repositorio local.' }
+    Expand-Archive -LiteralPath $taskArchive -DestinationPath $taskSourceRoot
+}
 $env:DOTNET_CLI_HOME = Join-Path $taskWorkspace 'tmp\dotnet-home'
 $env:NUGET_PACKAGES = Join-Path $taskWorkspace 'tmp\nuget'
 $env:DOTNET_SKIP_FIRST_TIME_EXPERIENCE = '1'
@@ -117,8 +131,8 @@ try {
             }
             $taskHashes = @()
             foreach ($taskArea in @('src\Nexo.Web','tests\Nexo.Web.Tests')) {
-                foreach ($taskFile in Get-ChildItem -LiteralPath (Join-Path $taskRepo $taskArea) -File -Recurse) {
-                    $taskRelative = [IO.Path]::GetRelativePath($taskRepo,$taskFile.FullName)
+                foreach ($taskFile in Get-ChildItem -LiteralPath (Join-Path $taskSourceRoot $taskArea) -File -Recurse) {
+                    $taskRelative = [IO.Path]::GetRelativePath($taskSourceRoot,$taskFile.FullName)
                     if ($taskRelative -match '(^|[\\/])(bin|obj|Migrations)([\\/]|$)') { continue }
                     Copy-Source $taskRelative
                     $taskHashes += [pscustomobject]@{path=$taskRelative;sha256=(Get-FileHash -LiteralPath $taskFile.FullName -Algorithm SHA256).Hash.ToLower()}
@@ -127,7 +141,7 @@ try {
             Copy-Source '.config\dotnet-tools.json'
             foreach ($taskFile in @('validar.ps1','publicar.ps1','probar-paquete.ps1','INICIAR.cmd','LEEME.txt')) { Copy-Source ('scripts\'+$taskFile) }
             $taskHashes | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $taskRoot 'registros\fuentes-incorporadas.json') -Encoding utf8
-            Log ('Fuentes incorporadas desde la revisión local de Nexo: '+$taskHashes.Count+' archivos.')
+            Log ('Fuentes incorporadas desde I01.1 ('+$taskReference+'): '+$taskHashes.Count+' archivos.')
             Log 'La plantilla genérica no genera estas funciones; se incorporan las clases, páginas, estilos y pruebas de Nexo.'
             Log 'Las plantillas generadas se conservan en plantillas. No se copian migraciones antiguas, bin ni obj.'
             Command @('restore','Nexo.sln','--locked-mode')

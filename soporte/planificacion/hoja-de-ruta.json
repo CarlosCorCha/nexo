@@ -21,7 +21,7 @@
   "internal_delivery_target": null,
   "correction_reserve": null,
   "official_final_deadline": null,
-  "official_final_deadline_note": "El plazo del informe final está pendiente de confirmación. La fecha del 2/12 mostrada en el aula no se trata como confirmada. Los informes intermedios constan con plazo general del 14/01/2027 en la captura aportada el 1/12.",
+  "official_final_deadline_note": "El profesor confirma que la fecha del informe final se adaptará al cursado completo; todavía no comunica una fecha concreta. El 14/01 del campus es una referencia general y no obliga a finalizar todas las iteraciones antes de ese día.",
   "capacity": {
     "personal_hours_per_week_reference": [
       6,
@@ -1901,7 +1901,7 @@
     }
   ],
   "next_iteration_earliest_start": "2026-12-15",
-  "calendar_review": "Se conserva la distribución funcional y las estimaciones como previsión; las fechas posteriores a la segunda iteración se concretarán con capacidad y plazo real confirmados. La línea base antigua se conserva separada; no se presentan hitos de finales de enero como compatibles con el plazo general del 14/01. La previsión automática I03 del campo de GitHub se identifica como pendiente y no se asigna a tareas; no constituye un calendario aprobado.",
+  "calendar_review": "Se mantiene la distribución funcional y las estimaciones. Tras el ajuste interno de la segunda iteración, las fechas posteriores se concretarán según continuidad, capacidad y pausa prevista; no por imponer el 14/01 del campus como cierre del proyecto. Las previsiones históricas se conservan separadas y el plazo final sigue pendiente de fecha concreta.",
   "global_dates_baseline_20261128": {
     "functional_freeze": "2027-01-20",
     "internal_delivery_target": "2027-01-27",
@@ -1933,5 +1933,7 @@
       "date": "2027-01-20",
       "condition": "Cierre funcional; quedan correcciones, pruebas integradas y preparación final."
     }
-  ]
+  ],
+  "campus_deadline_semantics": "Referencia general del aula; no sustituye las fechas previstas de cada iteración. Aclaración docente compartida el 2/12/2026.",
+  "clarificacion_docente": "aclaracion-calendario-20261202.json"
 }

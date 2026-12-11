@@ -1,5 +1,7 @@
 # Segunda iteración de Nexo
 
+> Actualización del 11/12/2026: Carlos comunica que el profesor acepta la revisión del 11 y el cierre del 14. Carlos ha probado y aceptado organización y empleados. El cierre formal, el vídeo de esta iteración y el informe siguen pendientes. [Registro fechado](../../soporte/planificacion/confirmacion-20261211.json). Las menciones a revisión o autorización pendiente del 2/12 describen el estado histórico de ese día.
+
 Planificación 0.8, revisión del 2/12/2026. El documento enviado el 30/11 conserva la versión 0.7.
 
 ## Objetivo y calendario
@@ -15,6 +17,8 @@ Completar el modelo de dominio y los escenarios de demostración, e incorporar l
 | Plazo general del aula para informes intermedios | 14/01/2027, según captura aportada el 1/12 |
 
 La revisión del 2/12 adapta la capacidad y aplica el feedback metodológico. Se mantienen los siete elementos, sus criterios y las diecinueve tareas, con 32 horas estimadas. Las horas no son dedicación real confirmada. La disponibilidad de revisión es reducida del 3 al 10; los controles técnicos no anticipan la aceptación personal.
+
+El profesor ha aclarado que el plazo general del campus no sustituye al calendario de cada iteración. El cierre revisado del 14/12 es un ajuste interno confirmado por Carlos; la respuesta compartida no lo autoriza expresamente. [Aclaración y alcance](../../soporte/planificacion/aclaracion-calendario-20261202.json).
 
 ## Tareas de esta iteración
 

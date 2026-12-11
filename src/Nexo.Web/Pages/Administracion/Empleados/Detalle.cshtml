@@ -1,0 +1,11 @@
+@page "{id:long}"
+@model Nexo.Web.Pages.Administracion.Empleados.DetalleModel
+@{ ViewData["Title"] = "Detalle de empleado"; }
+<div class="page-content narrow-content">
+    <a class="back-link" asp-page="Index">← Empleados</a><div class="page-heading"><div><p class="eyebrow">DIRECTORIO DE PERSONAS</p><h1>@Model.Employee.DisplayName<span class="accent">.</span></h1><p class="intro">@Model.Employee.Code</p></div><span class="role-badge">@(Model.Employee.IsActive ? "Activo" : "De baja")</span></div>
+    <partial name="_CatalogMessage" /><div asp-validation-summary="All" class="validation-summary" role="alert"></div>
+    <section class="profile-card"><h2>Datos del empleado</h2><dl class="profile-data"><div><dt>Correo</dt><dd>@Model.Employee.Email</dd></div><div><dt>Organización</dt><dd>@Model.OrganizationName</dd></div><div><dt>Departamento</dt><dd>@Model.DepartmentName</dd></div><div><dt>Cuenta de acceso</dt><dd>@(Model.Employee.UserAccountId is null ? "Sin cuenta vinculada" : "Cuenta de demostración vinculada")</dd></div><div><dt>Solicitudes conservadas</dt><dd>@Model.HistoricalRequests<small>Datos de demostración; el circuito de reservas sigue pendiente.</small></dd></div></dl>
+    @if (Model.Employee.IsActive) { <div class="form-actions"><a class="button-secondary" asp-page="Editar" asp-route-id="@Model.Employee.Id">Editar empleado</a></div> }
+    </section>
+    @if (Model.Employee.IsActive) { <section class="catalog-danger"><h2>Baja de empleado</h2><p>La baja conserva el historial. Se bloqueará si hay solicitudes o pertenencias a equipos activas.</p><form method="post" asp-page-handler="Baja"><input type="hidden" asp-for="Revision" /><button class="button-secondary" type="submit">Dar de baja al empleado</button></form></section> }
+</div>
