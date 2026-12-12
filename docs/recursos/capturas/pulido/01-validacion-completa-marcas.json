@@ -1,0 +1,51 @@
+{
+  "rightMargin": 310,
+  "strokeWidth": 2,
+  "fontSize": 16,
+  "marks": [
+    {
+      "type": "rect",
+      "x": 263,
+      "y": 136,
+      "width": 320,
+      "height": 58
+    },
+    {
+      "type": "arrow",
+      "x": 1280,
+      "y": 170,
+      "toX": 587,
+      "toY": 168
+    },
+    {
+      "type": "note",
+      "x": 1290,
+      "y": 125,
+      "width": 270,
+      "height": 160,
+      "text": "1. Cambia de catálogo sin volver a Administración. La sección actual queda marcada."
+    },
+    {
+      "type": "rect",
+      "x": 290,
+      "y": 647,
+      "width": 344,
+      "height": 119
+    },
+    {
+      "type": "arrow",
+      "x": 1280,
+      "y": 740,
+      "toX": 637,
+      "toY": 740
+    },
+    {
+      "type": "note",
+      "x": 1290,
+      "y": 675,
+      "width": 270,
+      "height": 180,
+      "text": "2. El código recibe el foco y muestra su error. El nombre introducido se conserva."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "fecha": "2026-12-12",
+  "estado": "Verificado técnicamente; aceptación personal pendiente",
+  "alcance": "Pulido de interfaces existentes; HU22 parcial, tarea #69. Sin nuevas funcionalidades.",
+  "pruebas": {
+    "unitarias": 45,
+    "integracion": 128,
+    "gherkin": 13,
+    "total": 186,
+    "fallidas": 0,
+    "omitidas": 0,
+    "compilacion_errores": 0,
+    "compilacion_advertencias": 0,
+    "lineas_porcentaje": 95.33,
+    "ramas_porcentaje": 84.27,
+    "fuente": "calidad.json",
+    "nota": "Cobertura C# instrumentada; no mide JavaScript ni aceptación visual. Mutación no repetida al no cambiar reglas de negocio seleccionadas."
+  },
+  "recorrido_navegador": {
+    "entorno": "Copia aislada local, 127.0.0.1:5194; SQLite de pruebas, diferente de la copia de Carlos.",
+    "ejecucion": "Build Release mediante dotnet instalado; el paquete autocontenido se verifica aparte.",
+    "perfil_administrador": "Ana",
+    "comprobaciones": [
+      "Navegación a equipos: 1 registro, sección actual marcada.",
+      "Alta de equipo con código INVALIDO!: valor y nombre conservados; aria-invalid=true, descripción enlazada, foco Input_Code.",
+      "Alta posterior del equipo PULIDO; detalle activo.",
+      "Edición del equipo y de Carlos: organización visible y fija, sin selector.",
+      "Confirmación con Enter; cancelar con Enter y Escape cierran sin envío y devuelven foco a SUMMARY.",
+      "Confirmar baja de PULIDO: estado de baja e historial visible.",
+      "Confirmar baja de Equipo Nexo: bloqueada por pertenencias activas y foco en resumen de error.",
+      "Navegación entre catálogos con Enter.",
+      "Móvil: edición de Carlos con código incorrecto, foco Input_Code y sin desbordamiento de página.",
+      "Carlos: acceso directo a Equipos denegado; no aparece Administración en su menú.",
+      "Consola del navegador: sin errores ni avisos registrados."
+    ],
+    "escritorio": {
+      "innerWidth": 1280,
+      "scrollWidth": 1265
+    },
+    "movil": {
+      "innerWidth": 390,
+      "clientWidth": 375,
+      "scrollWidth": 375
+    }
+  },
+  "limites": [
+    "Aceptación personal de Carlos pendiente.",
+    "Sin auditoría exhaustiva con lector de pantalla.",
+    "El funcionamiento sin JS se apoya en details/summary nativos y comprobación del HTML de respuesta; no se deshabilitó JS en el navegador.",
+    "Windows limpio sin SDK sigue pendiente."
+  ],
+  "planificacion": {
+    "estimacion_anterior_h": 21,
+    "estimacion_actual_h": 23.5,
+    "subtarea_h": 2.5,
+    "horas_personales_confirmadas": null,
+    "pbi": 40,
+    "ph": 121,
+    "cierre_I02": "2026-12-14"
+  },
+  "versiones_conservadas": {
+    "I02-revision-20261211": "80430e7b5705d42d7ebbf8aa0840a0b10d52077da4602ac394d039ee4f65cfc3",
+    "I03-equipos-20261211": "5a7f98383e7f6d66d144c71c3366b1729c9779798f833152bbe8225751008732"
+  },
+  "capturas": [
+    {
+      "archivo": "docs/recursos/capturas/pulido/01-validacion-completa-anotada.png",
+      "sha256": "1f5a5f42bf09cc95f82ebb3da52b591799879941e89e467458110771d131078c"
+    },
+    {
+      "archivo": "docs/recursos/capturas/pulido/01-validacion-completa.jpg",
+      "sha256": "861add84c501ce83053c0563d25e35bf8d9947be9dea2280956330ff445399a7"
+    },
+    {
+      "archivo": "docs/recursos/capturas/pulido/01-validacion-completa.png",
+      "sha256": "5aa1a9248f610ee0ef8de2273f50795a34197459a67efc3356aae01eaf38fb10"
+    },
+    {
+      "archivo": "docs/recursos/capturas/pulido/01-validacion-original.jpg",
+      "sha256": "090d44293ce5fb99ee47885f3a81961fa148cc8e4a5fd42d03db1c206a5ce794"
+    },
+    {
+      "archivo": "docs/recursos/capturas/pulido/02-organizacion-fija.jpg",
+      "sha256": "d7794dff27f6054b4dd55a154f5d552304b7726fdf0be65a04611374837b259d"
+    },
+    {
+      "archivo": "docs/recursos/capturas/pulido/03-confirmacion-baja-anotada.png",
+      "sha256": "1a8a76d444d1981538aec593e77fd80ab2a4b7f877a47578c4f8acc81dbd8d82"
+    },
+    {
+      "archivo": "docs/recursos/capturas/pulido/03-confirmacion-baja.jpg",
+      "sha256": "cb19ca5833fe3ec3cd1d8136bc1b8be960d496db317317ebf893c39fdc6fc050"
+    },
+    {
+      "archivo": "docs/recursos/capturas/pulido/03-confirmacion-baja.png",
+      "sha256": "d493a337d927faa38e67c6fc56c9f3179f28d1a81901bda73072571c81666876"
+    },
+    {
+      "archivo": "docs/recursos/capturas/pulido/04-movil.jpg",
+      "sha256": "672f25fac03e91cf566fa298cc97d8940aed05fca3efc16275dd4a31b448f328"
+    }
+  ]
+}

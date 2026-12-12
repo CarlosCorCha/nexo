@@ -1,7 +1,7 @@
 # Implementación de Nexo
 
 Este documento conserva la explicación de la base I01.1 y la reproducción de creación de la aplicación y SQLite realizada el 28/11.
-La versión actual incorpora el modelo de dominio y los catálogos de organización, empleados y equipos; el plano y el circuito de reservas siguen pendientes. Véase la [guía de equipos](iteraciones/equipos-03.md).
+La versión actual incorpora el modelo de dominio y los catálogos de organización, empleados y equipos; el plano y el circuito de reservas siguen pendientes. Véase la [guía de equipos](iteraciones/equipos-03.md) y el [pulido de catálogos del 12/12](iteraciones/pulido-20261212.md).
 Los comandos históricos de la reproducción utilizan 10.0.15; para compilar la versión vigente con dependencias 10.0.16 se utilizan los comandos de [Pruebas](pruebas.md).
 
 ## Ejecutar y comprobar el incremento

@@ -28,5 +28,11 @@
     </header>
     <main id="contenido" tabindex="-1">@RenderBody()</main>
     <footer class="site-footer"><span>Nexo · Oficinas híbridas</span><span>Tu equipo, más cerca. <span class="footer-separator" aria-hidden="true">/</span> Demostración local</span></footer>
+    @if (currentPage?.StartsWith("/Administracion/Organizaciones/", StringComparison.Ordinal) == true
+        || currentPage?.StartsWith("/Administracion/Empleados/", StringComparison.Ordinal) == true
+        || currentPage?.StartsWith("/Administracion/Equipos/", StringComparison.Ordinal) == true)
+    {
+        <script src="~/js/catalogs.js" asp-append-version="true" defer></script>
+    }
 </body>
 </html>

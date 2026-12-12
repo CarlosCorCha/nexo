@@ -225,3 +225,23 @@ tbody tr:hover { background: #f7f8f3; }
 .empty-state { padding: 12px 28px 28px; color: var(--muted); }
 .narrow-content h1, .person-name { overflow-wrap: anywhere; }
 @media (max-width: 700px) { .form-grid { grid-template-columns: 1fr; } .catalog-form.profile-card { padding: 22px; } .page-heading:has(.button-inline) { flex-wrap: wrap; } .catalog-form .form-actions > * { width: 100%; text-align: center; } }
+
+/* Small shared catalog refinements; no remote assets. */
+.catalog-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 24px; padding: 6px; border: 1px solid var(--line); border-radius: 12px; background: var(--light); width: fit-content; max-width: 100%; }
+.catalog-tabs a { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 16px; border-radius: 8px; color: var(--ink); text-decoration: none; font-size: .85rem; }
+.catalog-tabs a:hover { background: var(--white); }
+.catalog-tabs a[aria-current=page] { background: var(--ink); color: var(--white); font-weight: 700; }
+.field-error.field-validation-error { display: block; color: var(--error); margin: 8px 0 0; font-size: .86rem; }
+.catalog-form .input-validation-error { border: 2px solid var(--error); }
+.catalog-form .field-label { display: block; font-size: .86rem; font-weight: 600; margin: 18px 0 8px; }
+.readonly-field { margin: 0; min-height: 48px; padding: 11px 12px; border: 1px dashed #79948c; border-radius: 8px; background: var(--light); overflow-wrap: anywhere; }
+.baja-confirmation summary { list-style: none; width: fit-content; }
+.baja-confirmation summary::-webkit-details-marker { display: none; }
+.baja-confirmation summary::after { content: "＋"; margin-left: 12px; }
+.baja-confirmation[open] summary::after { content: "−"; }
+.confirmation-panel { margin-top: 16px; padding: 22px; background: #fff0ec; border: 1px solid #bc796e; border-radius: 12px; overflow-wrap: anywhere; }
+.confirmation-panel h3 { margin: 0; font-size: 1rem; }
+.confirmation-panel .form-actions { margin-top: 20px; }
+.button-danger { color: #8c3026; border-color: #a44a3a; }
+[hidden] { display: none !important; }
+@media (max-width: 700px) { .catalog-tabs { width: 100%; } .catalog-tabs a { flex: 1 1 auto; justify-content: center; padding: 10px; } .confirmation-panel { padding: 18px; } .confirmation-panel .form-actions > * { width: 100%; } }
