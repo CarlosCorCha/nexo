@@ -1,0 +1,29 @@
+{
+  "rightMargin": 310,
+  "strokeWidth": 2,
+  "fontSize": 16,
+  "marks": [
+    {
+      "type": "rect",
+      "x": 261,
+      "y": 882,
+      "width": 741,
+      "height": 161
+    },
+    {
+      "type": "arrow",
+      "x": 1280,
+      "y": 940,
+      "toX": 1006,
+      "toY": 939
+    },
+    {
+      "type": "note",
+      "x": 1290,
+      "y": 855,
+      "width": 270,
+      "height": 240,
+      "text": "Baja en dos pasos: abre la confirmación y comprueba el nombre. Cancelar o Escape la cierran sin guardar; Confirmar baja envía la petición."
+    }
+  ]
+}

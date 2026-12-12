@@ -2,12 +2,24 @@
 @model Nexo.Web.Pages.Administracion.Organizaciones.DetalleModel
 @{ ViewData["Title"] = "Detalle de organización"; }
 <div class="page-content narrow-content">
+    <partial name="_CatalogNavigation" />
     <a class="back-link" asp-page="Index">← Organizaciones</a>
     <div class="page-heading"><div><p class="eyebrow">ORGANIZACIÓN</p><h1>@Model.Organization.Name<span class="accent">.</span></h1></div><span class="role-badge">@(Model.Organization.IsActive ? "Activa" : "De baja")</span></div>
     <partial name="_CatalogMessage" />
-    <div asp-validation-summary="All" class="validation-summary" role="alert"></div>
+    <div asp-validation-summary="All" class="validation-summary" role="alert" tabindex="-1" data-focus-errors></div>
     <section class="profile-card"><h2>Datos de la organización</h2><dl class="profile-data"><div><dt>Nombre</dt><dd>@Model.Organization.Name</dd></div><div><dt>Estado</dt><dd>@(Model.Organization.IsActive ? "Activa" : "De baja; historial conservado")</dd></div></dl>
     @if (Model.Organization.IsActive) { <div class="form-actions"><a class="button-secondary" asp-page="Editar" asp-route-id="@Model.Organization.Id">Editar organización</a></div> }
     </section>
-    @if (Model.Organization.IsActive) { <section class="catalog-danger"><h2>Baja de organización</h2><p>La baja conserva el registro. Se bloqueará si hay sedes, departamentos, equipos o empleados activos.</p><form method="post" asp-page-handler="Baja"><input type="hidden" asp-for="Revision" /><button class="button-secondary" type="submit">Dar de baja la organización</button></form></section> }
+    @if (Model.Organization.IsActive) { <section class="catalog-danger"><h2>Baja de organización</h2><p>La baja conserva el registro. Se bloqueará si hay sedes, departamentos, equipos o empleados activos.</p><details class="baja-confirmation">
+        <summary class="button-secondary">Dar de baja la organización</summary>
+        <div class="confirmation-panel">
+            <h3>¿Dar de baja la organización «@Model.Organization.Name»?</h3>
+            <p>No se eliminará el registro. La baja se bloqueará si hay sedes, departamentos, equipos o empleados activos.</p>
+            <form method="post" asp-page-handler="Baja">
+                <input type="hidden" asp-for="Revision" />
+                <div class="form-actions"><button class="button-secondary button-danger" type="submit">Confirmar baja</button><button class="button-secondary" type="button" data-cancel-baja hidden>Cancelar</button></div>
+            </form>
+            <noscript><p>Para cancelar, vuelve a pulsar «Dar de baja» y se cerrará esta confirmación.</p></noscript>
+        </div>
+    </details></section> }
 </div>

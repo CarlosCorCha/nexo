@@ -1,6 +1,6 @@
 {
-  "version": "0.1",
-  "fecha": "2026-12-11",
+  "version": "0.2",
+  "fecha": "2026-12-12",
   "estado": "Preparación técnica; planificación formal pendiente del cierre del 14",
   "preparacion_real": "2026-12-11",
   "inicio_formal_previsto": "2026-12-15",
@@ -11,7 +11,7 @@
     18,
     24
   ],
-  "horas_estimadas": 21,
+  "horas_estimadas": 23.5,
   "nota_estimacion": "Desglose orientativo dentro del rango aprobado. No son horas reales ni una conversión de PH.",
   "elementos_originales": 40,
   "ph_originales": 121,
@@ -247,8 +247,32 @@
       ],
       "estado": "Por hacer",
       "issue": null
+    },
+    {
+      "id": "I03-HU22-T01",
+      "parent": "HU22",
+      "parent_issue": 29,
+      "nombre": "Pulir validación, confirmación de bajas, organización fija y navegación de catálogos",
+      "horas": 2.5,
+      "prioridad": 72,
+      "iteracion": 3,
+      "criterios": [
+        "Errores asociados y foco; valores conservados.",
+        "Confirmación nativa, cancelación y Escape; reglas del servidor conservadas.",
+        "Organización fija contrastada en servidor; navegación actual y singular/plural.",
+        "Regresión, recorrido real y capturas; aceptación personal pendiente."
+      ],
+      "estado": "En revisión",
+      "issue": 69,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/69",
+      "evidencia": "../evidencias/I03/pulido-20261212/verificacion.json"
     }
   ],
   "capacidad_personal_confirmada_horas": null,
-  "criterios_finales": "Carlos y Ana reservan sobre datos reales; el plano coincide con las consultas, hay control de conflictos y prueba local sin Internet."
+  "criterios_finales": "Carlos y Ana reservan sobre datos reales; el plano coincide con las consultas, hay control de conflictos y prueba local sin Internet.",
+  "estimacion_previa": {
+    "fecha": "2026-12-11",
+    "horas": 21,
+    "motivo_ajuste": "Pulido de catálogos aprobado por Carlos el 12/12: 2,5 h estimadas adicionales, sin nuevos PBIs ni PH."
+  }
 }

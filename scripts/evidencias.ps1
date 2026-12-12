@@ -10,7 +10,7 @@ function Get-NexoIdentity {
     $rows = foreach ($path in ($paths | Sort-Object -CaseSensitive)) {
         $bytes = [IO.File]::ReadAllBytes((Join-Path $Repo $path))
         # Git representa texto con LF; se normaliza CRLF para checkouts Windows.
-        if ($path -match '\.(cs|cshtml|csproj|json|props|sln|css|svg)$') {
+        if ($path -match '\.(cs|cshtml|csproj|json|props|sln|css|js|svg)$') {
             $content = [Text.Encoding]::UTF8.GetString($bytes).Replace("`r`n", "`n")
             $bytes = [Text.Encoding]::UTF8.GetBytes($content)
         }

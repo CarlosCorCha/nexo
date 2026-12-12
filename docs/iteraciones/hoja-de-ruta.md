@@ -28,3 +28,9 @@ La primera iteración queda aceptada con observaciones. La respuesta no menciona
 ## Preparación del 11/12
 
 Organización y empleados aceptados; el ajuste de I02 al 14 está aceptado por el profesor según Carlos. Hoy se prepara equipos para I03 con fecha real del 11, separado del cierre documental de I02. El desglose de I03 suma 21 h estimadas, dentro de 18–24 h; inicio formal previsto el 15 y cierre por concretar el 14, respetando la pausa. [Borrador de tareas](iteracion-03.md). No se asigna el intervalo automático del tablero que invade Navidad.
+
+## Pulido del 12/12
+
+Refinamiento de HU22 en los tres catálogos existentes, sin nuevo elemento de producto.
+El borrador de I03 pasa de 21 a 23,5 h estimadas, dentro de 18–24 h; se conservan el cierre de I02 del 14 y la pausa prevista.
+[Resultado y evidencias](pulido-20261212.md) · [Tarea de seguimiento #69](https://github.com/CarlosCorCha/nexo/issues/69).

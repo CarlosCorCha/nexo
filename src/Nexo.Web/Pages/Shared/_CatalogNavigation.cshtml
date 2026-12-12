@@ -1,0 +1,6 @@
+@{ var page = ViewContext.RouteData.Values["page"]?.ToString() ?? ""; }
+<nav class="catalog-tabs" aria-label="Catálogos de administración">
+    <a asp-page="/Administracion/Organizaciones/Index" aria-current="@(page.StartsWith("/Administracion/Organizaciones/", StringComparison.Ordinal) ? "page" : null)">Organización</a>
+    <a asp-page="/Administracion/Empleados/Index" aria-current="@(page.StartsWith("/Administracion/Empleados/", StringComparison.Ordinal) ? "page" : null)">Empleados</a>
+    <a asp-page="/Administracion/Equipos/Index" aria-current="@(page.StartsWith("/Administracion/Equipos/", StringComparison.Ordinal) ? "page" : null)">Equipos</a>
+</nav>

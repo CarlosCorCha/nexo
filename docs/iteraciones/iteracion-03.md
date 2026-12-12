@@ -1,4 +1,4 @@
-# Tercera iteración · preparación del 11/12/2026
+# Tercera iteración · preparación actualizada el 12/12/2026
 
 El objetivo y la distribución de elementos proceden de la hoja de ruta aprobada. Este es un borrador de preparación, no una planificación final ni un cierre.
 La preparación técnica de equipos empieza el 11/12 tras la aceptación de organización y empleados. I02 mantiene el cierre del 14. El inicio formal de I03 sigue previsto para el 15; su cierre se concretará el 14 y se respetará la pausa del 18/12 al 6/1.
@@ -30,7 +30,12 @@ Se conservan los cinco mantenimientos programados y los veinte de diseño. Equip
 | I03-ET06-T01 | Comprobar el circuito integrado, el ZIP y el uso local sin Internet | 62 | 1 |
 | I03-GE02-T02 | Revisar el incremento y preparar informe, vídeo y siguiente plan | 99 | 1.5 |
 
-**Total: 21 h estimadas**, dentro del rango orientativo de 18–24 h. No se registran horas personales nuevas ni se modifican los 40 elementos y 121 PH del backlog.
+| I03-HU22-T01 | Pulir validación, bajas, organización fija y navegación de catálogos | 72 | 2.5 |
+
+**Total: 23,5 h estimadas**, dentro del rango orientativo de 18–24 h. No se registran horas personales nuevas ni se modifican los 40 elementos y 121 PH del backlog.
+
+La previsión anterior del 11/12 era de 21 h; el pulido autorizado el 12 añade 2,5 h previstas como subtarea de HU22, sin cambiar sus 3 PH ni el alcance.
+La [tarea #69](https://github.com/CarlosCorCha/nexo/issues/69) está en revisión personal; se mantienen pendientes la planificación formal y la concreción del cierre de I03 el 14.
 
 ## Aceptación y seguimiento
 

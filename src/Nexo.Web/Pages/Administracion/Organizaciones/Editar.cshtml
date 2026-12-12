@@ -2,13 +2,14 @@
 @model Nexo.Web.Pages.Administracion.Organizaciones.EditarModel
 @{ var editing = RouteData.Values["id"] is not null; ViewData["Title"] = editing ? "Editar organización" : "Nueva organización"; }
 <div class="page-content narrow-content">
+    <partial name="_CatalogNavigation" />
     <a class="back-link" asp-page="Index">← Organizaciones</a>
     <div class="page-heading"><div><p class="eyebrow">ORGANIZACIÓN</p><h1>@ViewData["Title"]<span class="accent">.</span></h1><p class="intro">El nombre que identifica a tu organización en Nexo.</p></div></div>
-    <form method="post" class="catalog-form profile-card">
-        <div asp-validation-summary="All" class="validation-summary" role="alert"></div>
+    <form method="post" class="catalog-form profile-card" data-focus-errors>
+        <div asp-validation-summary="All" class="validation-summary" role="alert" tabindex="-1"></div>
         <input type="hidden" asp-for="Input.Revision" />
-        <label asp-for="Input.Name"></label><input asp-for="Input.Name" maxlength="160" autocomplete="organization" aria-describedby="name-help" />
-        <p id="name-help" class="field-hint">Hasta 160 caracteres. La organización se crea activa.</p>
+        <label asp-for="Input.Name"></label><input asp-for="Input.Name" data-field-error="Input_Name-error" maxlength="160" autocomplete="organization" aria-describedby="name-help" /><span asp-validation-for="Input.Name" id="Input_Name-error" class="field-error"></span>
+        <p id="name-help" class="field-hint">Hasta 160 caracteres.</p>
         <div class="form-actions"><button type="submit" class="button-primary button-inline">Guardar organización</button><a asp-page="Index" class="button-secondary">Cancelar</a></div>
     </form>
 </div>
