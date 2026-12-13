@@ -1,0 +1,63 @@
+{
+  "fecha": "2026-12-13",
+  "cierre_previsto": "2026-12-14",
+  "fecha_presentacion": null,
+  "estado": "Preparado para revisión final; cierre y envío no realizados",
+  "dedicacion_personal_I02": {
+    "rango_horas": [
+      8,
+      10
+    ],
+    "tipo": "Aproximación retrospectiva comunicada por Carlos",
+    "desglose_por_tarea": false,
+    "estimacion_plan_horas": 32
+  },
+  "video": {
+    "url": "https://github.com/CarlosCorCha/nexo/releases/download/I02-revision-20261211/Nexo-I02-video-20261213.mp4",
+    "duracion_segundos": 255.666667,
+    "sha256": "a0cbea9d350ba1576c1a73fdaa990c5cafc8ab3988c588b5a0ceef47021447e6",
+    "fecha_grabacion": "2026-12-13",
+    "aceptado_por_Carlos": true,
+    "descarga_sin_autenticacion": true
+  },
+  "I02": {
+    "referencia": "c3fe2e7c36165babc2946051a7c33ff42855ce66",
+    "pruebas": 141,
+    "controles_paquete": 12,
+    "tareas_hechas": 7,
+    "tareas_en_revision": 12,
+    "aceptacion_organizacion_empleados": "2026-12-11",
+    "avance_PH": [
+      11,
+      121
+    ]
+  },
+  "I03": {
+    "inicio": "2026-12-15",
+    "cierre": "2027-01-22",
+    "pausa": [
+      "2026-12-18",
+      "2027-01-06"
+    ],
+    "capacidad_semanal_horas": [
+      6,
+      8
+    ],
+    "confirmado_por_Carlos": "2026-12-13",
+    "tareas_publicadas": 17,
+    "horas_estimadas": 23.5,
+    "en_revision": 4,
+    "por_hacer": 13,
+    "relaciones_nativas_nuevas": 14
+  },
+  "pendientes_del_14": [
+    "Revisión personal restante del modelo, los escenarios y el paquete.",
+    "Registrar aceptación o remanentes y cierre real de las tareas que correspondan.",
+    "Registrar fecha efectiva de remisión al aula."
+  ],
+  "limites": [
+    "Windows limpio no certificado.",
+    "El circuito funcional de reservas sigue pendiente.",
+    "Equipos y pulido pertenecen a I03, sin aceptación personal anticipada."
+  ]
+}

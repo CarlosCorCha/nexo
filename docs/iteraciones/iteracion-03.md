@@ -1,45 +1,63 @@
-# Tercera iteración · preparación actualizada el 12/12/2026
+# Tercera iteración de Nexo
 
-El objetivo y la distribución de elementos proceden de la hoja de ruta aprobada. Este es un borrador de preparación, no una planificación final ni un cierre.
-La preparación técnica de equipos empieza el 11/12 tras la aceptación de organización y empleados. I02 mantiene el cierre del 14. El inicio formal de I03 sigue previsto para el 15; la fecha de cierre de I03 se definirá en la revisión del 14 y se respetará la pausa del 18/12 al 6/1.
+Planificación confirmada por Carlos el 13/12/2026, preparada para su presentación con el cierre de I02 del lunes 14. El inicio formal de I03 es el 15/12/2026 y el cierre previsto el 22/01/2027.
 
 ## Objetivo y límites
 
-Equipos y puestos; primera reserva persistida y confirmación; plano y compañeros; primeros modelos de interfaces.
+Completar equipos y puestos y obtener el primer recorrido de reserva: disponibilidad en plano fijo y listado accesible, solicitudes propias, confirmación de puesto y consulta del equipo. Preparar los modelos de interfaces de estructura de oficina, pertenencias, disponibilidad, salas y equipamiento.
 
-Se conservan los cinco mantenimientos programados y los veinte de diseño. Equipos no incluye edición de membresías. Puestos utiliza dieciséis posiciones del plano fijo. Los informes y automatismos posteriores no se adelantan a este incremento.
+Se mantienen los cinco mantenimientos programados y los veinte de diseño. Equipos no incorpora edición de pertenencias y el plano tiene dieciséis posiciones fijas. Los informes y los automatismos de asignación, espera y caducidad corresponden a fases posteriores.
 
-## Trabajo previsto
+## Calendario y capacidad
 
-| Tarea | Trabajo | Prioridad | Estimación (h) |
-|---|---|---:|---:|
-| I03-GE02-T01 | Concretar calendario, capacidad, tareas y dependencias | 99 | 0.5 |
-| I03-HU06-T01 | Construir el mantenimiento de equipos y la consulta de miembros | 87 | 1 |
-| I03-HU06-T02 | Verificar permisos, relaciones, duplicados, concurrencia y reinicio | 87 | 1 |
-| I03-HU07-T01 | Vincular el catálogo de puestos a las posiciones del plano fijo | 86 | 1 |
-| I03-HU07-T02 | Validar puestos, relaciones activas, bajas y persistencia | 86 | 1 |
-| I03-HU10-T01 | Implementar alta y consulta de solicitudes propias | 89 | 3 |
-| I03-HU14-T01 | Implementar la confirmación del puesto reservado | 80 | 1.5 |
-| I03-HU23-T01 | Asegurar integridad de la reserva ante duplicados y concurrencia | 88 | 1.5 |
-| I03-HU08-T01 | Consultar disponibilidad por fecha en plano y listado accesible | 85 | 3 |
-| I03-HU09-T01 | Consultar las reservas del equipo por fecha | 84 | 2 |
-| I03-HU25-T01 | Diseñar interfaces de sedes, plantas y zonas | 70 | 0.75 |
-| I03-HU26-T01 | Diseñar pertenencias y disponibilidad del equipo | 69 | 0.75 |
-| I03-HU27-T01 | Diseñar salas y equipamiento | 68 | 0.75 |
-| I03-ET03-T01 | Actualizar inventario y modelo de interfaces del incremento | 63 | 0.75 |
-| I03-ET06-T01 | Comprobar el circuito integrado, el ZIP y el uso local sin Internet | 62 | 1 |
-| I03-GE02-T02 | Revisar el incremento y preparar informe, vídeo y siguiente plan | 99 | 1.5 |
-| I03-HU22-T01 | Pulir validación, bajas, organización fija y navegación de catálogos | 72 | 2.5 |
+| Hito | Fecha o condición |
+|---|---|
+| Inicio formal | 15/12/2026 |
+| Primera revisión | 17/12: dependencias y avance |
+| Pausa completa | 18/12/2026–06/01/2027, ambos incluidos; sin trabajo comprometido |
+| Reanudación | 07/01/2027 |
+| Controles intermedios | 08/01: datos y reserva; 15/01: plano, equipo e integración |
+| Demostración y cierre previsto | 22/01/2027 |
+| Capacidad confirmada por Carlos | 6–8 h semanales en los periodos activos |
 
-**Total: 23,5 h estimadas**, dentro del rango orientativo de 18–24 h. No se registran horas personales nuevas ni se modifican los 40 elementos y 121 PH del backlog.
+Quince días laborables activos equivalen aproximadamente a 18–24 h de capacidad en esos periodos. Se contrastarán avance y disponibilidad en cada control. Este compromiso no atribuye una aprobación docente específica a fechas que no se hayan comunicado al profesor.
 
-La previsión anterior del 11/12 era de 21 h; el pulido autorizado el 12 añade 2,5 h previstas como subtarea de HU22, sin cambiar sus 3 PH ni el alcance.
-La [tarea #69](https://github.com/CarlosCorCha/nexo/issues/69) está en revisión personal; se mantienen pendientes la planificación formal y la concreción del cierre de I03 el 14.
+La preparación técnica de equipos es del 11/12 y el pulido del 12/12; sus fechas reales, ZIP y resultados se conservan. I02 sigue separada, con cierre previsto el 14/12. Preparar trabajo antes del inicio formal no equivale a aceptarlo.
 
-## Aceptación y seguimiento
+## Tareas del incremento
 
-Carlos y Ana reservan sobre datos reales; el plano coincide con las consultas, hay control de conflictos y prueba local sin Internet.
+Las 17 tareas están en [GitHub Projects](https://github.com/users/CarlosCorCha/projects/1/views/5), con prioridad heredada, horas previstas, iteración y relación nativa con su elemento original. El backlog conserva 40 elementos y 121 PH. Las horas no son PH ni dedicación personal real.
 
-Se ejecutarán pruebas de permisos, datos inválidos, conflictos, reinicio y uso local. La aceptación personal y los vídeos se registrarán cuando se realicen.
+| Tarea | Trabajo | Elemento original | Prioridad | h previstas | Estado |
+|---|---|---|---:|---:|---|
+| [I03-GE02-T01](https://github.com/CarlosCorCha/nexo/issues/71) | Concretar calendario, capacidad, tareas y dependencias | [GE02](https://github.com/CarlosCorCha/nexo/issues/2) | 99 | 0,5 | En revisión |
+| [I03-HU06-T01](https://github.com/CarlosCorCha/nexo/issues/66) | Construir el mantenimiento de equipos y la consulta de miembros | [HU06](https://github.com/CarlosCorCha/nexo/issues/14) | 87 | 1 | En revisión |
+| [I03-HU06-T02](https://github.com/CarlosCorCha/nexo/issues/67) | Verificar permisos, relaciones, duplicados, concurrencia y reinicio | [HU06](https://github.com/CarlosCorCha/nexo/issues/14) | 87 | 1 | En revisión |
+| [I03-HU07-T01](https://github.com/CarlosCorCha/nexo/issues/72) | Vincular el catálogo de puestos a las posiciones del plano fijo | [HU07](https://github.com/CarlosCorCha/nexo/issues/15) | 86 | 1 | Por hacer |
+| [I03-HU07-T02](https://github.com/CarlosCorCha/nexo/issues/73) | Validar puestos, relaciones activas, bajas y persistencia | [HU07](https://github.com/CarlosCorCha/nexo/issues/15) | 86 | 1 | Por hacer |
+| [I03-HU10-T01](https://github.com/CarlosCorCha/nexo/issues/74) | Implementar alta y consulta de solicitudes propias | [HU10](https://github.com/CarlosCorCha/nexo/issues/12) | 89 | 3 | Por hacer |
+| [I03-HU14-T01](https://github.com/CarlosCorCha/nexo/issues/75) | Implementar la confirmación del puesto reservado | [HU14](https://github.com/CarlosCorCha/nexo/issues/21) | 80 | 1,5 | Por hacer |
+| [I03-HU23-T01](https://github.com/CarlosCorCha/nexo/issues/76) | Asegurar integridad de la reserva ante duplicados y concurrencia | [HU23](https://github.com/CarlosCorCha/nexo/issues/13) | 88 | 1,5 | Por hacer |
+| [I03-HU08-T01](https://github.com/CarlosCorCha/nexo/issues/77) | Consultar disponibilidad por fecha en plano y listado accesible | [HU08](https://github.com/CarlosCorCha/nexo/issues/16) | 85 | 3 | Por hacer |
+| [I03-HU09-T01](https://github.com/CarlosCorCha/nexo/issues/78) | Consultar las reservas del equipo por fecha | [HU09](https://github.com/CarlosCorCha/nexo/issues/17) | 84 | 2 | Por hacer |
+| [I03-HU25-T01](https://github.com/CarlosCorCha/nexo/issues/79) | Diseñar interfaces de sedes, plantas y zonas | [HU25](https://github.com/CarlosCorCha/nexo/issues/31) | 70 | 0,75 | Por hacer |
+| [I03-HU26-T01](https://github.com/CarlosCorCha/nexo/issues/80) | Diseñar pertenencias y disponibilidad del equipo | [HU26](https://github.com/CarlosCorCha/nexo/issues/32) | 69 | 0,75 | Por hacer |
+| [I03-HU27-T01](https://github.com/CarlosCorCha/nexo/issues/81) | Diseñar salas y equipamiento | [HU27](https://github.com/CarlosCorCha/nexo/issues/33) | 68 | 0,75 | Por hacer |
+| [I03-ET03-T01](https://github.com/CarlosCorCha/nexo/issues/82) | Actualizar inventario y modelo de interfaces del incremento | [ET03](https://github.com/CarlosCorCha/nexo/issues/38) | 63 | 0,75 | Por hacer |
+| [I03-ET06-T01](https://github.com/CarlosCorCha/nexo/issues/83) | Comprobar el circuito integrado, el ZIP y el uso local sin Internet | [ET06](https://github.com/CarlosCorCha/nexo/issues/39) | 62 | 1 | Por hacer |
+| [I03-GE02-T02](https://github.com/CarlosCorCha/nexo/issues/84) | Revisar el incremento y preparar informe, vídeo y siguiente plan | [GE02](https://github.com/CarlosCorCha/nexo/issues/2) | 99 | 1,5 | Por hacer |
+| [I03-HU22-T01](https://github.com/CarlosCorCha/nexo/issues/69) | Pulir validación, confirmación de bajas, organización fija y navegación de catálogos | [HU22](https://github.com/CarlosCorCha/nexo/issues/29) | 72 | 2,5 | En revisión |
 
-[Contrato de equipos](contrato-equipos-03.md) · [Fuente de tareas y criterios](../../soporte/planificacion/tareas-iteracion-03.json) · [Hoja de ruta](hoja-de-ruta.md).
+Total: **23,5 h estimadas**. Cuatro tareas están en revisión: planificación, dos de equipos y pulido, por 5 h previstas. Las trece por hacer suman 18,5 h previstas. Las tareas en revisión no están aceptadas ni cerradas.
+
+La previsión del 11/12 era de 21 h; el pulido autorizado del 12 añade 2,5 h y mantiene el rango de 18–24 h. Este ajuste no incorpora funcionalidades nuevas al alcance aprobado.
+
+## Dependencias y aceptación
+
+Los datos y los mantenimientos de organización y empleados preceden al circuito. El catálogo de puestos precede al plano; las solicitudes preceden a confirmación y consulta del equipo.
+
+Carlos y Ana reservan sobre datos persistidos, el plano coincide con el listado y el servidor controla permisos, propiedad, plazos, duplicados y concurrencia. Reiniciar conserva SQLite; el recorrido local no depende de recursos remotos. Las interfaces de diseño se identifican como tales.
+
+El cierre requiere regresión, ZIP, recorrido local sin Internet, revisión personal, informe y vídeo. Las evidencias técnicas, las horas personales y la aceptación se registran cuando ocurren. Los elementos transversales conservan sus remanentes hasta cumplir todos sus criterios.
+
+[Tareas y criterios completos](../../soporte/planificacion/tareas-iteracion-03.json) · [Contrato de equipos](contrato-equipos-03.md) · [Hoja de ruta](hoja-de-ruta.md).

@@ -1,11 +1,11 @@
 {
-  "version": "0.2",
-  "fecha": "2026-12-12",
-  "estado": "Preparación técnica; planificación formal pendiente del cierre del 14",
+  "version": "0.3",
+  "fecha": "2026-12-13",
+  "estado": "Planificación confirmada por Carlos; revisión formal prevista el 14",
   "preparacion_real": "2026-12-11",
   "inicio_formal_previsto": "2026-12-15",
-  "cierre_previsto": null,
-  "calendario": "El 14 se concretará el cierre de I03 según capacidad y pausa del 18/12 al 6/1. No se asigna el intervalo automático de GitHub que invade el parón.",
+  "cierre_previsto": "2027-01-22",
+  "calendario": "Inicio formal 15/12/2026 y cierre 22/01/2027, confirmados por Carlos el 13/12; pausa completa del 18/12 al 6/1. Preparación real desde el 11/12; sin anticipar aceptación.",
   "objetivo": "Equipos y puestos; primera reserva persistida y confirmación; plano y compañeros; primeros modelos de interfaces.",
   "rango_horas_hoja_ruta": [
     18,
@@ -31,8 +31,9 @@
       "criterios": [
         "Planificación de I03 antes de su cierre; pausa de Navidad preservada."
       ],
-      "estado": "Por hacer",
-      "issue": null
+      "estado": "En revisión",
+      "issue": 71,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/71"
     },
     {
       "id": "I03-HU06-T01",
@@ -78,7 +79,8 @@
         "Dieciséis posiciones preparadas; código y posición únicos; no se añade editor de geometría."
       ],
       "estado": "Por hacer",
-      "issue": null
+      "issue": 72,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/72"
     },
     {
       "id": "I03-HU07-T02",
@@ -92,7 +94,8 @@
         "Zona existente, posición válida; baja y deshabilitación bloqueadas con reservas activas; historial conservado."
       ],
       "estado": "Por hacer",
-      "issue": null
+      "issue": 73,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/73"
     },
     {
       "id": "I03-HU10-T01",
@@ -106,7 +109,8 @@
         "La sesión determina el empleado; guardar y consultar con datos reales; sin operaciones sobre solicitudes ajenas."
       ],
       "estado": "Por hacer",
-      "issue": null
+      "issue": 74,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/74"
     },
     {
       "id": "I03-HU14-T01",
@@ -120,7 +124,8 @@
         "Plazo y estado contrastados en servidor; repetición sin duplicar operaciones."
       ],
       "estado": "Por hacer",
-      "issue": null
+      "issue": 75,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/75"
     },
     {
       "id": "I03-HU23-T01",
@@ -134,7 +139,8 @@
         "Dos solicitudes incompatibles no consiguen la misma plaza; error controlado y sin pérdida de la operación anterior."
       ],
       "estado": "Por hacer",
-      "issue": null
+      "issue": 76,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/76"
     },
     {
       "id": "I03-HU08-T01",
@@ -148,7 +154,8 @@
         "Mismos datos en SVG y lista; dieciséis puestos y sus estados; sin recursos remotos."
       ],
       "estado": "Por hacer",
-      "issue": null
+      "issue": 77,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/77"
     },
     {
       "id": "I03-HU09-T01",
@@ -162,7 +169,8 @@
         "Miembros reales precargados y reservas persistidas; no se incorporan cambios de membresía."
       ],
       "estado": "Por hacer",
-      "issue": null
+      "issue": 78,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/78"
     },
     {
       "id": "I03-HU25-T01",
@@ -176,7 +184,8 @@
         "Solo diseño del mantenimiento, sin programar formularios."
       ],
       "estado": "Por hacer",
-      "issue": null
+      "issue": 79,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/79"
     },
     {
       "id": "I03-HU26-T01",
@@ -190,7 +199,8 @@
         "Solo diseño; no ampliar el catálogo de equipos con un editor."
       ],
       "estado": "Por hacer",
-      "issue": null
+      "issue": 80,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/80"
     },
     {
       "id": "I03-HU27-T01",
@@ -204,7 +214,8 @@
         "Solo diseño, trazado a los mantenimientos aprobados."
       ],
       "estado": "Por hacer",
-      "issue": null
+      "issue": 81,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/81"
     },
     {
       "id": "I03-ET03-T01",
@@ -218,7 +229,8 @@
         "Trazabilidad entre historia, pantalla, modelo y estado implementado o diseñado."
       ],
       "estado": "Por hacer",
-      "issue": null
+      "issue": 82,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/82"
     },
     {
       "id": "I03-ET06-T01",
@@ -232,7 +244,8 @@
         "Pruebas de lógica e integración, regresión y recorrido real; conservar resultados y límites."
       ],
       "estado": "Por hacer",
-      "issue": null
+      "issue": 83,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/83"
     },
     {
       "id": "I03-GE02-T02",
@@ -246,7 +259,8 @@
         "Aceptación personal, resultados, retrospectiva, remanente y siguientes tareas; sin anticipar fechas ni horas."
       ],
       "estado": "Por hacer",
-      "issue": null
+      "issue": 84,
+      "url": "https://github.com/CarlosCorCha/nexo/issues/84"
     },
     {
       "id": "I03-HU22-T01",
@@ -268,11 +282,21 @@
       "evidencia": "../evidencias/I03/pulido-20261212/verificacion.json"
     }
   ],
-  "capacidad_personal_confirmada_horas": null,
+  "capacidad_personal_confirmada_horas": [
+    6,
+    8
+  ],
   "criterios_finales": "Carlos y Ana reservan sobre datos reales; el plano coincide con las consultas, hay control de conflictos y prueba local sin Internet.",
   "estimacion_previa": {
     "fecha": "2026-12-11",
     "horas": 21,
     "motivo_ajuste": "Pulido de catálogos aprobado por Carlos el 12/12: 2,5 h estimadas adicionales, sin nuevos PBIs ni PH."
+  },
+  "calendario_confirmado": true,
+  "fecha_confirmacion": "2026-12-13",
+  "pausa": {
+    "inicio": "2026-12-18",
+    "fin": "2027-01-06",
+    "inclusive": true
   }
 }

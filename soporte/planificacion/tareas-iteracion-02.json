@@ -33,9 +33,11 @@
         "Informe de resultados, retrospectiva, vídeo operativo y siguiente planificación correspondientes únicamente a esta iteración.",
         "Cada cierre tiene versión, evidencia y remanente; la revisión personal y el envío se registran cuando ocurran."
       ],
-      "estado": "Por hacer",
+      "estado": "En revisión",
       "issue": 43,
-      "url": "https://github.com/CarlosCorCha/nexo/issues/43"
+      "url": "https://github.com/CarlosCorCha/nexo/issues/43",
+      "actualizacion": "2026-12-13",
+      "evidencia": "preparacion-cierre-02-20261213.json"
     },
     {
       "id": "I02-ET02-T01",

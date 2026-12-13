@@ -1,5 +1,19 @@
 # Segunda iteración de Nexo
 
+## Preparación vigente del 13/12 para el cierre del 14
+
+Organización y empleados permanecen aceptados desde el 11/12. El vídeo se aprueba y publica el 13/12; el informe y la planificación siguiente están preparados. El cierre formal y la remisión no se anticipan.
+
+[Informe, Word, PDF y vídeo](../entregas/preparacion-20261214.md) · [Tablero I02](https://github.com/users/CarlosCorCha/projects/1/views/4) · [Planificación I03 confirmada](iteracion-03.md).
+
+Las 19 tareas mantienen 32 h estimadas: siete hechas y doce en revisión, incluida la preparación del cierre. Carlos comunica 8–10 h personales aproximadas, sin desglose por tarea. Las 12 h anteriores corresponden a I01. Avance general conservador: 11/121 PH (9,09 %); los elementos pendientes de aceptación no suman PH.
+
+Vídeo de 4 min 16 s: [ver demostración de I02](https://github.com/CarlosCorCha/nexo/releases/download/I02-revision-20261211/Nexo-I02-video-20261213.mp4). Descarga comprobada sin iniciar sesión; misma huella SHA-256 que el archivo aprobado. Se conservan el ZIP y la etiqueta del 11/12. Quedan la revisión personal restante del modelo y los escenarios, el cierre y el envío efectivo. [Registro de preparación](../../soporte/planificacion/preparacion-cierre-02-20261213.json).
+
+## Registro histórico de planificación y desarrollo
+
+Las referencias a publicación, vídeo o aceptación pendientes que siguen describen el estado de cada fecha indicada; la situación vigente es la del apartado anterior.
+
 > Publicación del 11/12: Carlos autoriza expresamente los archivos académicos y las cuentas ficticias. Fuentes, capturas y paquetes están disponibles en [I02](https://github.com/CarlosCorCha/nexo/releases/tag/I02-revision-20261211) y [I03](https://github.com/CarlosCorCha/nexo/releases/tag/I03-equipos-20261211). Las menciones anteriores a publicación pendiente describen el estado previo. Las etiquetas de ambas Releases se conservan; el estado de integración se consulta en el [PR #68](https://github.com/CarlosCorCha/nexo/pull/68).
 
 > Actualización del 11/12/2026: Carlos comunica que el profesor acepta la revisión del 11 y el cierre del 14. Carlos ha probado y aceptado organización y empleados. El cierre formal, el vídeo de esta iteración y el informe siguen pendientes. [Registro fechado](../../soporte/planificacion/confirmacion-20261211.json). Las menciones a revisión o autorización pendiente del 2/12 describen el estado histórico de ese día.
@@ -20,7 +34,7 @@ Completar el modelo de dominio y los escenarios de demostración, e incorporar l
 
 La revisión del 2/12 adapta la capacidad y aplica el feedback metodológico. Se mantienen los siete elementos, sus criterios y las diecinueve tareas, con 32 horas estimadas. Las horas no son dedicación real confirmada. La disponibilidad de revisión es reducida del 3 al 10; los controles técnicos no anticipan la aceptación personal.
 
-El profesor ha aclarado que el plazo general del campus no sustituye al calendario de cada iteración. El cierre revisado del 14/12 es un ajuste interno confirmado por Carlos; la respuesta compartida no lo autoriza expresamente. [Aclaración y alcance](../../soporte/planificacion/aclaracion-calendario-20261202.json).
+El profesor ha aclarado que el plazo general del campus no sustituye al calendario de cada iteración. En el registro del 2/12 el ajuste al 14 era interno; Carlos confirmó el 11/12 su aceptación por el profesor. La confirmación posterior conserva ese historial. [Aclaración y alcance](../../soporte/planificacion/aclaracion-calendario-20261202.json).
 
 ## Tareas de esta iteración
 
